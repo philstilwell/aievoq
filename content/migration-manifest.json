@@ -1,8 +1,8 @@
 {
-  "version": "0.34",
+  "version": "0.35",
   "reviewed_on": "2026-12-19",
   "design_updated_on": "2026-12-19",
-  "source_sha256": "a32c277358f7657bfa8292ce58e606c08e5bb6620915c0509d17b473326f99ab",
+  "source_sha256": "83b47f7f9b7a1e1d2abd7c5e963ad256f0967cb4e38f3ee874665f18a250adbc",
   "source_sections": 117,
   "editorial_articles": 70,
   "article_pages": 72,
@@ -10,7 +10,7 @@
   "statistic_panels": 49,
   "source_count": 225,
   "source_sections_count": 45,
-  "plate_placements": 43,
+  "plate_placements": 44,
   "figure_placements": 26,
   "pages": [
     {

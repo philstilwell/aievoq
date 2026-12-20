@@ -6,11 +6,11 @@ The public website for **https://aievoq.com**: an illustrated quarterly explorin
 
 This is a static webzine with local artwork, full reading pages and a statistical census. There are no package dependencies, trackers or server services. The contents search runs in the browser; all articles and sources remain readable without JavaScript.
 
-The complete developing first issue is at `/issues/2026-q4/`. Draft 0.34 contains 70 articles and field notes, plus front matter and a guide to the evidence, 49 Key statistics panels, 225 numbered sources, all 27 illustrated scenes, the species and human casts, and all 26 figure placements. The contents page supports full manuscript search and department filtering. Each reading page has a permanent URL and previous/next links; citations open the matching source entry. The homepage links to the full articles.
+The complete developing first issue is at `/issues/2026-q4/`. Draft 0.35 contains 70 articles and field notes, plus front matter and a guide to the evidence, 49 Key statistics panels, 225 numbered sources, all 28 illustrated scenes, the species and human casts, and all 26 figure placements. The contents page supports full manuscript search and department filtering. Each reading page has a permanent URL and previous/next links; citations open the matching source entry. The homepage links to the full articles.
 
 The publication is web first. Q4 remains in progress, with selected evidence reviewed through December 19, 2026 and December 20–31 still open. The preserved manuscript and artwork support a possible later print edition. The working PDF remains in the editorial workspace.
 
-The web edition reuses the three fictional species, all twenty-seven illustrated scenes, eight public-figure caricatures and the approved cover. The website uses lightweight WebP copies; charts retain their original vector shapes and labels. The original report and full-resolution artwork are maintained separately. No new images were generated for the migration.
+The web edition reuses the three fictional species, all twenty-eight illustrated scenes, eight public-figure caricatures and the approved cover. The website uses lightweight WebP copies; charts retain their original vector shapes and labels. The original report and full-resolution artwork are maintained separately. No new images were generated for the migration.
 
 The design echoes the report with charcoal, cobalt, ivory, copper and amber; small capsule illustrations with 3px borders; softly rounded information panels; subtle shadows; and large unframed artwork with fading edges. Native HTML disclosure controls provide optional extra detail without JavaScript. The statistics page progressively adds SVG charts and two display controls; its tables and downloads remain available without JavaScript. System fonts avoid external font requests.
 
@@ -19,7 +19,7 @@ The design echoes the report with charcoal, cobalt, ivory, copper and amber; sma
 - `index.html`: webzine home, featured articles and publication status.
 - `issues/2026-q4/`: complete contents, 72 reading sections and the combined source ledger.
 - `field.css` and `field.js` add the amber and charcoal design, mobile navigation, table labels, source finder and return links.
-- `content/edition-v0.34.json` holds the short repeat comparisons, source contexts, species codes and reading routes shared by the web and print editions. `scripts/edition.py` renders these for the web.
+- `content/edition-v0.35.json` holds the short repeat comparisons, source contexts, species codes and reading routes shared by the web and print editions. `scripts/edition.py` renders these for the web.
 - `webzine.css`, `webzine.js`: reading layouts, print stylesheet and optional contents search.
 - `content/`: exact versioned manuscript, statistics panels, figure captions and migration inventory.
 - `scripts/build_webzine.py`: dependency-free generator for the reading pages, source ledger, search index and sitemap.
@@ -117,3 +117,7 @@ Use `python3 scripts/build_webzine.py` and `python3 scripts/check_webzine.py` fr
 Five additional reading sections cover Chinese models, the Shanghai proof collaboration, the scientific outlook, regional languages and robotaxis. The existing mathematics feature retains the address /issues/2026-q4/what-did-the-spider-catch/. The expectations feature now pairs an April publication with a December announcement. The original dated predictions remain intact.
 
 The OpenRouter comparison appears in the China article and on /statistics/#open-weights. The print and web charts use the open_shares rows in the edition record. The matching download is statistics/data/open-models-2026-12-19.csv. Preserve the distinction between the full year to November and its final eight weeks. The two periods overlap.
+
+## Draft 0.35 / December 19, 2026
+
+Figure 28 shows the Proofweaver extending its web to DNA, a cell and a galaxy. The [article](https://aievoq.com/issues/2026-q4/after-mathematics/) loads a 1500 × 500 WebP copy and links to the original 2172 × 724 PNG. Both images retain the full composition. The 28 scenes appear in 44 places. All evidence and forecast dates remain unchanged.

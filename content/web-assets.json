@@ -1,6 +1,6 @@
 {
-  "version": "0.34",
-  "source_sha256": "a32c277358f7657bfa8292ce58e606c08e5bb6620915c0509d17b473326f99ab",
+  "version": "0.35",
+  "source_sha256": "83b47f7f9b7a1e1d2abd7c5e963ad256f0967cb4e38f3ee874665f18a250adbc",
   "plates": {
     "living-jungle": {
       "src": "/assets/issue-01/living-jungle.webp",
@@ -218,6 +218,15 @@
       "caption": "Gather reserves, secure tools, strengthen connections: three preparations for a changing habitat.",
       "number": 27,
       "alt": "The Ledgerfinch gathers reserves, the Relay Octopus secures shelter and tools, and the Proofweaver strengthens its web as colder weather approaches."
+    },
+    "after-mathematics": {
+      "src": "/assets/issue-01/after-mathematics.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "The web can suggest where to look. What will the microscope or telescope reveal?",
+      "number": 28,
+      "alt": "A blue and copper Proofweaver on an oak branch draws golden silk from its web through a DNA double helix, around a cell and out to a ringed planet and spiral galaxy.",
+      "full_size": "/assets/issue-01/after-mathematics-original.png"
     }
   },
   "figures": {

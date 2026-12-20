@@ -15,7 +15,7 @@ import edition
 ROOT = Path(__file__).resolve().parents[1]
 BASE = '/issues/2026-q4/'
 ORIGIN = 'https://aievoq.com'
-VERSION = '0.34'
+VERSION = '0.35'
 CSS_VERSION = hashlib.sha256((ROOT/'webzine.css').read_bytes()).hexdigest()[:12]
 DATE = '2026-12-19'
 REVIEW_DATE = 'December 19, 2026'
@@ -129,12 +129,13 @@ def render(section,source_mode=False,idx=None):
         if m:
             item=assets['plates'][m[1]]
             cls='editorial-plate editorial-plate-small' if int(m[2])<=100 else 'editorial-plate'
-            artwork=image(item,item['alt'])
+            artwork=image(item,item['alt'],eager=(m[1]=='after-mathematics'))
             full_link=''
             if item.get('full_size'):
                 href=escape(item['full_size'],quote=True)
                 artwork=f'<a href="{href}" aria-label="Open illustration at full size">{artwork}</a>'
-                full_link=f' <a href="{href}">View full-size overview</a>'
+                label='View full-size illustration' if m[1]=='after-mathematics' else 'View full-size overview'
+                full_link=f' <a href="{href}">{label}</a>'
             out.append(f'<figure class="{cls}">'+artwork+f'<figcaption><span>Figure {item["number"]:02}</span> {inline(item["caption"])}{full_link}</figcaption></figure>');continue
         if line.startswith('|'):
             block=[line]
@@ -197,7 +198,7 @@ for pos,a in enumerate(reading):
     if a['index']==59:
         header='<div class="season-intro">'+header.split('<article class="reading-article">')[0]+'</div><article class="reading-article"><section class="season-night">'+header.split('<article class="reading-article">')[1]
         body=body.replace('<aside class="key-statistics"','</section><aside class="key-statistics"',1)
-    if a['index'] in (7,8,9,59,15):header=header.replace('class="reading-article"','class="reading-article wide-story"')
+    if a['index'] in (7,8,9,59,15,70):header=header.replace('class="reading-article"','class="reading-article wide-story"')
     # Give every actual citation an address so a reader can return from the source.
     count=iter(range(1,9999))
 

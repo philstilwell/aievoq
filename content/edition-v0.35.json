@@ -1,0 +1,856 @@
+{
+  "version": "0.35",
+  "accent": "#FFC247",
+  "callbacks": {
+    "18": {
+      "key": "math-catalogue",
+      "origin": 9,
+      "value": "721",
+      "copy": "Manuscripts in 373 related families on October 27. The catalogue records submissions at different stages of checking. [11]"
+    },
+    "19": {
+      "key": "haiku",
+      "origin": 7,
+      "value": "+56.7 points",
+      "copy": "Anthropic reported 72.4% versus 15.7% for Haiku 5.5 and 4.5 on the same computer-use test, October 7. [3]"
+    },
+    "25": {
+      "key": "learning",
+      "origin": 23,
+      "value": "−17%",
+      "copy": "Unaided exam grades for one group after assisted practice, compared with the control group in a school study published in 2025. [44]"
+    },
+    "26": {
+      "key": "employment",
+      "origin": 12,
+      "value": "−3.7%",
+      "copy": "Annual employment change in highly AI-exposed jobs, ages 22–25, September 2026. The least-exposed group grew 0.2%. [79]"
+    },
+    "28": {
+      "key": "employment",
+      "origin": 12,
+      "value": "−3.7%",
+      "copy": "Annual employment change in highly AI-exposed jobs, ages 22–25, September 2026. The least-exposed group grew 0.2%. [79]"
+    },
+    "29": {
+      "key": "employment",
+      "origin": 12,
+      "value": "−3.7%",
+      "copy": "Annual employment change in highly AI-exposed jobs, ages 22–25, September 2026. The least-exposed group grew 0.2%. [79]"
+    },
+    "32": {
+      "key": "adoption",
+      "origin": 11,
+      "value": "24.6%",
+      "copy": "U.S. employer businesses reporting recent AI use, September 21–October 4. The window spans Q3 and Q4. [86]"
+    },
+    "33": {
+      "key": "workplace-gains",
+      "origin": 27,
+      "value": "+15%",
+      "copy": "Average increase in issues resolved per hour with AI access in a study of 5,172 customer support agents published in 2025. [46]"
+    },
+    "36": {
+      "key": "energy",
+      "origin": 16,
+      "value": "485 TWh",
+      "copy": "Estimated 2025 electricity use across all data centres worldwide. This includes work unrelated to AI. [74]"
+    },
+    "38": {
+      "key": "prices",
+      "origin": 14,
+      "value": "$0.225",
+      "copy": "Haiku 5.5 list price for the fixed text basket on October 28. The same basket cost $2.250 for GPT-6.1 Terra. [4] [7]"
+    },
+    "40": {
+      "key": "math-catalogue",
+      "origin": 9,
+      "value": "721",
+      "copy": "Manuscripts in 373 related families on October 27. The catalogue records submissions at different stages of checking. [11]"
+    },
+    "41": {
+      "key": "funding",
+      "origin": 22,
+      "value": "$15 million",
+      "copy": "Combined money and resources committed on October 15 to help mathematicians examine AI work. [15]"
+    },
+    "48": {
+      "key": "haiku",
+      "origin": 7,
+      "value": "+56.7 points",
+      "copy": "Anthropic reported 72.4% versus 15.7% for Haiku 5.5 and 4.5 on the same computer-use test, October 7. [3]"
+    },
+    "49": {
+      "key": "prices",
+      "origin": 14,
+      "value": "$0.225",
+      "copy": "Haiku 5.5 list price for the fixed text basket on October 28. The same basket cost $2.250 for GPT-6.1 Terra. [4] [7]"
+    }
+  },
+  "routes": {
+    "15": [
+      [
+        "Reading the river",
+        "Visits"
+      ],
+      [
+        "Follow the clicks",
+        "Shares"
+      ],
+      [
+        "Business reports",
+        "Search revenue"
+      ],
+      [
+        "Software:",
+        "Software"
+      ],
+      [
+        "New plumage",
+        "AI sales"
+      ],
+      [
+        "The permanent",
+        "Measures"
+      ]
+    ],
+    "34": [
+      [
+        "First encounters",
+        "1–3"
+      ],
+      [
+        "Finding a use",
+        "4–6"
+      ],
+      [
+        "Changing the work",
+        "7–9"
+      ],
+      [
+        "Three paths",
+        "Exceptions"
+      ],
+      [
+        "Frequency of use",
+        "Frequency"
+      ],
+      [
+        "Barriers to",
+        "Barriers"
+      ],
+      [
+        "Reported benefits",
+        "Benefits"
+      ],
+      [
+        "The 100-times",
+        "Productivity"
+      ]
+    ],
+    "35": [
+      [
+        "Who checks",
+        "Review"
+      ],
+      [
+        "When suspicion",
+        "Trust"
+      ],
+      [
+        "Torvalds",
+        "Torvalds"
+      ],
+      [
+        "A right to",
+        "Dissent"
+      ]
+    ],
+    "59": [
+      [
+        "Next quarter",
+        "Q1 2027"
+      ],
+      [
+        "Next year",
+        "Full year"
+      ],
+      [
+        "A window",
+        "Evidence dates"
+      ]
+    ],
+    "60": [
+      [
+        "The recurring",
+        "Scoring"
+      ],
+      [
+        "The first",
+        "Deadlines"
+      ],
+      [
+        "No moving",
+        "Rules"
+      ]
+    ],
+    "66": [
+      [
+        "Where the youngest",
+        "Jobs"
+      ],
+      [
+        "When a river",
+        "Referrals"
+      ],
+      [
+        "The software",
+        "Software"
+      ]
+    ]
+  },
+  "display": {
+    "52": "The mimicry watch",
+    "61": "How to read the evidence"
+  },
+  "hero": {
+    "7": "LF-01",
+    "8": "RO-01",
+    "9": "PW-01"
+  },
+  "links": {
+    "15": [
+      66,
+      64
+    ],
+    "34": [
+      66,
+      12,
+      26,
+      35
+    ],
+    "35": [
+      34,
+      50
+    ],
+    "7": [
+      14,
+      19
+    ],
+    "8": [
+      20,
+      53
+    ],
+    "9": [
+      18,
+      40,
+      69,
+      63
+    ],
+    "18": [
+      9,
+      40
+    ],
+    "59": [
+      47,
+      60
+    ],
+    "60": [
+      47,
+      59
+    ],
+    "54": [
+      25,
+      71,
+      63,
+      64,
+      67
+    ],
+    "17": [
+      69,
+      72,
+      18,
+      27,
+      35,
+      31
+    ],
+    "2": [
+      17,
+      54,
+      62
+    ],
+    "1": [
+      17,
+      54,
+      62
+    ],
+    "10": [
+      66,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "12": [
+      66,
+      26,
+      29,
+      30
+    ],
+    "26": [
+      71,
+      12,
+      27,
+      34
+    ],
+    "40": [
+      69,
+      63,
+      70
+    ],
+    "46": [
+      47,
+      60
+    ],
+    "50": [
+      54,
+      51,
+      35
+    ],
+    "52": [
+      53,
+      21
+    ],
+    "3": [
+      4,
+      5,
+      6
+    ],
+    "62": [
+      68,
+      72,
+      63,
+      50,
+      66,
+      59
+    ],
+    "63": [
+      9,
+      40,
+      69,
+      70
+    ],
+    "64": [
+      8,
+      15,
+      65
+    ],
+    "65": [
+      14,
+      45,
+      12
+    ],
+    "66": [
+      11,
+      12,
+      15
+    ],
+    "67": [
+      16,
+      36,
+      57
+    ],
+    "11": [
+      66,
+      34
+    ],
+    "42": [
+      63,
+      69,
+      47
+    ],
+    "25": [
+      23,
+      72,
+      26
+    ],
+    "68": [
+      72,
+      14,
+      71
+    ],
+    "69": [
+      40,
+      63,
+      70
+    ],
+    "70": [
+      69,
+      63,
+      59
+    ],
+    "71": [
+      26,
+      12,
+      68
+    ],
+    "72": [
+      68,
+      25,
+      71
+    ]
+  },
+  "source_context": {
+    "18": 55,
+    "19": 55,
+    "20": 56,
+    "21": 56,
+    "22": 57,
+    "23": 57,
+    "24": 58,
+    "25": 58,
+    "88": 12,
+    "110": 35,
+    "111": 35,
+    "112": 35,
+    "181": 17,
+    "182": 17,
+    "168": 17,
+    "153": 54,
+    "154": 54,
+    "134": 54,
+    "135": 54,
+    "136": 54,
+    "155": 54,
+    "156": 54,
+    "187": 54,
+    "150": 54,
+    "144": 54,
+    "138": 54,
+    "139": 54,
+    "178": 62,
+    "177": 62,
+    "147": 62,
+    "148": 62,
+    "163": 62,
+    "164": 62,
+    "157": 62,
+    "158": 62,
+    "159": 62,
+    "160": 62,
+    "137": 62,
+    "141": 62,
+    "142": 62,
+    "170": 62,
+    "171": 62,
+    "172": 10,
+    "173": 10,
+    "174": 10,
+    "175": 66,
+    "188": 66,
+    "189": 66,
+    "179": 66,
+    "180": 66,
+    "176": 66,
+    "186": 15,
+    "143": 63,
+    "145": 63,
+    "146": 63,
+    "140": 64,
+    "185": 64,
+    "151": 65,
+    "149": 65,
+    "152": 65,
+    "183": 33,
+    "184": 33,
+    "161": 67,
+    "162": 67,
+    "166": 67,
+    "167": 67,
+    "169": 67,
+    "165": 67,
+    "220": 63,
+    "221": 50,
+    "222": 50,
+    "223": 67,
+    "224": 67,
+    "225": 42,
+    "190": 68,
+    "191": 68,
+    "192": 68,
+    "193": 68,
+    "194": 68,
+    "195": 68,
+    "196": 68,
+    "197": 69,
+    "198": 69,
+    "199": 69,
+    "200": 63,
+    "201": 63,
+    "202": 63,
+    "203": 63,
+    "204": 70,
+    "205": 70,
+    "206": 70,
+    "207": 70,
+    "208": 70,
+    "209": 71,
+    "210": 71,
+    "211": 71,
+    "212": 71,
+    "213": 25,
+    "214": 25,
+    "215": 72,
+    "216": 72,
+    "217": 72,
+    "218": 72,
+    "219": 72
+  },
+  "reviewed_on": "2026-12-19",
+  "departments": [
+    {
+      "name": "Quarter in brief",
+      "hint": "Start here for the month-by-month story.",
+      "ids": [
+        1,
+        2,
+        17,
+        54,
+        62
+      ]
+    },
+    {
+      "name": "By the numbers",
+      "hint": "Track use, open models, costs and energy.",
+      "ids": [
+        10,
+        66,
+        68,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "name": "Field guide",
+      "hint": "Meet the species and test the analogy.",
+      "ids": [
+        7,
+        8,
+        9,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "name": "Discovery & tools",
+      "hint": "From Shanghai’s proofs to cells and stars.",
+      "ids": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        31,
+        38,
+        40,
+        69,
+        63,
+        70,
+        72,
+        64,
+        65
+      ]
+    },
+    {
+      "name": "People & work",
+      "hint": "Find out who learns, gains or loses ground.",
+      "ids": [
+        23,
+        24,
+        25,
+        26,
+        71,
+        27,
+        28,
+        29,
+        30,
+        39,
+        34,
+        35
+      ]
+    },
+    {
+      "name": "Demand & power",
+      "hint": "Trace the resources and the people in charge.",
+      "ids": [
+        32,
+        33,
+        36,
+        37,
+        41,
+        67,
+        55,
+        56,
+        57,
+        58
+      ]
+    },
+    {
+      "name": "Evolution & surprises",
+      "hint": "Which changes deserve a new species?",
+      "ids": [
+        42,
+        43,
+        44,
+        45,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "name": "Forecasts & evidence",
+      "hint": "Open the predictions and inspect the sources.",
+      "ids": [
+        46,
+        47,
+        59,
+        60,
+        61
+      ]
+    }
+  ],
+  "print_links": {
+    "17": [
+      [
+        69,
+        "Shanghai"
+      ],
+      [
+        72,
+        "Languages"
+      ],
+      [
+        27,
+        "Clinics"
+      ],
+      [
+        35,
+        "Linux"
+      ]
+    ],
+    "54": [
+      [
+        71,
+        "Taxis"
+      ],
+      [
+        63,
+        "Mathematics"
+      ],
+      [
+        64,
+        "Permission"
+      ],
+      [
+        67,
+        "Power"
+      ]
+    ],
+    "62": [
+      [
+        68,
+        "China"
+      ],
+      [
+        63,
+        "Proofs"
+      ],
+      [
+        66,
+        "Statistics"
+      ],
+      [
+        50,
+        "Robot arms"
+      ]
+    ],
+    "10": [
+      [
+        66,
+        "December readings"
+      ],
+      [
+        15,
+        "Search and software"
+      ],
+      [
+        34,
+        "Human adoption"
+      ]
+    ],
+    "63": [
+      [
+        9,
+        "Proofweaver"
+      ],
+      [
+        69,
+        "Shanghai"
+      ],
+      [
+        70,
+        "After mathematics"
+      ]
+    ],
+    "64": [
+      [
+        8,
+        "Relay Octopus"
+      ],
+      [
+        15,
+        "Neighboring habitats"
+      ],
+      [
+        65,
+        "Agent teams"
+      ]
+    ],
+    "65": [
+      [
+        14,
+        "Price basket"
+      ],
+      [
+        45,
+        "Testing"
+      ],
+      [
+        12,
+        "Employment"
+      ]
+    ],
+    "67": [
+      [
+        16,
+        "Energy"
+      ],
+      [
+        36,
+        "Capacity"
+      ],
+      [
+        57,
+        "Chipmakers"
+      ]
+    ],
+    "42": [
+      [
+        63,
+        "Riemann and more"
+      ],
+      [
+        69,
+        "Shanghai"
+      ],
+      [
+        47,
+        "The sealed envelopes"
+      ]
+    ],
+    "68": [
+      [
+        72,
+        "A local ear"
+      ],
+      [
+        14,
+        "Price basket"
+      ],
+      [
+        71,
+        "Robotaxis"
+      ]
+    ],
+    "69": [
+      [
+        40,
+        "Mathematics"
+      ],
+      [
+        63,
+        "Proof checks"
+      ],
+      [
+        70,
+        "Cells and stars"
+      ]
+    ],
+    "70": [
+      [
+        69,
+        "Shanghai"
+      ],
+      [
+        63,
+        "Proof checks"
+      ],
+      [
+        59,
+        "The next season"
+      ]
+    ],
+    "71": [
+      [
+        26,
+        "The shrinking habitat"
+      ],
+      [
+        12,
+        "Employment"
+      ],
+      [
+        68,
+        "Open models"
+      ]
+    ],
+    "72": [
+      [
+        68,
+        "Open models"
+      ],
+      [
+        25,
+        "Education"
+      ],
+      [
+        71,
+        "Robotaxis"
+      ]
+    ]
+  },
+  "open_shares": [
+    {
+      "lab": "DeepSeek",
+      "tokens": 46,
+      "spend": 31
+    },
+    {
+      "lab": "Moonshot AI",
+      "tokens": 4,
+      "spend": 21
+    }
+  ]
+}
