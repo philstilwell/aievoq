@@ -15,10 +15,10 @@ import edition
 ROOT = Path(__file__).resolve().parents[1]
 BASE = '/issues/2026-q4/'
 ORIGIN = 'https://aievoq.com'
-VERSION = '0.32'
+VERSION = '0.33'
 CSS_VERSION = hashlib.sha256((ROOT/'webzine.css').read_bytes()).hexdigest()[:12]
 DATE = '2026-12-19'
-REVIEW_DATE = 'November 2, 2026'
+REVIEW_DATE = 'December 19, 2026'
 SOURCE = ROOT/'content'/f'q4-2026-v{VERSION}.md'
 raw = SOURCE.read_text()
 assets = json.loads((ROOT/'content/web-assets.json').read_text())
@@ -27,6 +27,8 @@ OUT = ROOT/BASE.strip('/')
 OUT.mkdir(parents=True,exist_ok=True)
 
 def slug(text):
+    if text=='October in brief':return 'october-the-trail-so-far'
+    if text=='November in brief':return 'november-december'
     # Keep the already published address when the headline changes.
     if text == 'The mimicry watch':return 'more-features-for-the-field-journal'
     if text == 'How to read the evidence':return 'our-continuing-workshop'
@@ -51,15 +53,10 @@ def inline(text):
     result.append(escape(text[start:]))
     return ''.join(result)
 
-TITLE_INDEX = {m[1]: i for i, part in enumerate(raw.split('---PAGE---')) if (m := re.search(r'^# (.+)', part, re.M))}
-GROUP_BOUNDS = [('Welcome to the AI jungle', 'Where the analogy earns its keep', 'The evolutionary lens'), ('The Ledgerfinch', 'The Proofweaver', 'Meet the species'), ('The quarterly census', 'The metabolic bill', 'The quarterly census'), ('October: the trail so far', 'October 14-16', 'October field notes'), ('October 21', 'October 22 / employment', 'Humans, learning & work'), ('October 22', 'Three seasons ahead', 'Demand & resources'), ('October 25-26', 'The Habitat Engineers', 'Mathematics & the habitat'), ('The Naturalist Was Wrong', 'The three sealed envelopes', 'Expectations & forecasts'), ('New tricks and unexpected turns', 'November-December', 'The field journal'), ('The human cast', 'Paths into the wider world', 'The human cast'), ('The next season', "The naturalist's scorecard", 'Outlook & accountability')]
-GROUPS = [(TITLE_INDEX[lo], TITLE_INDEX[hi], name) for lo, hi, name in GROUP_BOUNDS]
+GROUPS=edition.INFO['departments']
+order=[i for d in GROUPS for i in d['ids']]
 def category(index):
-    if index == TITLE_INDEX.get('Fork it: the right for purists to branch'): return 'Humans, learning & work'
-    if index == TITLE_INDEX.get('October 22 / design'): return 'October field notes'
-    for lo,hi,name in GROUPS:
-        if lo<=index<=hi: return name
-    return 'About this edition'
+    return next((d['name'] for d in GROUPS if index in d['ids']),'Sources')
 
 sections=[]
 for index,section in enumerate(raw.split('---PAGE---')):
@@ -181,16 +178,19 @@ def shell(title,description,path,body,extra_head='',body_class=''):
 def write(path,html):
     dest=ROOT/path.strip('/')/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(html)
 
+assert sorted(order)==[a['index'] for a in articles]
+reading=[articles[i-1] for i in order]
+for number,record in enumerate(reading,1):record['ordinal']=number
 search=[]
 source_context=dict(edition.INFO['source_context'])
-for pos,a in enumerate(articles):
+for pos,a in enumerate(reading):
     path=BASE+a['slug']+'/'
     headline=edition.name(a)
     article_context=a['category']+(' · '+a['title'] if headline!=a['title'] else '')
     if str(a['index']) in edition.INFO['hero']: article_context+=' · '+edition.INFO['hero'][str(a['index'])]
     concept=re.search(r'\[CONCEPT: (.+)\]',a['raw'])
     description=concept[1] if concept else a['subtitle']
-    header=f'<div class="reading-toolbar"><a href="{BASE}">← Contents</a><span>Q4 2026 · Draft {VERSION}</span></div><article class="reading-article"><header class="article-heading"><p class="eyebrow">{escape(article_context)} <span class="slash">/</span> {a["minutes"]} min read</p><h1>{escape(headline)}</h1><p class="edition-date">By Phil Stilwell · Evidence through {REVIEW_DATE}</p></header>'
+    header=f'<div class="reading-toolbar"><a href="{BASE}#group-{slug(a["category"])}">← Contents</a><span>{pos+1:02} / {len(reading)} · Q4 2026</span></div><article class="reading-article"><header class="article-heading"><p class="eyebrow">{escape(article_context)} <span class="slash">/</span> {a["minutes"]} min read</p><h1>{escape(headline)}</h1><p class="edition-date">By Phil Stilwell · Evidence through {REVIEW_DATE}</p></header>'
     body_source=a['raw'].replace('## '+a['subtitle']+'\n','',1) if headline!=a['title'] else a['raw']
     body=edition.prepare(a,render(body_source,idx=a['index']),articles)
     if a['index']==59:
@@ -211,14 +211,14 @@ for pos,a in enumerate(articles):
         return re.sub('<a class="reference"',lambda m:f'<a class="reference" id="reading-{next(count)}"',markup)
     body=address_citations(body)
     source_note=address_citations(source_note)
-    previous=articles[pos-1] if pos else None
-    nxt=articles[pos+1] if pos<len(articles)-1 else None
+    previous=reading[pos-1] if pos else None
+    nxt=reading[pos+1] if pos<len(reading)-1 else None
     nav='<nav class="article-pagination" aria-label="Continue reading">'
     nav+=f'<a href="{BASE+previous["slug"]+"/" if previous else BASE}"><span>← Previous</span><strong>{escape(edition.name(previous)) if previous else "Issue contents"}</strong></a>'
     nav+=f'<a href="{BASE+nxt["slug"]+"/" if nxt else BASE+"sources/"}"><span>Next →</span><strong>{escape(edition.name(nxt)) if nxt else "Sources and figure notes"}</strong></a></nav>'
     data={'@context':'https://schema.org','@type':'Article','headline':headline,'description':description,'author':{'@type':'Person','name':'Phil Stilwell'},'dateModified':DATE,'isPartOf':{'@type':'PublicationIssue','name':'AI Evolution Quarterly — Q4 2026','issueNumber':'1'},'mainEntityOfPage':ORIGIN+path}
     write(path,shell(headline,description,path,header+body+source_note+'</article>'+nav, '<script type="application/ld+json">'+json.dumps(data).replace('<','\\u003c')+'</script>','article-page'))
-    search.append({'slug':a['slug'],'title':a['title'],'subtitle':a['subtitle'],'category':a['category'],'text':re.sub(r'\[(?:CONCEPT|STATS|FIGURE|PLATE|WATCH):',' ',a['raw'])})
+    search.append({'slug':a['slug'],'title':headline+' '+a['title'],'subtitle':a['subtitle'],'category':a['category'],'text':re.sub(r'\[(?:CONCEPT|STATS|FIGURE|PLATE|WATCH):',' ',a['raw'])})
 
 # Source sections stay together, with unique numbered destinations.
 source_toc='<nav class="source-toc" aria-label="Source sections">'+''.join(f'<a href="#source-section-{a["index"]}">{escape(a["title"])}</a>' for a in source_sections)+'</nav>'
@@ -229,25 +229,28 @@ source_html=source_html.replace('</header>','</header><form class="source-finder
 source_html+=f'</div><p class="end-link"><a href="{BASE}">Return to the complete issue ↑</a></p>'
 write(BASE+'sources/',shell('Sources & figure notes',f'All {SOURCE_COUNT} sources and research notes for the first issue of AI Evolution Quarterly.',BASE+'sources/',source_html))
 
-hero=f'''<section class="issue-cover"><div><p class="eyebrow">Volume 1 / Issue 1 / October–December 2026</p><h1>The struggle<br>for a <em>niche.</em></h1><p class="issue-deck">Biological Metaphors that Reflect the Discoveries and Complexities within This Quarter's AI Ecosystem</p><p class="issue-description">A bird sorts messages. An octopus reaches into office drawers. A spider spins proofs faster than anyone can check them. Where will each earn its keep?</p><div class="issue-actions"><a class="button" href="{BASE}welcome-to-the-ai-jungle/">Start reading <span aria-hidden="true">→</span></a><a href="#contents">Browse all articles ↓</a></div><p class="issue-version">Draft {VERSION} · Design updated December 19, 2026<br>Selected evidence through {REVIEW_DATE} · Q4 in progress.</p></div><figure><a href="{BASE}ai-evolution-quarterly/">{image(assets['cover'],'AI Evolution Quarterly, issue 01: an illustrated AI ecosystem on warm ivory paper.',eager=True)}</a><figcaption>The first issue · Phil Stilwell</figcaption></figure></section>
+hero=f'''<section class="issue-cover"><div><p class="eyebrow">Volume 1 / Issue 1 / October–December 2026</p><h1>The struggle<br>for a <em>niche.</em></h1><p class="issue-deck">Biological Metaphors that Reflect the Discoveries and Complexities within This Quarter's AI Ecosystem</p><p class="issue-description">A bird sorts messages. An octopus reaches into office drawers. A spider spins proofs faster than anyone can check them. Where will each earn its keep?</p><div class="issue-actions"><a class="button" href="{BASE}ai-evolution-quarterly/">Start reading <span aria-hidden="true">→</span></a><a href="#contents">Browse all articles ↓</a></div><p class="issue-version">Draft {VERSION} · Selected evidence through {REVIEW_DATE}<br>Coverage of December 20–31 remains open.</p></div><figure><a href="{BASE}ai-evolution-quarterly/">{image(assets['cover'],'AI Evolution Quarterly, issue 01: an illustrated AI ecosystem on warm ivory paper.',eager=True)}</a><figcaption>The first issue · Phil Stilwell</figcaption></figure></section>
 <div class="issue-facts"><span><strong>{ARTICLE_COUNT}</strong> articles &amp; field notes</span><span><strong>{STATS_COUNT}</strong> Key statistics panels</span><span><strong>{SOURCE_COUNT}</strong> sources</span><a href="/statistics/">Interactive census &amp; data →</a></div>'''
-contents='''<section id="contents" class="issue-contents"><div class="contents-heading"><div><p class="eyebrow">Explore the complete issue</p><h2>A trail through the ecosystem.</h2></div><p>Read in order, or follow a question.</p></div><form class="contents-tools" id="contents-tools" role="search" hidden><div><label for="article-search">Find an article, concept or name</label><input id="article-search" type="search" placeholder="Try employment, mathematics, learning…" autocomplete="off"></div><div><label for="department">Department</label><select id="department"><option value="">All departments</option>'''+''.join(f'<option>{escape(name)}</option>' for _,_,name in GROUPS)+'''<option>About this edition</option></select></div><button type="reset">Clear</button></form><p id="search-status" role="status" hidden></p><p id="no-results" hidden>No matching articles. Try a broader term or choose all departments.</p>'''
-for _,_,name in GROUPS+[(1,1,'About this edition')]:
-    group=[a for a in articles if a['category']==name]
-    contents+=f'<section class="contents-group" aria-labelledby="group-{slug(name)}"><h3 id="group-{slug(name)}">{escape(name)}</h3><ol>'
+contents='''<section id="contents" class="issue-contents"><div class="contents-heading"><div><p class="eyebrow">Explore the complete issue</p><h2>Contents</h2></div><p>Read in order or jump to a department.</p></div><form class="contents-tools" id="contents-tools" role="search" hidden><div><label for="article-search">Find an article, concept or name</label><input id="article-search" type="search" placeholder="Try employment, mathematics, learning…" autocomplete="off"></div><div><label for="department">Department</label><select id="department"><option value="">All departments</option>'''+''.join(f'<option>{escape(name)}</option>' for name in [d["name"] for d in GROUPS])+'''</select></div><button type="reset">Clear</button></form><p id="search-status" role="status" hidden></p><p id="no-results" hidden>No matching articles. Try a broader term or choose all departments.</p>'''
+jumps=''.join(f'<a href="#group-{slug(d["name"])}"><b>{number:02}</b>{escape(d["name"])}</a>' for number,d in enumerate(GROUPS,1))
+contents=contents.replace('<form class="contents-tools"',f'<nav class="part-index" aria-label="Jump to a department">{jumps}</nav><form class="contents-tools"')
+for number,d in enumerate(GROUPS,1):
+    name=d['name']
+    group=[a for a in reading if a['category']==name]
+    contents+=f'<section class="contents-group" aria-labelledby="group-{slug(name)}"><div class="group-label"><h3 id="group-{slug(name)}">{number:02} &nbsp; {escape(name)}</h3><p class="department-hint">{escape(d["hint"])}</p><a class="to-index" href="#contents">All departments ↑</a></div><ol>'
     for a in group:
-        label=edition.name(a)
-        sub=a['title'] if a['title'].startswith('October ') else a['subtitle']
-        contents+=f'<li class="contents-entry" data-slug="{a["slug"]}" data-category="{escape(name,quote=True)}"><a href="{BASE+a["slug"]}/"><span class="contents-number">{a["index"]:02}</span><span><strong>{escape(label)}</strong><small>{escape(sub)}</small></span><span class="reading-time">{a["minutes"]} min <span aria-hidden="true">↗</span></span></a></li>'
+        label="Issue and contents" if a["index"]==1 else edition.name(a)
+        sub=a['title'] if a['title'].startswith('October ') and a['index']!=17 else a['subtitle']
+        contents+=f'<li class="contents-entry" data-slug="{a["slug"]}" data-category="{escape(name,quote=True)}"><a href="{BASE+a["slug"]}/"><span class="contents-number">{a["ordinal"]:02}</span><span><strong>{escape(label)}</strong><small>{escape(sub)}</small></span><span class="reading-time">{a["minutes"]} min <span aria-hidden="true">↗</span></span></a></li>'
     contents+='</ol></section>'
 contents+=f'</section><aside class="issue-evidence"><div><p class="eyebrow">Keep the evidence close</p><h2>Where did that number come from?</h2><p>Find all {SOURCE_COUNT} citations and the complete research notes, including the limits of each comparison and the provenance of the illustrations.</p><a href="{BASE}sources/">Open the source ledger →</a></div><div><h3>What counts as a change?</h3><p>A new model can outperform its predecessor in one test. A quarterly trend asks a different question. Did the same measure move over time?</p><p><a href="{BASE}our-continuing-workshop/">How to read the evidence →</a></p></div></aside>'
-write(BASE,shell('Issue 01 — The struggle for a niche',f'Read the full illustrated Q4 2026 webzine: {ARTICLE_COUNT} articles and field notes, {STATS_COUNT} Key statistics panels and {SOURCE_COUNT} sources.',BASE,hero+edition.paths(articles)+contents,'<script src="/webzine.js" defer></script>','issue-page'))
+write(BASE,shell('Issue 01 — The struggle for a niche',f'Read the full illustrated Q4 2026 webzine: {ARTICLE_COUNT} articles and field notes, {STATS_COUNT} Key statistics panels and {SOURCE_COUNT} sources.',BASE,hero+edition.paths(articles)+contents,'<script src="/webzine.js?v=33" defer></script>','issue-page'))
 (OUT/'search-index.json').write_text(json.dumps(search,ensure_ascii=False)+'\n')
 
 write('/forecasts/', shell('Forecasts & scorecard', 'Dated AI forecasts for the next quarter and year, with preserved tests, evidence and a future accuracy scorecard.', '/forecasts/', edition.forecast_hero(render_forecasts()), '<link rel="stylesheet" href="/forecasts/forecasts.css?v=0.28"><script src="/forecasts/forecasts.js?v=0.28" defer></script>', 'forecast-page'))
 
 # Explicit, reproducible inventory used by the migration audit.
-manifest={'version':VERSION,'reviewed_on':'2026-11-02','design_updated_on':DATE,'source_sha256':hashlib.sha256(SOURCE.read_bytes()).hexdigest(),'source_sections':len(sections),'editorial_articles':sum('[CONCEPT:' in a['raw'] for a in articles),'article_pages':len(articles),'concept_panels':raw.count('[CONCEPT:'),'statistic_panels':raw.count('[STATS:'),'source_count':len(refs),'source_sections_count':len(source_sections),'plate_placements':raw.count('[PLATE:'),'figure_placements':raw.count('[FIGURE:'),'pages':[{'source_index':a['index'],'title':a['title'],'path':BASE+a['slug']+'/','category':a['category']} for a in articles]}
+manifest={'version':VERSION,'reviewed_on':'2026-12-19','design_updated_on':DATE,'source_sha256':hashlib.sha256(SOURCE.read_bytes()).hexdigest(),'source_sections':len(sections),'editorial_articles':sum('[CONCEPT:' in a['raw'] for a in articles),'article_pages':len(articles),'concept_panels':raw.count('[CONCEPT:'),'statistic_panels':raw.count('[STATS:'),'source_count':len(refs),'source_sections_count':len(source_sections),'plate_placements':raw.count('[PLATE:'),'figure_placements':raw.count('[FIGURE:'),'pages':[{'source_index':a['index'],'title':a['title'],'path':BASE+a['slug']+'/','category':a['category']} for a in reading]}
 (ROOT/'content/migration-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
 urls=['/','/statistics/','/forecasts/',BASE,BASE+'sources/']+[a['path'] for a in manifest['pages']]
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{ORIGIN+url}</loc><lastmod>{DATE}</lastmod></url>\n' for url in urls)+'</urlset>\n')

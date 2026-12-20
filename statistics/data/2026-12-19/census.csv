@@ -1,0 +1,5 @@
+population,sample_period,observation_start,observation_end,collection_start,collection_end,published_on,retrieved_on,recent_use_pct,recent_se_pp,expect_use_next_6_months_pct,expected_se_pp,wording,source
+US employer businesses in survey scope,202622,2026-10-05,2026-10-18,2026-10-19,2026-11-01,2026-11-05,2026-12-19,24.2,0.61,27.6,0.49,SI (formerly AI),https://www.census.gov/hfp/btos/downloads/National.xlsx
+US employer businesses in survey scope,202623,2026-10-19,2026-11-01,2026-11-02,2026-11-15,2026-11-19,2026-12-19,25.0,0.60,28.2,0.52,SI (formerly AI),https://www.census.gov/hfp/btos/downloads/National.xlsx
+US employer businesses in survey scope,202624,2026-11-02,2026-11-15,2026-11-16,2026-11-29,2026-12-03,2026-12-19,24.6,0.32,28.3,0.40,SI (formerly AI),https://www.census.gov/hfp/btos/downloads/National.xlsx
+US employer businesses in survey scope,202625,2026-11-16,2026-11-29,2026-11-30,2026-12-13,2026-12-17,2026-12-19,24.7,0.35,29.0,0.26,SI (formerly AI),https://www.census.gov/hfp/btos/downloads/National.xlsx

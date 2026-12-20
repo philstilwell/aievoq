@@ -1,0 +1,33 @@
+{
+  "notes": [
+    "Statcounter worldwide explicit-month and combined downloads agree for the displayed providers. Rolling display 4.92% vs November file 4.91% ChatGPT. First posting dates unknown. Preserve 45-day correction window. Do not compare through label loss or infer switching.",
+    "No new result for Alphabet or ServiceNow. Prior baseline preserved. No AI attribution. Salesforce grew about 2.7% sequentially from rounded amounts. Adobe grew 1.6% based on reported millions.",
+    "Fiscal Q4 Adobe operating margin below is derived from reported income divided by revenue. Subscription reporting changes next fiscal year."
+  ],
+  "disclosures": [
+    {
+      "company": "Salesforce",
+      "period": "Q3 FY2027",
+      "operating_margin_gaap_pct": 22.8,
+      "informatica_revenue_usd_millions": 470,
+      "slackbot_monthly_active_users": ">2000000",
+      "change_users_qoq_pct": 75,
+      "paid_seats": null,
+      "retention": null,
+      "pricing": null,
+      "ref": 179
+    },
+    {
+      "company": "Adobe",
+      "period": "Q4 FY2026",
+      "gaap_operating_income_usd_millions": 2418,
+      "derived_gaap_operating_margin_pct": 35.22,
+      "FY2026_ai_first_revenue_usd_millions": ">450",
+      "paid_seats": null,
+      "retention": null,
+      "pricing": null,
+      "ref": 180
+    }
+  ],
+  "definitions": "Empty dates mean unavailable. Figures are observations or company reports. Survey expectations are prospective. Statcounter data adapted under CC BY-SA 3.0. No quarterly average is implied."
+}

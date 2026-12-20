@@ -4,7 +4,7 @@ from pathlib import Path
 import re,json,hashlib
 ROOT=Path(__file__).resolve().parents[1]
 BASE='/issues/2026-q4/'
-INFO=json.loads((ROOT/'content/edition-v0.32.json').read_text())
+INFO=json.loads((ROOT/'content/edition-v0.33.json').read_text())
 OUTLOOK=json.loads((ROOT/'forecasts/data/forecast-register-2026-10-30.json').read_text())['forecasts']
 ASSETS=json.loads((ROOT/'content/web-assets.json').read_text())
 def assets():
@@ -12,7 +12,7 @@ def assets():
 def menu():
     return f'''<button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>Menu <span aria-hidden="true">+</span></button><nav id="site-nav" aria-label="Main navigation"><a href="{BASE}">Read the issue</a><a href="/statistics/">Statistics</a><a href="/forecasts/">Forecasts</a><a href="{BASE}sources/">Sources</a></nav>'''
 def name(a):
-    return INFO['display'].get(str(a['index']),a['subtitle'] if a['title'].startswith('October ') else a['title'])
+    return INFO['display'].get(str(a['index']),a['subtitle'] if a['title'].startswith('October ') and a['index']!=17 else a['title'])
 def callout(inline,article,body,articles,panels):
     key=str(article['index'])
     item=INFO['callbacks'].get(key)
@@ -31,7 +31,7 @@ def winter():
 def route(articles,nums,caption):
     return f'<nav class="trail-links" aria-label="{caption}"><span>{caption}</span>'+''.join(f'<a href="{BASE}{articles[i-1]["slug"]}/">{escape(name(articles[i-1]))} <b aria-hidden="true">↗</b></a>' for i in nums)+'</nav>'
 def paths(articles):
-    return '<div class="paths">'+route(articles,[18,26,59],'Three stories to start')+route(articles,[17,54],'By date')+route(articles,[7,8,9],'By species')+route(articles,[10,15,34],'By the numbers')+'</div>'
+    return '<div class="paths">'+route(articles,[17,54,62],'By month')+route(articles,[63,26,59],'Three stories to start')+route(articles,[7,8,9],'By species')+route(articles,[10,66,15],'By the numbers')+'</div>'
 def prepare(a,body,articles):
     key=str(a['index'])
     if key in INFO['hero']:
@@ -42,6 +42,10 @@ def prepare(a,body,articles):
         segment=body[first:stop]
         title,rest=segment.split('</h2>',1)
         body=body[:first]+'<div class="portrait-pair">'+rest+title+'</h2></div>'+body[stop:]
+    if key in ('11','12','15','26','28','29','32','34','59','60'):
+        msg={'11':'Four newer surveys are now available.', '15':'Some visits lost their source labels. New software revenue reports are in.', '59':'The survey and referral measures need a comparability check before the drafts are locked.', '60':'The survey and referral measures need a comparability check before the drafts are locked.', '32':'See the four subsequent survey windows.', '34':'The employer survey tracks use separately from these nine behaviors.'}.get(key,'The September baseline now has October and November follow-ups.')
+        stop=body.find('</aside>')+8
+        body=body[:stop]+f'<p class="update-link"><a href="{BASE}the-december-readings/">December update ↗</a> {msg}</p>'+body[stop:]
     if key=='11':body=body.replace('</h2>','</h2>'+trend(),1)
     if key=='59':
         start=body.index('<aside class="key-statistics')
@@ -64,6 +68,7 @@ def forecast_hero(html):
     s=html.index('<section class="forecast-hero">')
     e=html.index('<section id="outlook"')
     art=re.search('<figure>.*?</figure>',html[s:e],re.S)[0]
+    html=html.replace('<section id="outlook"', '<p class="update-link"><a href="/issues/2026-q4/the-december-readings/">December evidence ↗</a> The business survey uses a new label for AI and some chatbot visits lost their labels. Check comparability before locking Q01, Y01 and Y02.</p><section id="outlook"')
     return html[:s]+'''<section class="forecast-hero"><p class="eyebrow">Forecasts &amp; accountability &nbsp; / &nbsp; October 30 draft</p><h1>The next <em>season.</em></h1><div class="concept-intro"><span class="concept-label">AI concept</span><p>A forecast names an outcome, a deadline and a test. The probability is an editorial judgment. Each prediction stays on record so readers can see how well it held up.</p></div>'''+art+winter().replace('/forecasts/#q01','#q01')+'''<div class="issue-actions"><a class="button" href="#outlook">Explore six drafts ↓</a><a href="#scorecard">View the scorecard</a></div></section>'''+html[e:]
 def update_landing():
     for name in ['index.html','statistics/index.html']:
@@ -85,4 +90,19 @@ def update_landing():
             html=re.sub('<div id="census-compare">.*?</figure></div>','',html,flags=re.S)
             if 'id="census-compare"' not in html:html=html.replace('<section class="stat-section" id="adoption"','<div id="census-compare">'+trend()+'</div><section class="stat-section" id="adoption"')
             if 'href="#archive">Archive' not in html:html=html.replace('<a href="#energy">05 Energy</a>','<a href="#energy">05 Energy</a><a href="#archive">Archive</a>')
+        if name=='statistics/index.html':
+            html=re.sub('<!-- winter -->.*?<!-- /winter -->','',html,flags=re.S)
+            html=html.replace('<p class="reading-note">',winter_readings()+'<p class="reading-note">',1)
         path.write_text(html)
+
+def winter_readings():
+    path='/statistics/data/2026-12-19/'
+    return f'''<!-- winter --><section class="dec-readings" id="december" aria-labelledby="dec-title"><div><p class="eyebrow">Released through December 19, 2026</p><h2 id="dec-title">The December readings</h2>
+    <p>Four new Census Bureau releases show recent use among U.S. employer businesses. The form uses “Super Intelligence” for AI. These dates cover reported use.</p>
+    <figure class="dec-bars"><figcaption>Reported use in the previous two weeks</figcaption>'''+''.join(f'<div><span>{dates}</span><i><b style="width:{pct}%"></b></i><strong>{pct:.1f}%</strong></div>' for dates,pct in [('Oct 5–18',24.2),('Oct 19–Nov 1',25.0),('Nov 2–15',24.6),('Nov 16–29',24.7)])+f'''<small>Scale 0–100% · Census Bureau releases of Nov 5, Nov 19, Dec 3 and Dec 17. Small differences fall within survey uncertainty.</small></figure></div>
+    <div><p><strong>Work.</strong> In November, payroll employment for ages 22–25 fell 4.2% year over year in the most exposed jobs and 1.3% in the least exposed jobs. ADP Research, December 17.</p>
+    <p><strong>Traffic.</strong> Some ChatGPT clicks lost their identifying labels. October and November chatbot shares cannot tell us how many users switched services.</p>
+    <p><strong>Software.</strong> Annual revenue growth reached 13% at Salesforce and 11% at Adobe. Their quarters ended October 31 and November 27 respectively.</p>
+    <a href="{BASE}the-december-readings/">Read the comparisons and sources →</a>
+    <p class="downloads">Download data &nbsp; <a download href="{path}census.csv">Survey</a> · <a download href="{path}employment.csv">Jobs</a> · <a download href="{path}referrals.csv">Visits</a> · <a download href="{path}revenue.csv">Revenue</a> · <a download href="{path}clicks.csv">Search clicks</a></p>
+    <small>Visits from Statcounter Global Stats, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. The charts below preserve the opening October records.</small></div></section><!-- /winter -->'''

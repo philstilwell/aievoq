@@ -7,11 +7,13 @@ DATA_URL='/statistics/data/2026-10-30/adjacent-ecosystems-2026-10-30-r2.json'
 DATA=json.loads((ROOT/DATA_URL.lstrip('/')).read_text())
 
 def render_adjacent_chart(kind):
-    d=DATA['charts'][kind];paired=len(d['periods'])==2
+    d=DATA['charts'][kind]
+    if kind=='adjacent_growth':d={**d,'periods':['Earlier record','Later record at Oct 30']}
+    paired=len(d['periods'])==2
     out=[f'<figure class="human-chart" id="chart-{kind}"><figcaption><h3>{e(d["title"])}</h3><p>{e(d["population"])}</p></figcaption>']
     out.append('<p class="human-note"><strong>What this means:</strong> '+e(d['definition'])+'</p>')
     if 'reading_example' in d:out.append('<p class="human-comparison"><strong>Reading the percentage:</strong> '+e(d['reading_example'])+'</p>')
-    if paired:out.append(f'<div class="human-chart-controls" hidden><label for="view-{kind}">Chart view</label><select id="view-{kind}"><option value="compare">Compare both reports</option><option value="latest">Latest report only</option></select></div>')
+    if paired:out.append(f'<div class="human-chart-controls" hidden><label for="view-{kind}">Chart view</label><select id="view-{kind}"><option value="compare">Compare both reports</option><option value="latest">Later record only</option></select></div>')
     out.append('<p class="human-legend">'+''.join(f'<span class="{"prior" if paired and i==0 else "current"}">{e(p)}</span>' for i,p in enumerate(d['periods']))+'</p>')
     out.append('<div class="human-plot" role="img" aria-label="'+e(d['title']+'. Exact values and periods in the table below.',quote=True)+'"><div class="human-axis">'+''.join(f'<span>{v}%</span>' for v in ([0,7.5,15,22.5,30] if paired else [0,25,50,75,100]))+'</div>')
     for r in d['rows']:

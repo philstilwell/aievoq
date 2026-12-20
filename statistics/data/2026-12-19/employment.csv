@@ -1,0 +1,5 @@
+observation,population,age_group,measure,high_exposure_pct,least_exposed_pct,difference_pp,published_on,retrieved_on,source
+2026-10,US payroll employment in ADP analysis,22–25,change vs same month last year,-4.2,-1.3,-2.9,2026-11-18,2026-12-19,https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank/
+2026-10,US payroll employment in ADP analysis,all,change vs same month last year,-0.8,0.3,-1.1,2026-11-18,2026-12-19,https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank/
+2026-11,US payroll employment in ADP analysis,22–25,change vs same month last year,-4.2,-1.3,-2.9,2026-12-17,2026-12-19,https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank-2/
+2026-11,US payroll employment in ADP analysis,all,change vs same month last year,-0.9,0.1,-1.0,2026-12-17,2026-12-19,https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank-2/

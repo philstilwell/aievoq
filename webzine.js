@@ -27,6 +27,9 @@
       status.textContent = `${count} of ${entries.length} reading sections shown`;
       document.querySelector('#no-results').hidden = count !== 0;
     };
+    document.querySelectorAll('.part-index a').forEach(link => link.addEventListener('click', () => {
+      input.value = ''; department.value = ''; update();
+    }));
     input.addEventListener('input', update);
     department.addEventListener('change', update);
     form.addEventListener('submit', event => event.preventDefault());

@@ -29,9 +29,9 @@ function adoption(data,mode) {
     rows.forEach((r,i)=>{line(s,x(i),y(r[key]-r[se]),x(i),y(r[key]+r[se]),{stroke:color,'stroke-width':1.4});const point=el('circle',{cx:x(i),cy:y(r[key]),r:2.3,fill:color});point.append(el('title',{},`${r.reference_start}–${r.reference_end}: ${r[key].toFixed(1)}%, ±${r[se]} points (1 SE)`));s.append(point);for(const v of [r[key]-r[se],r[key]+r[se]])line(s,x(i)-3.5,y(v),x(i)+3.5,y(v),{stroke:color,'stroke-width':1});});
     text(s,724,y(rows.at(-1)[key])+5,`${rows.at(-1)[key].toFixed(1)}%`,{fill:color,'font-weight':700,'font-size':16});
   }
-  const labels=mode==='quarters'?[[0,'Q4 2025'],[1,'Q1 2026'],[2,'Q2 2026'],[3,'Q3 2026'],[4,'Latest*']]:[[0,'Nov 2025'],[4,'Jan 2026'],[11,'Apr'],[17,'Jul'],[23,'Oct']];
+  const labels=mode==='quarters'?[[0,'Q4 2025'],[1,'Q1 2026'],[2,'Q2 2026'],[3,'Q3 2026'],[4,'Oct 4*']]:[[0,'Nov 2025'],[4,'Jan 2026'],[11,'Apr'],[17,'Jul'],[23,'Oct']];
   labels.forEach(([i,v])=>text(s,x(i),276,v,{'text-anchor':'middle'}));
-  document.getElementById('adoption-caption').textContent=mode==='quarters'?'Final reference window wholly inside each completed quarter; *latest window crosses Q3/Q4. Reconstructed from the October workbook, not quarterly averages. Whiskers: ±1 standard error.':'Reference windows, November 2025–October 2026. Whiskers show ±1 standard error.';
+  document.getElementById('adoption-caption').textContent=mode==='quarters'?'Final reference window wholly inside each completed quarter; *October snapshot crosses Q3/Q4. Reconstructed from the October workbook, not quarterly averages. Whiskers: ±1 standard error.':'Reference windows, November 2025–October 2026. Whiskers show ±1 standard error.';
 }
 function employment(data,group) {
   const rows=data.employment,age=group==='young'?'Ages 22–25':'All ages';

@@ -192,3 +192,29 @@ h1 em,.forecast-hero h1 em{font-family:Georgia,serif;font-style:italic;font-weig
 .source-entry .record-story{display:block;max-width:fit-content;font:700 15px/1.4 var(--sans);margin-top:7px}
 .season-night .editorial-plate,.forecast-hero figure{overflow:hidden}
 .season-night .editorial-plate img,.forecast-hero figure img{max-width:none;width:109%;margin-inline:-4.5%}
+
+/* The same eight departments and monthly route as the print directory. */
+.part-index{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;margin:0 0 1.45rem;background:#435250;border-radius:8px;overflow:hidden}
+.part-index a{background:#132432;color:#fff8e8;padding:1rem .78rem;text-decoration:none;display:flex;align-items:center;gap:.7em;font:700 1rem/1.3 system-ui}
+.part-index a:focus-visible,.part-index a:hover{background:#1255c7;outline-offset:-4px}
+.part-index b{color:#ffc247;font:600 .85rem ui-monospace,monospace}
+.department-hint{margin:0 0 1em;color:#435451;font:italic 1.13rem/1.45 Georgia,serif}
+.contents-group h3{scroll-margin-top:20px}
+.to-index{display:inline-block;color:#1255c7;font:700 .87rem/1.45 system-ui;margin-top:.85rem}
+.update-link,.reading-article .update-link{border-left:4px solid #ffc247;background:#fbf1db;padding:1em;margin:1em 0 1.8em;font:1rem/1.5 system-ui;color:#132432}
+.update-link a{font-weight:700;color:#104cae;margin-right:.45em}
+.dec-readings{display:grid;grid-template-columns:1fr 1fr;gap:4%;padding:clamp(1rem,3vw,2.8rem);background:#132432;border-radius:10px;color:#fef9ec;margin:1.6rem 0;box-shadow:0 9px 23px #13243216}
+.dec-readings h2{color:#fff7e7;font-size:clamp(1.95rem,3vw,3.25rem);margin:.3em 0}
+.dec-readings p{color:#fff7e7;font:1.08rem/1.48 Georgia,serif}
+.dec-readings p.eyebrow,.dec-readings a,.dec-readings .downloads,.dec-readings .dec-bars strong{color:#ffc247;font:600 .93rem/1.6 system-ui}
+.dec-bars{margin:1em 0}
+.dec-bars figcaption,.dec-readings small{color:#ede7d8;font:normal .93rem/1.5 system-ui}
+.dec-bars>div{display:grid;gap:10px;grid-template-columns:7em 1fr 4em;align-items:center;font:500 .9rem system-ui;margin:.55em 0}
+.dec-bars i,.dec-bars b{background:#485a68;display:block;height:.6rem;border-radius:2px}
+.dec-bars b{background:#ffc247}
+@media(max-width:950px){.part-index{grid-template-columns:1fr 1fr}.dec-readings{grid-template-columns:100%;gap:0}}
+@media(max-width:530px){.part-index a{font-size:.87rem;padding:.7em;align-items:flex-start;flex-direction:column;gap:.2em}.dec-readings .dec-bars>div{font-size:.8rem;gap:4px}.dec-readings .dec-bars strong{text-align:right}}
+
+.contents-group .group-label h3{font:700 17px/1.5 var(--sans);margin:19px 0 .65em}
+.contents-group .department-hint{font-size:1.04rem;margin:.5em 0 0}
+@media(max-width:780px){.contents-group .group-label h3{font-size:14px;text-transform:uppercase;letter-spacing:.025em;color:var(--copper)}.contents-group .to-index{margin:.4em 0}}

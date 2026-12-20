@@ -1,6 +1,6 @@
 {
-  "version": "0.32",
-  "source_sha256": "f98bad56cde1cd858f73841e5298418ebc5e317671c6ab10ae6cb0f7beb27338",
+  "version": "0.33",
+  "source_sha256": "91eea61370ec880ecbc9352cb4ae23992b459f4dd08dbc6b4fc9f844346ed200",
   "plates": {
     "living-jungle": {
       "src": "/assets/issue-01/living-jungle.webp",
@@ -158,7 +158,7 @@
       "src": "/assets/issue-01/unwalked-trail.webp",
       "width": 1500,
       "height": 500,
-      "caption": "The trail continues into unreported territory.",
+      "caption": "Three travelers pause at a bend in the trail.",
       "number": 20,
       "alt": "The three AI species pause beside a notebook at the edge of a forest trail fading into mist."
     },
@@ -339,7 +339,7 @@
       "src": "/assets/issue-01/timeline.svg",
       "width": 516,
       "height": 350,
-      "text": "SELECTED OCTOBER SIGHTINGS\n\n\nOCT 06      Mathematical output released; Large 4 preview [1]-[2]\n\nOCT 07      Haiku arrives; a mathematical association objects [3], [14]\n\nOCT 08      Gemini agent for work announced [5]\n\nOCT 13      Gemini 4 Argon app access announced [6]\n\nOCT 14      GPT-5.5 leaves selected products [7]\n\nOCT 15      Simons announces support for the mathematical community [15]\n\nOCT 16      Human mathematicians report a shorter, stronger proof [16]\n\nOCT 21      The nursery question; employment pressure [47], [79]\n\nOCT 22      Business adoption; Barclays workforce plans [70], [82]\n\nOCT 22      Elephant-Goldfish separates design and review [93]\n\nOCT 25-26   Access debated; GPT-6.1 Terra rollout [7], [17]\n\nOCT 26      Assisted capability and retained knowledge [84]\n\n\n OCTOBER 2026 / SELECTED EVENTS\n NOVEMBER + DECEMBER | OPEN FIELD NOTES"
+      "text": "SELECTED OCTOBER SIGHTINGS\n\n\nOCT 06          Mathematical output released; Large 4 preview [1]-[2]\n\nOCT 07          Haiku arrives; a mathematical association objects [3], [14]\n\nOCT 08          Gemini agent for work announced [5]\n\nOCT 13          Gemini 4 Argon app access announced [6]\n\nOCT 14          GPT-5.5 leaves selected products [7]\n\nOCT 15          Simons announces support for the mathematical community [15]\n\nOCT 16          Human mathematicians report a shorter, stronger proof [16]\n\nOCT 21          The nursery question; employment pressure [47], [79]\n\nOCT 22          Business adoption; Barclays workforce plans [70], [82]\n\nOCT 22          Elephant-Goldfish separates design and review [93]\n\nOCT 25-26       Access debated; GPT-6.1 Terra rollout [7], [17]\n\nOCT 26          Assisted capability and retained knowledge [84]\n\n\n OCTOBER 2026 / SELECTED EVENTS\n NEXT    /   NOVEMBER IN BRIEF"
     },
     "haiku": {
       "type": "chart",
