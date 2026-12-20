@@ -6,18 +6,20 @@ The public website for **https://aievoq.com**: an illustrated quarterly explorin
 
 This is a static webzine with local artwork, full reading pages and a statistical census. There are no package dependencies, trackers or server services. The contents search runs in the browser; all articles and sources remain readable without JavaScript.
 
-The complete developing first issue is at `/issues/2026-q4/`. Draft 0.31 contains 59 articles and field notes, plus front matter and workshop notes, 39 Key statistics panels, 133 numbered sources, all 27 illustrated scenes, the species and human casts, and all 26 figure placements. The contents page supports full manuscript search and department filtering. Each reading page has a permanent URL and previous/next links; citations open the matching source entry. The homepage links to the full articles.
+The complete developing first issue is at `/issues/2026-q4/`. Draft 0.32 contains 59 articles and field notes, plus front matter and a guide to the evidence, 39 Key statistics panels, 133 numbered sources, all 27 illustrated scenes, the species and human casts, and all 26 figure placements. The contents page supports full manuscript search and department filtering. Each reading page has a permanent URL and previous/next links; citations open the matching source entry. The homepage links to the full articles.
 
 The publication is web first. Q4 remains in progress, with selected evidence reviewed through November 2, 2026 and further November–December reporting still open. The preserved manuscript and artwork support a possible later print edition. The working PDF remains in the editorial workspace.
 
 The web edition reuses the three fictional species, all twenty-seven illustrated scenes, eight public-figure caricatures and the approved cover. The website uses lightweight WebP copies; charts retain their original vector shapes and labels. The original report and full-resolution artwork are maintained separately. No new images were generated for the migration.
 
-The design echoes the report with charcoal, cobalt, ivory and copper; small capsule illustrations with 3px borders; softly rounded information panels; subtle shadows; and large unframed artwork with fading edges. Native HTML disclosure controls provide optional extra detail without JavaScript. The statistics page progressively adds SVG charts and two display controls; its tables and downloads remain available without JavaScript. System fonts avoid external font requests.
+The design echoes the report with charcoal, cobalt, ivory, copper and amber; small capsule illustrations with 3px borders; softly rounded information panels; subtle shadows; and large unframed artwork with fading edges. Native HTML disclosure controls provide optional extra detail without JavaScript. The statistics page progressively adds SVG charts and two display controls; its tables and downloads remain available without JavaScript. System fonts avoid external font requests.
 
 ## Content and artwork
 
 - `index.html`: webzine home, featured articles and publication status.
 - `issues/2026-q4/`: complete contents, 61 reading sections and the combined source ledger.
+- `field.css` and `field.js` add the amber and charcoal design, mobile navigation, table labels, source finder and return links.
+- `content/edition-v0.32.json` holds the short repeat comparisons, source contexts, species codes and reading routes shared by the web and print editions. `scripts/edition.py` renders these for the web.
 - `webzine.css`, `webzine.js`: reading layouts, print stylesheet and optional contents search.
 - `content/`: exact versioned manuscript, statistics panels, figure captions and migration inventory.
 - `scripts/build_webzine.py`: dependency-free generator for the reading pages, source ledger, search index and sitemap.
@@ -96,3 +98,10 @@ Draft 0.30 adds two short developing field notes within existing articles: publi
 
 
 Draft 0.31 simplifies illustration captions, removes repeated reminders that the artwork is metaphorical, and replaces prompt-like alternative text with concise visual descriptions. Figure numbers and useful explanations remain. Statistical definitions, qualifications, frozen records, source entries and forecasts are unchanged.
+
+
+## December 19 design revision
+
+Draft 0.32 keeps the November 2 evidence cutoff and the October 30 draft forecasts. The mobile menu opens with the keyboard and closes with Escape. Following a citation saves its return address for the current tab only. Each source also links to a related article without scripting. Old article addresses stay in place when titles change.
+
+Run `python3 scripts/build_webzine.py` and `python3 scripts/check_webzine.py` after an editorial update. The generator refreshes both reading pages and shared design links on the home and statistics pages. The three quarter comparison uses the final survey window contained within each quarter. Keep the crossing September–October window separate.

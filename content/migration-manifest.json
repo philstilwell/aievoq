@@ -1,7 +1,8 @@
 {
-  "version": "0.31",
+  "version": "0.32",
   "reviewed_on": "2026-11-02",
-  "source_sha256": "a369a3b0cfaf24a95b97c476b6fb5c387bcdb84edb4dd43757a32d7bae72a940",
+  "design_updated_on": "2026-12-19",
+  "source_sha256": "f98bad56cde1cd858f73841e5298418ebc5e317671c6ab10ae6cb0f7beb27338",
   "source_sections": 94,
   "editorial_articles": 59,
   "article_pages": 61,
@@ -320,7 +321,7 @@
     },
     {
       "source_index": 52,
-      "title": "More features for the field journal",
+      "title": "The mimicry watch",
       "path": "/issues/2026-q4/more-features-for-the-field-journal/",
       "category": "The field journal"
     },
@@ -374,7 +375,7 @@
     },
     {
       "source_index": 61,
-      "title": "Our continuing workshop",
+      "title": "How to read the evidence",
       "path": "/issues/2026-q4/our-continuing-workshop/",
       "category": "About this edition"
     }

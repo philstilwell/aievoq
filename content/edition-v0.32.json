@@ -1,0 +1,454 @@
+{
+  "version": "0.32",
+  "accent": "#FFC247",
+  "callbacks": {
+    "18": {
+      "key": "math-catalogue",
+      "origin": 9,
+      "value": "721",
+      "copy": "Manuscripts in 373 related families on October 27. The catalogue records submissions at different stages of checking. [11]"
+    },
+    "19": {
+      "key": "haiku",
+      "origin": 7,
+      "value": "+56.7 points",
+      "copy": "Anthropic reported 72.4% versus 15.7% for Haiku 5.5 and 4.5 on the same computer-use test, October 7. [3]"
+    },
+    "25": {
+      "key": "learning",
+      "origin": 23,
+      "value": "−17%",
+      "copy": "Unaided exam grades for one group after assisted practice, compared with the control group in a school study published in 2025. [44]"
+    },
+    "26": {
+      "key": "employment",
+      "origin": 12,
+      "value": "−3.7%",
+      "copy": "Annual employment change in highly AI-exposed jobs, ages 22–25, September 2026. The least-exposed group grew 0.2%. [79]"
+    },
+    "28": {
+      "key": "employment",
+      "origin": 12,
+      "value": "−3.7%",
+      "copy": "Annual employment change in highly AI-exposed jobs, ages 22–25, September 2026. The least-exposed group grew 0.2%. [79]"
+    },
+    "29": {
+      "key": "employment",
+      "origin": 12,
+      "value": "−3.7%",
+      "copy": "Annual employment change in highly AI-exposed jobs, ages 22–25, September 2026. The least-exposed group grew 0.2%. [79]"
+    },
+    "32": {
+      "key": "adoption",
+      "origin": 11,
+      "value": "24.6%",
+      "copy": "U.S. employer businesses reporting recent AI use, September 21–October 4. The window spans Q3 and Q4. [86]"
+    },
+    "33": {
+      "key": "workplace-gains",
+      "origin": 27,
+      "value": "+15%",
+      "copy": "Average increase in issues resolved per hour with AI access in a study of 5,172 customer support agents published in 2025. [46]"
+    },
+    "36": {
+      "key": "energy",
+      "origin": 16,
+      "value": "485 TWh",
+      "copy": "Estimated 2025 electricity use across all data centres worldwide. This includes work unrelated to AI. [74]"
+    },
+    "38": {
+      "key": "prices",
+      "origin": 14,
+      "value": "$0.225",
+      "copy": "Haiku 5.5 list price for the fixed text basket on October 28. The same basket cost $2.250 for GPT-6.1 Terra. [4] [7]"
+    },
+    "40": {
+      "key": "math-catalogue",
+      "origin": 9,
+      "value": "721",
+      "copy": "Manuscripts in 373 related families on October 27. The catalogue records submissions at different stages of checking. [11]"
+    },
+    "41": {
+      "key": "funding",
+      "origin": 22,
+      "value": "$15 million",
+      "copy": "Combined money and resources committed on October 15 to help mathematicians examine AI work. [15]"
+    },
+    "48": {
+      "key": "haiku",
+      "origin": 7,
+      "value": "+56.7 points",
+      "copy": "Anthropic reported 72.4% versus 15.7% for Haiku 5.5 and 4.5 on the same computer-use test, October 7. [3]"
+    },
+    "49": {
+      "key": "prices",
+      "origin": 14,
+      "value": "$0.225",
+      "copy": "Haiku 5.5 list price for the fixed text basket on October 28. The same basket cost $2.250 for GPT-6.1 Terra. [4] [7]"
+    }
+  },
+  "routes": {
+    "15": [
+      [
+        "Reading the river",
+        "Visits"
+      ],
+      [
+        "Follow the clicks",
+        "Shares"
+      ],
+      [
+        "A busy river",
+        "Search revenue"
+      ],
+      [
+        "Software:",
+        "Software"
+      ],
+      [
+        "New plumage",
+        "AI sales"
+      ],
+      [
+        "The permanent",
+        "Measures"
+      ]
+    ],
+    "34": [
+      [
+        "First encounters",
+        "1–3"
+      ],
+      [
+        "Finding a use",
+        "4–6"
+      ],
+      [
+        "Changing the work",
+        "7–9"
+      ],
+      [
+        "Three paths",
+        "Exceptions"
+      ],
+      [
+        "Frequency of use",
+        "Frequency"
+      ],
+      [
+        "Barriers to",
+        "Barriers"
+      ],
+      [
+        "Reported benefits",
+        "Benefits"
+      ],
+      [
+        "The 100-times",
+        "Productivity"
+      ]
+    ],
+    "35": [
+      [
+        "Who checks",
+        "Review"
+      ],
+      [
+        "When suspicion",
+        "Trust"
+      ],
+      [
+        "Torvalds",
+        "Torvalds"
+      ],
+      [
+        "A right to",
+        "Dissent"
+      ]
+    ],
+    "59": [
+      [
+        "Next quarter",
+        "Q1 2027"
+      ],
+      [
+        "Next year",
+        "Full year"
+      ],
+      [
+        "A window",
+        "Evidence dates"
+      ]
+    ],
+    "60": [
+      [
+        "The recurring",
+        "Scoring"
+      ],
+      [
+        "The first",
+        "Deadlines"
+      ],
+      [
+        "No moving",
+        "Rules"
+      ]
+    ]
+  },
+  "display": {
+    "52": "The mimicry watch",
+    "61": "How to read the evidence"
+  },
+  "hero": {
+    "7": "LF-01",
+    "8": "RO-01",
+    "9": "PW-01"
+  },
+  "toc": [
+    [
+      "THE TRAIL",
+      [
+        [
+          17,
+          "October at a glance"
+        ],
+        [
+          18,
+          "When papers fall like rain"
+        ],
+        [
+          23,
+          "Who trains the next generation?"
+        ],
+        [
+          26,
+          "The shrinking habitat"
+        ],
+        [
+          31,
+          "The elephant and the goldfish"
+        ],
+        [
+          34,
+          "Nine responses to AI"
+        ],
+        [
+          35,
+          "Fork it"
+        ],
+        [
+          40,
+          "Mathematics after the rain"
+        ],
+        [
+          42,
+          "The Naturalist Was Wrong"
+        ],
+        [
+          54,
+          "November and December"
+        ]
+      ]
+    ],
+    [
+      "THE CENSUS",
+      [
+        [
+          10,
+          "Five measures to watch"
+        ],
+        [
+          11,
+          "Business adoption"
+        ],
+        [
+          12,
+          "Employment"
+        ],
+        [
+          13,
+          "Mathematical capability"
+        ],
+        [
+          14,
+          "Operating prices"
+        ],
+        [
+          15,
+          "Neighboring habitats"
+        ],
+        [
+          16,
+          "Electricity demand"
+        ],
+        [
+          32,
+          "Who comes to drink?"
+        ],
+        [
+          36,
+          "Capacity and demand"
+        ],
+        [
+          49,
+          "The price of an improvement"
+        ]
+      ]
+    ],
+    [
+      "THE FIELD GUIDE",
+      [
+        [
+          2,
+          "Welcome to the jungle"
+        ],
+        [
+          3,
+          "Why evolution?"
+        ],
+        [
+          7,
+          "The Ledgerfinch"
+        ],
+        [
+          8,
+          "The Relay Octopus"
+        ],
+        [
+          9,
+          "The Proofweaver"
+        ],
+        [
+          50,
+          "The speciation hearing"
+        ],
+        [
+          55,
+          "The human cast"
+        ],
+        [
+          59,
+          "The next season"
+        ],
+        [
+          60,
+          "The scorecard"
+        ],
+        [
+          62,
+          "Sources and notes"
+        ]
+      ]
+    ]
+  ],
+  "links": {
+    "15": [
+      11,
+      35
+    ],
+    "34": [
+      12,
+      26,
+      35
+    ],
+    "35": [
+      34,
+      50
+    ],
+    "7": [
+      14,
+      19
+    ],
+    "8": [
+      20,
+      53
+    ],
+    "9": [
+      18,
+      40
+    ],
+    "18": [
+      9,
+      40
+    ],
+    "59": [
+      47,
+      60
+    ],
+    "60": [
+      47,
+      59
+    ],
+    "54": [
+      36,
+      15
+    ],
+    "17": [
+      18,
+      54
+    ],
+    "2": [
+      17,
+      10,
+      7
+    ],
+    "1": [
+      17,
+      10,
+      7
+    ],
+    "10": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "12": [
+      26,
+      29,
+      30
+    ],
+    "26": [
+      12,
+      27,
+      34
+    ],
+    "40": [
+      18,
+      22
+    ],
+    "46": [
+      47,
+      60
+    ],
+    "50": [
+      51,
+      35
+    ],
+    "52": [
+      53,
+      21
+    ],
+    "3": [
+      4,
+      5,
+      6
+    ]
+  },
+  "source_context": {
+    "18": 55,
+    "19": 55,
+    "20": 56,
+    "21": 56,
+    "22": 57,
+    "23": 57,
+    "24": 58,
+    "25": 58,
+    "88": 12,
+    "110": 35,
+    "111": 35,
+    "112": 35
+  }
+}
