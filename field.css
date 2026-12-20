@@ -218,3 +218,40 @@ h1 em,.forecast-hero h1 em{font-family:Georgia,serif;font-style:italic;font-weig
 .contents-group .group-label h3{font:700 17px/1.5 var(--sans);margin:19px 0 .65em}
 .contents-group .department-hint{font-size:1.04rem;margin:.5em 0 0}
 @media(max-width:780px){.contents-group .group-label h3{font-size:14px;text-transform:uppercase;letter-spacing:.025em;color:var(--copper)}.contents-group .to-index{margin:.4em 0}}
+
+/* International field notes and the OpenRouter comparison. */
+.world-field,.open-shares {
+  color:#fff8e7; background:#132432; border-radius:14px;
+  box-shadow:0 9px 22px #13243221;
+  margin:1.6rem 0 2.25rem; padding:clamp(1rem,3.2vw,2rem);
+}
+.world-field {display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:2rem}
+.world-field div p,.open-shares figcaption span {
+  display:block; color:#ffc247; text-transform:uppercase; letter-spacing:.09em;
+  font:700 .79rem/1.4 ui-monospace,monospace; margin:0 0 .75rem;
+}
+.world-field h3 {font:normal clamp(1.8rem,3.6vw,3.3rem)/1.06 Georgia,serif; color:#fff8e7; margin:0 0 1rem}
+.world-field nav {display:grid}
+.world-field nav a {color:#fff8e7;border-bottom:1px solid #ffffff35;padding:.45rem 0;text-decoration:none}
+.world-field div a,.open-shares .lab-data a,.world-field nav a:hover {color:#ffc247;text-underline-offset:.19em}
+.world-field a {font:600 1rem/1.45 system-ui,sans-serif}
+figure.open-shares {text-align:left;max-width:100%;box-sizing:border-box;font:400 1rem/1.55 system-ui,sans-serif}
+figure.open-shares figcaption {text-align:left; font:inherit; color:#fff8e7; padding:0; margin:0 0 1.1rem}
+.open-shares figcaption strong {display:block;font:normal clamp(1.55rem,3.1vw,2.35rem)/1.1 Georgia,serif;margin-bottom:.5rem}
+.lab-row {display:grid;grid-template-columns:8rem 1fr;gap:1rem;align-items:center;padding:.8rem 0;border-top:1px solid #ffffff38}
+.lab-bar {display:grid;grid-template-columns:5rem 1fr 3rem;align-items:center;gap:.6rem;font-size:.94rem}
+.lab-bar strong {font-variant-numeric:tabular-nums;text-align:right}
+.lab-bar i,.lab-bar i b {display:block;height:.62rem;background:#405361;border-radius:2px}
+.lab-bar i b {background:#fff8e7}
+.lab-bar.tokens i b {background:#ffc247}
+.lab-notes,.lab-data {font-size:.92rem}
+.lab-data {margin-top:.7rem;display:flex;gap:.4rem 1.5rem;flex-wrap:wrap}
+#open-weights {max-width:52rem;margin:3rem auto;padding:0 .4rem}
+#open-weights h2 {font:normal clamp(2rem,4vw,3.2rem)/1.04 Georgia,serif;margin:.6rem 0}
+#open-weights p:not(.eyebrow) {font-size:1.12rem;line-height:1.55}
+#open-weights .open-shares {margin-bottom:1rem}
+#open-weights>a {color:#1255c7;text-decoration:underline}
+@media(max-width:720px){
+  .world-field,.lab-row {grid-template-columns:1fr;gap:.45rem}
+  .lab-bar{gap:.38rem;grid-template-columns:4.8rem 1fr 2.25rem}
+}

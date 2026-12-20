@@ -1,6 +1,6 @@
 {
-  "version": "0.33",
-  "source_sha256": "91eea61370ec880ecbc9352cb4ae23992b459f4dd08dbc6b4fc9f844346ed200",
+  "version": "0.34",
+  "source_sha256": "a32c277358f7657bfa8292ce58e606c08e5bb6620915c0509d17b473326f99ab",
   "plates": {
     "living-jungle": {
       "src": "/assets/issue-01/living-jungle.webp",
@@ -339,7 +339,7 @@
       "src": "/assets/issue-01/timeline.svg",
       "width": 516,
       "height": 350,
-      "text": "SELECTED OCTOBER SIGHTINGS\n\n\nOCT 06          Mathematical output released; Large 4 preview [1]-[2]\n\nOCT 07          Haiku arrives; a mathematical association objects [3], [14]\n\nOCT 08          Gemini agent for work announced [5]\n\nOCT 13          Gemini 4 Argon app access announced [6]\n\nOCT 14          GPT-5.5 leaves selected products [7]\n\nOCT 15          Simons announces support for the mathematical community [15]\n\nOCT 16          Human mathematicians report a shorter, stronger proof [16]\n\nOCT 21          The nursery question; employment pressure [47], [79]\n\nOCT 22          Business adoption; Barclays workforce plans [70], [82]\n\nOCT 22          Elephant-Goldfish separates design and review [93]\n\nOCT 25-26       Access debated; GPT-6.1 Terra rollout [7], [17]\n\nOCT 26          Assisted capability and retained knowledge [84]\n\n\n OCTOBER 2026 / SELECTED EVENTS\n NEXT    /   NOVEMBER IN BRIEF"
+      "text": "SELECTED OCTOBER SIGHTINGS\n\n\nOCT 06          Mathematical output released; Large 4 preview [1]-[2]\nOCT 07          Haiku arrives; a mathematical association objects [3], [14]\nOCT 08          Gemini agent for work announced [5]\nOCT 13          Gemini 4 Argon app access announced [6]\nOCT 14          GPT-5.5 leaves selected products [7]\nOCT 15          Simons announces support for the mathematical community [15]\nOCT 15          Shanghai’s proof story and Abu Dhabi’s Jais 3 [198], [215]\nOCT 16          Human mathematicians report a shorter, stronger proof [16]\nOCT 21          The nursery question; employment pressure [47], [79]\nOCT 22          Business adoption; Barclays workforce plans [70], [82]\nOCT 22          Elephant-Goldfish separates design and review [93]\nOCT 25-26       Access debated; GPT-6.1 Terra rollout [7], [17]\nOCT 26          Assisted capability and retained knowledge [84]\n\n\n OCTOBER 2026 / SELECTED EVENTS\n NEXT    /   NOVEMBER IN BRIEF"
     },
     "haiku": {
       "type": "chart",

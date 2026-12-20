@@ -15,7 +15,7 @@ import edition
 ROOT = Path(__file__).resolve().parents[1]
 BASE = '/issues/2026-q4/'
 ORIGIN = 'https://aievoq.com'
-VERSION = '0.33'
+VERSION = '0.34'
 CSS_VERSION = hashlib.sha256((ROOT/'webzine.css').read_bytes()).hexdigest()[:12]
 DATE = '2026-12-19'
 REVIEW_DATE = 'December 19, 2026'
@@ -30,6 +30,7 @@ def slug(text):
     if text=='October in brief':return 'october-the-trail-so-far'
     if text=='November in brief':return 'november-december'
     # Keep the already published address when the headline changes.
+    if text == 'Riemann and the rush of proofs':return 'what-did-the-spider-catch'
     if text == 'The mimicry watch':return 'more-features-for-the-field-journal'
     if text == 'How to read the evidence':return 'our-continuing-workshop'
     if text == 'Fork it: the right for purists to branch':

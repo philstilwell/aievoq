@@ -1,16 +1,16 @@
 {
-  "version": "0.33",
+  "version": "0.34",
   "reviewed_on": "2026-12-19",
   "design_updated_on": "2026-12-19",
-  "source_sha256": "91eea61370ec880ecbc9352cb4ae23992b459f4dd08dbc6b4fc9f844346ed200",
-  "source_sections": 106,
-  "editorial_articles": 65,
-  "article_pages": 67,
-  "concept_panels": 65,
-  "statistic_panels": 44,
-  "source_count": 189,
-  "source_sections_count": 39,
-  "plate_placements": 41,
+  "source_sha256": "a32c277358f7657bfa8292ce58e606c08e5bb6620915c0509d17b473326f99ab",
+  "source_sections": 117,
+  "editorial_articles": 70,
+  "article_pages": 72,
+  "concept_panels": 70,
+  "statistic_panels": 49,
+  "source_count": 225,
+  "source_sections_count": 45,
+  "plate_placements": 43,
   "figure_placements": 26,
   "pages": [
     {
@@ -53,6 +53,12 @@
       "source_index": 66,
       "title": "The December readings",
       "path": "/issues/2026-q4/the-december-readings/",
+      "category": "By the numbers"
+    },
+    {
+      "source_index": 68,
+      "title": "China’s open models travel",
+      "path": "/issues/2026-q4/chinas-open-models-travel/",
       "category": "By the numbers"
     },
     {
@@ -182,9 +188,27 @@
       "category": "Discovery & tools"
     },
     {
+      "source_index": 69,
+      "title": "A proof takes flight in Shanghai",
+      "path": "/issues/2026-q4/a-proof-takes-flight-in-shanghai/",
+      "category": "Discovery & tools"
+    },
+    {
       "source_index": 63,
-      "title": "What did the spider catch?",
+      "title": "Riemann and the rush of proofs",
       "path": "/issues/2026-q4/what-did-the-spider-catch/",
+      "category": "Discovery & tools"
+    },
+    {
+      "source_index": 70,
+      "title": "After mathematics",
+      "path": "/issues/2026-q4/after-mathematics/",
+      "category": "Discovery & tools"
+    },
+    {
+      "source_index": 72,
+      "title": "A local ear",
+      "path": "/issues/2026-q4/a-local-ear/",
       "category": "Discovery & tools"
     },
     {
@@ -221,6 +245,12 @@
       "source_index": 26,
       "title": "The shrinking habitat",
       "path": "/issues/2026-q4/the-shrinking-habitat/",
+      "category": "People & work"
+    },
+    {
+      "source_index": 71,
+      "title": "China’s taxis take root",
+      "path": "/issues/2026-q4/chinas-taxis-take-root/",
       "category": "People & work"
     },
     {

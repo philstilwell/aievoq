@@ -4,7 +4,7 @@ from pathlib import Path
 import re,json,hashlib
 ROOT=Path(__file__).resolve().parents[1]
 BASE='/issues/2026-q4/'
-INFO=json.loads((ROOT/'content/edition-v0.33.json').read_text())
+INFO=json.loads((ROOT/'content/edition-v0.34.json').read_text())
 OUTLOOK=json.loads((ROOT/'forecasts/data/forecast-register-2026-10-30.json').read_text())['forecasts']
 ASSETS=json.loads((ROOT/'content/web-assets.json').read_text())
 def assets():
@@ -30,8 +30,22 @@ def winter():
     return f'''<div class="winter-question"><div><span>Draft probability</span><strong>{round(q["probability"]*100)}%</strong><small>October 30, 2026</small></div><div><span>Q01 &nbsp; / &nbsp; January–March 2027</span><h3>Who comes back to drink?</h3><p>{escape(q['claim'])}</p><a href="/forecasts/#q01">Evidence due May 31, 2027 ↗</a></div></div>'''
 def route(articles,nums,caption):
     return f'<nav class="trail-links" aria-label="{caption}"><span>{caption}</span>'+''.join(f'<a href="{BASE}{articles[i-1]["slug"]}/">{escape(name(articles[i-1]))} <b aria-hidden="true">↗</b></a>' for i in nums)+'</nav>'
+def open_shares():
+    groups=[]
+    for row in INFO['open_shares']:
+        bars=''
+        for field,label in [('tokens','Tokens'),('spend','Spending')]:
+            value=row[field]
+            bars+=f'<div class="lab-bar {field}"><span>{label}</span><i aria-hidden="true"><b style="width:{value*2}%"></b></i><strong>{value}%</strong></div>'
+        groups.append(f'<div class="lab-row"><b>{escape(row["lab"])}</b><div>{bars}</div></div>')
+    return (f'<figure class="open-shares"><figcaption><span>OpenRouter · Dec 2025 – Nov 2026</span>'
+            f'<strong>DeepSeek and Moonshot AI by volume and spending</strong>Two Chinese labs and their shares of open-weight activity. Tokens are pieces of text. Each bar runs from 0 to 50%.</figcaption>{"".join(groups)}'
+            f'<div class="lab-notes">Each share uses its own total, tokens or spending. Unidentified models excluded.</div>'
+            f'<div class="lab-data"><a href="{BASE}sources/#source-190">OpenRouter · Dec 8 [190]</a>'
+            '<a download href="/statistics/data/open-models-2026-12-19.csv">Download data (CSV) ↓</a></div></figure>')
+
 def paths(articles):
-    return '<div class="paths">'+route(articles,[17,54,62],'By month')+route(articles,[63,26,59],'Three stories to start')+route(articles,[7,8,9],'By species')+route(articles,[10,66,15],'By the numbers')+'</div>'
+    return '<div class="paths">'+route(articles,[17,54,62],'By month')+route(articles,[69,63,70],'The mathematics upheaval')+route(articles,[68,71,72,25],'Across borders')+route(articles,[26,59],'Work and the next season')+route(articles,[7,8,9],'By species')+route(articles,[10,66,15],'By the numbers')+'</div>'
 def prepare(a,body,articles):
     key=str(a['index'])
     if key in INFO['hero']:
@@ -46,6 +60,7 @@ def prepare(a,body,articles):
         msg={'11':'Four newer surveys are now available.', '15':'Some visits lost their source labels. New software revenue reports are in.', '59':'The survey and referral measures need a comparability check before the drafts are locked.', '60':'The survey and referral measures need a comparability check before the drafts are locked.', '32':'See the four subsequent survey windows.', '34':'The employer survey tracks use separately from these nine behaviors.'}.get(key,'The September baseline now has October and November follow-ups.')
         stop=body.find('</aside>')+8
         body=body[:stop]+f'<p class="update-link"><a href="{BASE}the-december-readings/">December update ↗</a> {msg}</p>'+body[stop:]
+    if key=='68':body=body.replace('</aside>','</aside>'+open_shares(),1)
     if key=='11':body=body.replace('</h2>','</h2>'+trend(),1)
     if key=='59':
         start=body.index('<aside class="key-statistics')
@@ -93,6 +108,14 @@ def update_landing():
         if name=='statistics/index.html':
             html=re.sub('<!-- winter -->.*?<!-- /winter -->','',html,flags=re.S)
             html=html.replace('<p class="reading-note">',winter_readings()+'<p class="reading-note">',1)
+            html=re.sub('<!-- open weights -->.*?<!-- /open weights -->','',html,flags=re.S)
+            if 'href="#open-weights"' not in html:
+                html=html.replace('<a href="#adoption">01 Adoption</a>','<a href="#open-weights">Open models</a><a href="#adoption">01 Adoption</a>')
+            view=(f'<!-- open weights --><section id="open-weights"><p class="eyebrow">China / Models that travel</p>'
+                  f'<h2>Where open models come from</h2>'
+                  f'<p>Seven labs based in China supplied the models that processed 83% of OpenRouter’s identified open-weight tokens in the year through November. Open weights let others download and adapt a model’s learned settings under its license.</p>'
+                  f'{open_shares()}<a href="{BASE}chinas-open-models-travel/">How a model from China learned Wolof →</a></section><!-- /open weights -->')
+            html=html.replace('<div id="census-compare">',view+'<div id="census-compare">',1)
         path.write_text(html)
 
 def winter_readings():
