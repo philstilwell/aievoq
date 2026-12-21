@@ -1,6 +1,6 @@
 {
-  "version": "0.35",
-  "source_sha256": "83b47f7f9b7a1e1d2abd7c5e963ad256f0967cb4e38f3ee874665f18a250adbc",
+  "version": "0.36",
+  "source_sha256": "3cdaa6a1968e6c36afa5ed732ca83e814e4a05a5585dbb685f8ecb6c1b892557",
   "plates": {
     "living-jungle": {
       "src": "/assets/issue-01/living-jungle.webp",
@@ -227,6 +227,15 @@
       "number": 28,
       "alt": "A blue and copper Proofweaver on an oak branch draws golden silk from its web through a DNA double helix, around a cell and out to a ringed planet and spiral galaxy.",
       "full_size": "/assets/issue-01/after-mathematics-original.png"
+    },
+    "open-models-travel": {
+      "src": "/assets/issue-01/open-models-travel.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "The seed is Alibaba’s Qwen3. One new shoot is a model that reads and writes Wolof.",
+      "number": 29,
+      "alt": "A Ledgerfinch flies above the Great Wall as a Relay Octopus scatters winged seeds across the sea. A Proofweaver catches one on a silk thread near seedlings and a baobab.",
+      "full_size": "/assets/issue-01/open-models-travel-original.png"
     }
   },
   "figures": {

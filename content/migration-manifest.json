@@ -1,16 +1,16 @@
 {
-  "version": "0.35",
+  "version": "0.36",
   "reviewed_on": "2026-12-19",
-  "design_updated_on": "2026-12-19",
-  "source_sha256": "83b47f7f9b7a1e1d2abd7c5e963ad256f0967cb4e38f3ee874665f18a250adbc",
-  "source_sections": 117,
-  "editorial_articles": 70,
-  "article_pages": 72,
-  "concept_panels": 70,
-  "statistic_panels": 49,
-  "source_count": 225,
-  "source_sections_count": 45,
-  "plate_placements": 44,
+  "design_updated_on": "2026-12-20",
+  "source_sha256": "3cdaa6a1968e6c36afa5ed732ca83e814e4a05a5585dbb685f8ecb6c1b892557",
+  "source_sections": 119,
+  "editorial_articles": 71,
+  "article_pages": 73,
+  "concept_panels": 71,
+  "statistic_panels": 50,
+  "source_count": 232,
+  "source_sections_count": 46,
+  "plate_placements": 45,
   "figure_placements": 26,
   "pages": [
     {
@@ -414,6 +414,12 @@
       "title": "Letters from the Undergrowth",
       "path": "/issues/2026-q4/letters-from-the-undergrowth/",
       "category": "Evolution & surprises"
+    },
+    {
+      "source_index": 73,
+      "title": "Who saw the storm coming?",
+      "path": "/issues/2026-q4/who-saw-the-storm-coming/",
+      "category": "Forecasts & evidence"
     },
     {
       "source_index": 46,

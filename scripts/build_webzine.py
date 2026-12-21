@@ -15,9 +15,9 @@ import edition
 ROOT = Path(__file__).resolve().parents[1]
 BASE = '/issues/2026-q4/'
 ORIGIN = 'https://aievoq.com'
-VERSION = '0.35'
+VERSION = '0.36'
 CSS_VERSION = hashlib.sha256((ROOT/'webzine.css').read_bytes()).hexdigest()[:12]
-DATE = '2026-12-19'
+DATE = '2026-12-20'
 REVIEW_DATE = 'December 19, 2026'
 SOURCE = ROOT/'content'/f'q4-2026-v{VERSION}.md'
 raw = SOURCE.read_text()
@@ -129,12 +129,12 @@ def render(section,source_mode=False,idx=None):
         if m:
             item=assets['plates'][m[1]]
             cls='editorial-plate editorial-plate-small' if int(m[2])<=100 else 'editorial-plate'
-            artwork=image(item,item['alt'],eager=(m[1]=='after-mathematics'))
+            artwork=image(item,item['alt'],eager=(m[1] in ('after-mathematics','open-models-travel')))
             full_link=''
             if item.get('full_size'):
                 href=escape(item['full_size'],quote=True)
                 artwork=f'<a href="{href}" aria-label="Open illustration at full size">{artwork}</a>'
-                label='View full-size illustration' if m[1]=='after-mathematics' else 'View full-size overview'
+                label='View full-size illustration' if m[1] in ('after-mathematics','open-models-travel') else 'View full-size overview'
                 full_link=f' <a href="{href}">{label}</a>'
             out.append(f'<figure class="{cls}">'+artwork+f'<figcaption><span>Figure {item["number"]:02}</span> {inline(item["caption"])}{full_link}</figcaption></figure>');continue
         if line.startswith('|'):
@@ -198,7 +198,7 @@ for pos,a in enumerate(reading):
     if a['index']==59:
         header='<div class="season-intro">'+header.split('<article class="reading-article">')[0]+'</div><article class="reading-article"><section class="season-night">'+header.split('<article class="reading-article">')[1]
         body=body.replace('<aside class="key-statistics"','</section><aside class="key-statistics"',1)
-    if a['index'] in (7,8,9,59,15,70):header=header.replace('class="reading-article"','class="reading-article wide-story"')
+    if a['index'] in (7,8,9,59,15,68,70):header=header.replace('class="reading-article"','class="reading-article wide-story"')
     # Give every actual citation an address so a reader can return from the source.
     count=iter(range(1,9999))
 

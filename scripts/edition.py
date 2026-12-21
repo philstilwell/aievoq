@@ -4,7 +4,7 @@ from pathlib import Path
 import re,json,hashlib
 ROOT=Path(__file__).resolve().parents[1]
 BASE='/issues/2026-q4/'
-INFO=json.loads((ROOT/'content/edition-v0.35.json').read_text())
+INFO=json.loads((ROOT/'content/edition-v0.36.json').read_text())
 OUTLOOK=json.loads((ROOT/'forecasts/data/forecast-register-2026-10-30.json').read_text())['forecasts']
 ASSETS=json.loads((ROOT/'content/web-assets.json').read_text())
 def assets():
@@ -45,7 +45,7 @@ def open_shares():
             '<a download href="/statistics/data/open-models-2026-12-19.csv">Download data (CSV) ↓</a></div></figure>')
 
 def paths(articles):
-    return '<div class="paths">'+route(articles,[17,54,62],'By month')+route(articles,[69,63,70],'The mathematics upheaval')+route(articles,[68,71,72,25],'Across borders')+route(articles,[26,59],'Work and the next season')+route(articles,[7,8,9],'By species')+route(articles,[10,66,15],'By the numbers')+'</div>'
+    return '<div class="paths">'+route(articles,[17,54,62],'By month')+route(articles,[69,63,70],'The mathematics upheaval')+route(articles,[68,71,72,25],'Across borders')+route(articles,[26,73,59],'Work and the next season')+route(articles,[7,8,9],'By species')+route(articles,[10,66,15],'By the numbers')+'</div>'
 def prepare(a,body,articles):
     key=str(a['index'])
     if key in INFO['hero']:
@@ -61,6 +61,9 @@ def prepare(a,body,articles):
         stop=body.find('</aside>')+8
         body=body[:stop]+f'<p class="update-link"><a href="{BASE}the-december-readings/">December update ↗</a> {msg}</p>'+body[stop:]
     if key=='68':body=body.replace('</aside>','</aside>'+open_shares(),1)
+    if key=='73':
+        download='<p class="update-link"><a download href="/statistics/data/forecastbench-2026-12-17.csv">Download the four comparison rows (CSV) ↓</a> Selected scores and question counts from ForecastBench · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>'
+        body=body.replace('</table></div>','</table></div>'+download,1)
     if key=='11':body=body.replace('</h2>','</h2>'+trend(),1)
     if key=='59':
         start=body.index('<aside class="key-statistics')
@@ -84,7 +87,7 @@ def forecast_hero(html):
     e=html.index('<section id="outlook"')
     art=re.search('<figure>.*?</figure>',html[s:e],re.S)[0]
     html=html.replace('<section id="outlook"', '<p class="update-link"><a href="/issues/2026-q4/the-december-readings/">December evidence ↗</a> The business survey uses a new label for AI and some chatbot visits lost their labels. Check comparability before locking Q01, Y01 and Y02.</p><section id="outlook"')
-    return html[:s]+'''<section class="forecast-hero"><p class="eyebrow">Forecasts &amp; accountability &nbsp; / &nbsp; October 30 draft</p><h1>The next <em>season.</em></h1><div class="concept-intro"><span class="concept-label">AI concept</span><p>A forecast names an outcome, a deadline and a test. The probability is an editorial judgment. Each prediction stays on record so readers can see how well it held up.</p></div>'''+art+winter().replace('/forecasts/#q01','#q01')+'''<div class="issue-actions"><a class="button" href="#outlook">Explore six drafts ↓</a><a href="#scorecard">View the scorecard</a></div></section>'''+html[e:]
+    return html[:s]+'''<section class="forecast-hero"><p class="eyebrow">Forecasts &amp; accountability &nbsp; / &nbsp; October 30 draft</p><h1>The next <em>season.</em></h1><div class="concept-intro"><span class="concept-label">AI concept</span><p>A forecast names an outcome, a deadline and a test. The probability is an editorial judgment. Each prediction stays on record so readers can see how well it held up.</p></div>'''+art+winter().replace('/forecasts/#q01','#q01')+'''<div class="issue-actions"><a class="button" href="#outlook">Explore six drafts ↓</a><a href="#scorecard">View the scorecard</a><a href="/issues/2026-q4/who-saw-the-storm-coming/">AI vs. expert forecasters →</a></div></section>'''+html[e:]
 def update_landing():
     for name in ['index.html','statistics/index.html']:
         path=ROOT/name
