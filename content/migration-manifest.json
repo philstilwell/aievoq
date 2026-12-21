@@ -1,17 +1,17 @@
 {
-  "version": "0.36",
+  "version": "0.37",
   "reviewed_on": "2026-12-19",
   "design_updated_on": "2026-12-20",
-  "source_sha256": "3cdaa6a1968e6c36afa5ed732ca83e814e4a05a5585dbb685f8ecb6c1b892557",
+  "source_sha256": "ab4011cec1dfac4f09babe9d96f3380154841da3a46ede02af5de6d700de080c",
   "source_sections": 119,
   "editorial_articles": 71,
   "article_pages": 73,
   "concept_panels": 71,
-  "statistic_panels": 50,
+  "statistic_panels": 53,
   "source_count": 232,
   "source_sections_count": 46,
-  "plate_placements": 45,
-  "figure_placements": 26,
+  "plate_placements": 48,
+  "figure_placements": 25,
   "pages": [
     {
       "source_index": 1,
@@ -28,13 +28,13 @@
     {
       "source_index": 17,
       "title": "October in brief",
-      "path": "/issues/2026-q4/october-the-trail-so-far/",
+      "path": "/issues/2026-q4/october-in-brief/",
       "category": "Quarter in brief"
     },
     {
       "source_index": 54,
       "title": "November in brief",
-      "path": "/issues/2026-q4/november-december/",
+      "path": "/issues/2026-q4/november-in-brief/",
       "category": "Quarter in brief"
     },
     {

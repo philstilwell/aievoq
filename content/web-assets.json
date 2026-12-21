@@ -1,6 +1,6 @@
 {
-  "version": "0.36",
-  "source_sha256": "3cdaa6a1968e6c36afa5ed732ca83e814e4a05a5585dbb685f8ecb6c1b892557",
+  "version": "0.37",
+  "source_sha256": "ab4011cec1dfac4f09babe9d96f3380154841da3a46ede02af5de6d700de080c",
   "plates": {
     "living-jungle": {
       "src": "/assets/issue-01/living-jungle.webp",
@@ -236,6 +236,15 @@
       "number": 29,
       "alt": "A Ledgerfinch flies above the Great Wall as a Relay Octopus scatters winged seeds across the sea. A Proofweaver catches one on a silk thread near seedlings and a baobab.",
       "full_size": "/assets/issue-01/open-models-travel-original.png"
+    },
+    "storm-watch": {
+      "src": "/assets/issue-01/storm-watch.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "The storm is easy to see. Will it reach the lighthouse before dusk?",
+      "number": 30,
+      "alt": "Wind lifts oak leaves past the Ledgerfinch. The Relay Octopus holds a wind gauge and the Proofweaver touches its wet web. Two forecasters check the horizon and a barometer as lightning flashes offshore.",
+      "full_size": "/assets/issue-01/storm-watch-original.png"
     }
   },
   "figures": {

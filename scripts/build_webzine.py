@@ -15,7 +15,7 @@ import edition
 ROOT = Path(__file__).resolve().parents[1]
 BASE = '/issues/2026-q4/'
 ORIGIN = 'https://aievoq.com'
-VERSION = '0.36'
+VERSION = '0.37'
 CSS_VERSION = hashlib.sha256((ROOT/'webzine.css').read_bytes()).hexdigest()[:12]
 DATE = '2026-12-20'
 REVIEW_DATE = 'December 19, 2026'
@@ -27,8 +27,6 @@ OUT = ROOT/BASE.strip('/')
 OUT.mkdir(parents=True,exist_ok=True)
 
 def slug(text):
-    if text=='October in brief':return 'october-the-trail-so-far'
-    if text=='November in brief':return 'november-december'
     # Keep the already published address when the headline changes.
     if text == 'Riemann and the rush of proofs':return 'what-did-the-spider-catch'
     if text == 'The mimicry watch':return 'more-features-for-the-field-journal'
@@ -107,6 +105,8 @@ def statistics(key,idx):
     d=panels[key]
     head=f'<p class="key-statistics-title">Key statistics</p><p class="key-statistics-scope">{inline(d["scope"])}</p><dl>'+''.join(f'<div><dt>{inline(m["label"])}</dt><dd>{inline(m["value"])}</dd></div>' for m in d['metrics'])+'</dl>'
     bottom=f'<p class="key-statistics-comparison">{inline(d["comparison"])}</p><p class="key-statistics-limit">{inline(d["limits"])}</p><p class="key-statistics-source">{inline(d["source"])} '+', '.join(inline(f'[{n}]') for n in d['refs'])+'</p>'
+    if str(idx) in edition.INFO['months']:
+        return edition.month_feature(inline,idx,head+bottom)
     if str(idx) in edition.INFO['callbacks']:
         return edition.callout(inline,articles[idx-1],head+bottom,articles,panels)
     return f'<aside class="key-statistics" id="key-{key}" data-panel="{key}" aria-label="Key statistics">'+head+'<details><summary>Comparison, limits and sources</summary>'+bottom+'</details></aside>'
@@ -129,12 +129,12 @@ def render(section,source_mode=False,idx=None):
         if m:
             item=assets['plates'][m[1]]
             cls='editorial-plate editorial-plate-small' if int(m[2])<=100 else 'editorial-plate'
-            artwork=image(item,item['alt'],eager=(m[1] in ('after-mathematics','open-models-travel')))
+            artwork=image(item,item['alt'],eager=(m[1] in ('after-mathematics','open-models-travel','storm-watch')))
             full_link=''
-            if item.get('full_size'):
+            if item.get('full_size') and str(idx) not in edition.INFO['months']:
                 href=escape(item['full_size'],quote=True)
                 artwork=f'<a href="{href}" aria-label="Open illustration at full size">{artwork}</a>'
-                label='View full-size illustration' if m[1] in ('after-mathematics','open-models-travel') else 'View full-size overview'
+                label='View full-size illustration' if m[1] in ('after-mathematics','open-models-travel','storm-watch') else 'View full-size overview'
                 full_link=f' <a href="{href}">{label}</a>'
             out.append(f'<figure class="{cls}">'+artwork+f'<figcaption><span>Figure {item["number"]:02}</span> {inline(item["caption"])}{full_link}</figcaption></figure>');continue
         if line.startswith('|'):
@@ -167,12 +167,14 @@ def shell(title,description,path,body,extra_head='',body_class=''):
     if 'class="human-chart"' in body:
         extra_head += '<link rel="stylesheet" href="/statistics/human-adoption.css?v=0.27"><script src="/statistics/human-adoption.js?v=0.22" defer></script>'
     canonical=ORIGIN+path
+    share_image='/assets/watering-hole.webp'
+    if path==BASE+'who-saw-the-storm-coming/':share_image=assets['plates']['storm-watch']['src']
     extra_head+=edition.assets()
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{escape(title)} — AIEVOQ</title><meta name="description" content="{escape(description,quote=True)}"><meta name="theme-color" content="#132432">
 <link rel="canonical" href="{canonical}"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/webzine.css?v={CSS_VERSION}">
-<meta property="og:type" content="article"><meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{escape(description,quote=True)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{ORIGIN}/assets/watering-hole.webp"><meta name="twitter:card" content="summary_large_image">{extra_head}</head>
+<meta property="og:type" content="article"><meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{escape(description,quote=True)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{ORIGIN}{share_image}"><meta name="twitter:card" content="summary_large_image">{extra_head}</head>
 <body class="{body_class}"><a class="skip-link" href="#main">Skip to content</a><div class="page">
 <header class="masthead"><a class="wordmark" href="/" aria-label="AI Evolution Quarterly home"><span class="wordmark-title"><span class="wordmark-ai">AI</span> EVOLUTION</span><span class="wordmark-sub">Quarterly <span aria-hidden="true">/</span> AIEVOQ</span></a>{edition.menu()}</header>
 <main id="main">{body}</main><footer><div><a class="footer-brand" href="/">AIEVOQ</a><p>AI Evolution Quarterly · Phil Stilwell<br>An illustrated webzine. A print edition may follow.</p></div><p class="footer-motto">Observe. Question. Revisit.</p><p class="copyright">© 2026 Phil Stilwell</p></footer></div></body></html>'''
@@ -195,10 +197,12 @@ for pos,a in enumerate(reading):
     header=f'<div class="reading-toolbar"><a href="{BASE}#group-{slug(a["category"])}">← Contents</a><span>{pos+1:02} / {len(reading)} · Q4 2026</span></div><article class="reading-article"><header class="article-heading"><p class="eyebrow">{escape(article_context)} <span class="slash">/</span> {a["minutes"]} min read</p><h1>{escape(headline)}</h1><p class="edition-date">By Phil Stilwell · Evidence through {REVIEW_DATE}</p></header>'
     body_source=a['raw'].replace('## '+a['subtitle']+'\n','',1) if headline!=a['title'] else a['raw']
     body=edition.prepare(a,render(body_source,idx=a['index']),articles)
+    if str(a['index']) in edition.INFO['months']:
+        header=header.replace('<article class="reading-article">',edition.month_tabs(articles,a['index'])+'<article class="reading-article month-brief">')
     if a['index']==59:
         header='<div class="season-intro">'+header.split('<article class="reading-article">')[0]+'</div><article class="reading-article"><section class="season-night">'+header.split('<article class="reading-article">')[1]
         body=body.replace('<aside class="key-statistics"','</section><aside class="key-statistics"',1)
-    if a['index'] in (7,8,9,59,15,68,70):header=header.replace('class="reading-article"','class="reading-article wide-story"')
+    if a['index'] in (7,8,9,59,15,68,70,73):header=header.replace('class="reading-article"','class="reading-article wide-story"')
     # Give every actual citation an address so a reader can return from the source.
     count=iter(range(1,9999))
 
@@ -221,6 +225,17 @@ for pos,a in enumerate(reading):
     data={'@context':'https://schema.org','@type':'Article','headline':headline,'description':description,'author':{'@type':'Person','name':'Phil Stilwell'},'dateModified':DATE,'isPartOf':{'@type':'PublicationIssue','name':'AI Evolution Quarterly — Q4 2026','issueNumber':'1'},'mainEntityOfPage':ORIGIN+path}
     write(path,shell(headline,description,path,header+body+source_note+'</article>'+nav, '<script type="application/ld+json">'+json.dumps(data).replace('<','\\u003c')+'</script>','article-page'))
     search.append({'slug':a['slug'],'title':headline+' '+a['title'],'subtitle':a['subtitle'],'category':a['category'],'text':re.sub(r'\[(?:CONCEPT|STATS|FIGURE|PLATE|WATCH):',' ',a['raw'])})
+
+# Preserve addresses readers may have bookmarked in earlier drafts.
+for old,idx in [('october-the-trail-so-far',17),('november-december',54)]:
+    target=BASE+articles[idx-1]['slug']+'/'
+    label=escape(articles[idx-1]['title'])
+    write(BASE+old+'/',f'''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{label} — AIEVOQ</title><link rel="icon" href="/assets/favicon.svg"><link rel="canonical" href="{ORIGIN}{target}">
+<script>location.replace("{target}"+location.search+location.hash)</script>
+<noscript><meta http-equiv="refresh" content="0;url={target}"></noscript></head>
+<body><a href="{target}">{label}</a> · <a href="{BASE}december-in-brief/">December in brief</a></body></html>''')
 
 # Source sections stay together, with unique numbered destinations.
 source_toc='<nav class="source-toc" aria-label="Source sections">'+''.join(f'<a href="#source-section-{a["index"]}">{escape(a["title"])}</a>' for a in source_sections)+'</nav>'
@@ -256,5 +271,5 @@ manifest={'version':VERSION,'reviewed_on':'2026-12-19','design_updated_on':DATE,
 (ROOT/'content/migration-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
 urls=['/','/statistics/','/forecasts/',BASE,BASE+'sources/']+[a['path'] for a in manifest['pages']]
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{ORIGIN+url}</loc><lastmod>{DATE}</lastmod></url>\n' for url in urls)+'</urlset>\n')
-edition.update_landing()
+edition.update_landing(articles)
 print(f'Built {len(articles)} reading pages, contents and source ledger. {manifest["concept_panels"]} concept panels; {manifest["statistic_panels"]} statistic panels; {len(refs)} sources.')

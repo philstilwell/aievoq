@@ -6,7 +6,7 @@ The public website for **https://aievoq.com**: an illustrated quarterly explorin
 
 This is a static webzine with local artwork, full reading pages and a statistical census. There are no package dependencies, trackers or server services. The contents search runs in the browser; all articles and sources remain readable without JavaScript.
 
-The complete developing first issue is at `/issues/2026-q4/`. Draft 0.36 contains 71 articles and field notes, plus front matter and a guide to the evidence, 50 Key statistics panels, 232 numbered sources, all 29 illustrated scenes, the species and human casts, and all 26 figure placements. The contents page supports full manuscript search and department filtering. Each reading page has a permanent URL and previous/next links; citations open the matching source entry. The homepage links to the full articles.
+The complete developing first issue is at `/issues/2026-q4/`. Draft 0.37 contains 71 articles and field notes, plus front matter and a guide to the evidence, 53 Key statistics panels, 232 numbered sources, all 30 illustrated scenes, the species and human casts, and 25 figure placements. The contents page supports full manuscript search and department filtering. Each reading page has a permanent URL and previous/next links; citations open the matching source entry. The homepage links to the full articles.
 
 The publication is web first. Q4 remains in progress, with selected evidence reviewed through December 19, 2026 and December 20–31 still open. The preserved manuscript and artwork support a possible later print edition. The working PDF remains in the editorial workspace.
 
@@ -19,7 +19,7 @@ The design echoes the report with charcoal, cobalt, ivory, copper and amber; sma
 - `index.html`: webzine home, featured articles and publication status.
 - `issues/2026-q4/`: complete contents, 72 reading sections and the combined source ledger.
 - `field.css` and `field.js` add the amber and charcoal design, mobile navigation, table labels, source finder and return links.
-- `content/edition-v0.36.json` holds the short repeat comparisons, source contexts, species codes and reading routes shared by the web and print editions. `scripts/edition.py` renders these for the web.
+- `content/edition-v0.37.json` holds the short repeat comparisons, source contexts, species codes and reading routes shared by the web and print editions. `scripts/edition.py` renders these for the web.
 - `webzine.css`, `webzine.js`: reading layouts, print stylesheet and optional contents search.
 - `content/`: exact versioned manuscript, statistics panels, figure captions and migration inventory.
 - `scripts/build_webzine.py`: dependency-free generator for the reading pages, source ledger, search index and sitemap.
@@ -127,3 +127,11 @@ Figure 28 shows the Proofweaver extending its web to DNA, a cell and a galaxy. T
 [China’s open models travel](issues/2026-q4/chinas-open-models-travel/) pairs the original seed dispersal panorama with the OpenRouter chart. The page loads a 1500 × 500 WebP and links to the full 2172 × 724 PNG.
 
 [Who saw the storm coming?](issues/2026-q4/who-saw-the-storm-coming/) opens the forecasts department. Keep the [four comparison rows](statistics/data/forecastbench-2026-12-17.csv) fixed to September 30 and December 17. They are selected columns from the Forecasting Research Institute’s ForecastBench tournament files, shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Each row links to its original. The human reference is a median forecast per question from the July 2024 panel. FutureEval uses its own points per question. The separate October forecast register remains unchanged.
+
+## Draft 0.37 / December 20, 2026
+
+The issue opens with [October](issues/2026-q4/october-in-brief/), [November](issues/2026-q4/november-in-brief/) and [December](issues/2026-q4/december-in-brief/). Each month has one featured article, a sourced statistic, a dated list of events and links to longer stories. The old October and combined November–December addresses forward to the current briefs. The older October timeline is now part of the dated text, with its source links.
+
+The months section of the edition file supplies the navigation, coverage dates and featured statistics. The three new statistics panels reuse existing readings. At year end, update the December coverage dates only after reviewing the remaining days.
+
+[Who saw the storm coming?](issues/2026-q4/who-saw-the-storm-coming/) carries the full storm panorama. The December page uses a small capsule linked to the article. The original PNG is available on the article page.

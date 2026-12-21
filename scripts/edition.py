@@ -4,7 +4,7 @@ from pathlib import Path
 import re,json,hashlib
 ROOT=Path(__file__).resolve().parents[1]
 BASE='/issues/2026-q4/'
-INFO=json.loads((ROOT/'content/edition-v0.36.json').read_text())
+INFO=json.loads((ROOT/'content/edition-v0.37.json').read_text())
 OUTLOOK=json.loads((ROOT/'forecasts/data/forecast-register-2026-10-30.json').read_text())['forecasts']
 ASSETS=json.loads((ROOT/'content/web-assets.json').read_text())
 def assets():
@@ -44,10 +44,53 @@ def open_shares():
             f'<div class="lab-data"><a href="{BASE}sources/#source-190">OpenRouter · Dec 8 [190]</a>'
             '<a download href="/statistics/data/open-models-2026-12-19.csv">Download data (CSV) ↓</a></div></figure>')
 
+def month_strip(articles):
+    cards=[]
+    for idx,d in INFO['months'].items():
+        img=ASSETS['plates'][d['art']]
+        url=BASE+articles[int(idx)-1]['slug']+'/'
+        cards.append(f'<a href="{url}"><img src="{img["src"]}" alt="{escape(img["alt"],quote=True)}" width="{img["width"]}" height="{img["height"]}" loading="lazy"><span>{d["span"]} <b aria-hidden="true">↗</b></span><strong>{escape(d["topic"])}</strong></a>')
+    return '<nav class="month-strip" aria-label="Quarter in brief">'+''.join(cards)+'</nav>'
+
+def month_tabs(articles,idx):
+    tabs=[]
+    for key,d in INFO['months'].items():
+        url=BASE+articles[int(key)-1]['slug']+'/'
+        current=' aria-current="page"' if str(idx)==key else ''
+        tabs.append(f'<a href="{url}"{current}>{d["name"]}</a>')
+    return '<nav class="month-tabs" aria-label="Choose a month">'+''.join(tabs)+'</nav>'
+
+def month_feature(inline,idx,details):
+    d=INFO['months'][str(idx)]
+    return (f'<aside class="key-statistics month-highlight" data-panel="{d["stat"]}" id="key-{d["stat"]}" aria-label="Key statistics">'
+            f'<p class="key-statistics-title">Key statistics</p><p class="month-value"><strong>{d["figure"]}</strong>{inline(d["note"])}</p>'
+            f'<details><summary>Comparison, scope and sources</summary>{details}</details></aside>')
+
+def month_story(a,body,articles):
+    d=INFO['months'][str(a['index'])]
+    url=BASE+articles[d['target']-1]['slug']+'/'
+    start=body.index('<aside class="key-statistics')
+    mid=body.index('<figure class="editorial-plate',start)
+    end=body.index('</figure>',mid)+len('</figure>')
+    plate=body[mid:end].replace('loading="lazy"','loading="eager"')
+    plate=plate.replace('<img ',f'<a href="{url}" aria-label="Read {escape(d["story"],quote=True)}"><img ').replace('<figcaption>','</a><figcaption>')
+    plate=re.sub(r'(</span>) .*?</figcaption>',lambda m:m[1]+f' <a href="{url}">{escape(d["story"])} ↗</a></figcaption>',plate)
+    rows=[]
+    for line in body[end:].strip().splitlines():
+        row=re.fullmatch(r'<p><strong>('+d['name']+r' [\d–]+) / (.+?)</strong> (.+)</p>',line)
+        if not row:raise ValueError(f'Missing monthly date in {line[:72]}')
+        rows.append(f'<li><span>{row[1]}</span><p><strong>{row[2]}</strong> {row[3]}</p></li>')
+    return (body[:start]+'<div class="month-lead">'+plate+body[start:mid]+'</div>'
+            f'<h3 class="month-range">{d["span"]}, 2026 <span>Field notes</span></h3><ol class="month-events">'+''.join(rows)+'</ol>')
+
 def paths(articles):
-    return '<div class="paths">'+route(articles,[17,54,62],'By month')+route(articles,[69,63,70],'The mathematics upheaval')+route(articles,[68,71,72,25],'Across borders')+route(articles,[26,73,59],'Work and the next season')+route(articles,[7,8,9],'By species')+route(articles,[10,66,15],'By the numbers')+'</div>'
+    return month_strip(articles)+'<div class="paths">'+route(articles,[d['target'] for d in INFO['months'].values()],'Monthly features')+route(articles,[69,63,70],'The mathematics upheaval')+route(articles,[68,71,72,25],'Across borders')+route(articles,[26,34,59],'Work and the next season')+route(articles,[7,8,9],'By species')+route(articles,[10,66,15],'By the numbers')+'</div>'
 def prepare(a,body,articles):
     key=str(a['index'])
+    if key in INFO['months']:body=month_story(a,body,articles)
+    if key in {str(d['target']) for d in INFO['months'].values()}:
+        month,info=next((k,d) for k,d in INFO['months'].items() if str(d['target'])==key)
+        body+=f'<p class="update-link"><a href="{BASE}{articles[int(month)-1]["slug"]}/">← {info["name"]} in brief</a></p>'
     if key in INFO['hero']:
         body=body.replace('<figure class="species-reading">','<figure class="species-reading"><div class="frame-mark">').replace('loading="lazy"><figcaption><h3>Reading the portrait','loading="eager"></div><figcaption><h3>Reading the portrait')
         body=body.replace('alt="'+a['title']+'"','alt="'+{'7':'A moss-green bird sorts ivory tiles, one held in its narrow beak.','8':'A teal octopus holds a key, paper tray and pen, tethered by a cord.','9':'A blue spider spins a geometric web, with an amber thread stretching to a separate checking frame.'}[key]+'"')
@@ -80,7 +123,12 @@ def prepare(a,body,articles):
         options=''.join(f'<a href="#{next(k for k,t in headings if t.startswith(prefix))}">{escape(label)}</a>' for prefix,label in links)
         location=body.find('</aside>')+8
         body=body[:location]+'<nav aria-label="In this article" class="jump-row"><span>In this article</span>'+options+'</nav>'+body[location:]
-    if key in INFO['links']:body+=route(articles,INFO['links'][key],'Follow the trail')
+    if key in INFO['links']:
+        if key in ('1','2'):body+=month_strip(articles)
+        else:
+            related=INFO['links'][key]
+            if key in INFO['months']:related=[i for i in related if i!=INFO['months'][key]['target']]
+            body+=route(articles,related,'Follow the trail')
     return body
 def forecast_hero(html):
     s=html.index('<section class="forecast-hero">')
@@ -88,7 +136,7 @@ def forecast_hero(html):
     art=re.search('<figure>.*?</figure>',html[s:e],re.S)[0]
     html=html.replace('<section id="outlook"', '<p class="update-link"><a href="/issues/2026-q4/the-december-readings/">December evidence ↗</a> The business survey uses a new label for AI and some chatbot visits lost their labels. Check comparability before locking Q01, Y01 and Y02.</p><section id="outlook"')
     return html[:s]+'''<section class="forecast-hero"><p class="eyebrow">Forecasts &amp; accountability &nbsp; / &nbsp; October 30 draft</p><h1>The next <em>season.</em></h1><div class="concept-intro"><span class="concept-label">AI concept</span><p>A forecast names an outcome, a deadline and a test. The probability is an editorial judgment. Each prediction stays on record so readers can see how well it held up.</p></div>'''+art+winter().replace('/forecasts/#q01','#q01')+'''<div class="issue-actions"><a class="button" href="#outlook">Explore six drafts ↓</a><a href="#scorecard">View the scorecard</a><a href="/issues/2026-q4/who-saw-the-storm-coming/">AI vs. expert forecasters →</a></div></section>'''+html[e:]
-def update_landing():
+def update_landing(articles):
     for name in ['index.html','statistics/index.html']:
         path=ROOT/name
         html=path.read_text()
@@ -97,6 +145,8 @@ def update_landing():
         html=re.sub(r'(?:<button class="menu-toggle".*?</button>)?<nav [^>]*aria-label="Main navigation".*?</nav>',menu(),html,count=1,flags=re.S)
         if name=='index.html':
             html=html.replace('<body>','<body class="home-page">')
+            html=re.sub(r'<!-- month menu -->.*?<!-- /month menu -->','',html,flags=re.S)
+            html=html.replace('<aside class="world-field"', '<!-- month menu -->'+month_strip(articles)+'<!-- /month menu --><aside class="world-field"',1)
             html=re.sub(r'<aside class="webzine-banner" aria-label="The complete web edition">.*?</aside>','',html,flags=re.S)
             if 'id="front-reading"' not in html:
                 html=html.replace('<p class="hero-note">','''<a id="front-reading" href="/statistics/#adoption"><strong>+2.1</strong><span><b>percentage points</b> · Business AI use<br>21.7% in June to 23.8% in September<br><small>U.S. employer snapshots · Census Bureau · 2026 ↗</small></span></a><p class="hero-note">''')
