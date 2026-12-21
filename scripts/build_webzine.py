@@ -15,10 +15,10 @@ import edition
 ROOT = Path(__file__).resolve().parents[1]
 BASE = '/issues/2026-q4/'
 ORIGIN = 'https://aievoq.com'
-VERSION = '0.37'
+VERSION = '0.38'
 CSS_VERSION = hashlib.sha256((ROOT/'webzine.css').read_bytes()).hexdigest()[:12]
-DATE = '2026-12-20'
-REVIEW_DATE = 'December 19, 2026'
+DATE = '2026-12-21'
+REVIEW_DATE = 'December 21, 2026'
 SOURCE = ROOT/'content'/f'q4-2026-v{VERSION}.md'
 raw = SOURCE.read_text()
 assets = json.loads((ROOT/'content/web-assets.json').read_text())
@@ -246,7 +246,7 @@ source_html=source_html.replace('</header>','</header><form class="source-finder
 source_html+=f'</div><p class="end-link"><a href="{BASE}">Return to the complete issue ↑</a></p>'
 write(BASE+'sources/',shell('Sources & figure notes',f'All {SOURCE_COUNT} sources and research notes for the first issue of AI Evolution Quarterly.',BASE+'sources/',source_html))
 
-hero=f'''<section class="issue-cover"><div><p class="eyebrow">Volume 1 / Issue 1 / October–December 2026</p><h1>The struggle<br>for a <em>niche.</em></h1><p class="issue-deck">Biological Metaphors that Reflect the Discoveries and Complexities within This Quarter's AI Ecosystem</p><p class="issue-description">A bird sorts messages. An octopus reaches into office drawers. A spider spins proofs faster than anyone can check them. Where will each earn its keep?</p><div class="issue-actions"><a class="button" href="{BASE}ai-evolution-quarterly/">Start reading <span aria-hidden="true">→</span></a><a href="#contents">Browse all articles ↓</a></div><p class="issue-version">Draft {VERSION} · Selected evidence through {REVIEW_DATE}<br>Coverage of December 20–31 remains open.</p></div><figure><a href="{BASE}ai-evolution-quarterly/">{image(assets['cover'],'AI Evolution Quarterly, issue 01: an illustrated AI ecosystem on warm ivory paper.',eager=True)}</a><figcaption>The first issue · Phil Stilwell</figcaption></figure></section>
+hero=f'''<section class="issue-cover"><div><p class="eyebrow">Volume 1 / Issue 1 / October–December 2026</p><h1>The struggle<br>for a <em>niche.</em></h1><p class="issue-deck">Biological Metaphors that Reflect the Discoveries and Complexities within This Quarter's AI Ecosystem</p><p class="issue-description">A bird sorts messages. An octopus reaches into office drawers. A spider spins proofs faster than anyone can check them. Where will each earn its keep?</p><div class="issue-actions"><a class="button" href="{BASE}ai-evolution-quarterly/">Start reading <span aria-hidden="true">→</span></a><a href="#contents">Browse all articles ↓</a></div><p class="issue-version">Draft {VERSION} · Selected evidence through {REVIEW_DATE}<br>Release planned for December 31, 2026.</p></div><figure><a href="{BASE}ai-evolution-quarterly/">{image(assets['cover'],'AI Evolution Quarterly, issue 01: an illustrated AI ecosystem on warm ivory paper.',eager=True)}</a><figcaption>The first issue · Phil Stilwell</figcaption></figure></section>
 <div class="issue-facts"><span><strong>{ARTICLE_COUNT}</strong> articles &amp; field notes</span><span><strong>{STATS_COUNT}</strong> Key statistics panels</span><span><strong>{SOURCE_COUNT}</strong> sources</span><a href="/statistics/">Interactive census &amp; data →</a></div>'''
 contents='''<section id="contents" class="issue-contents"><div class="contents-heading"><div><p class="eyebrow">Explore the complete issue</p><h2>Contents</h2></div><p>Read in order or jump to a department.</p></div><form class="contents-tools" id="contents-tools" role="search" hidden><div><label for="article-search">Find an article, concept or name</label><input id="article-search" type="search" placeholder="Try employment, mathematics, learning…" autocomplete="off"></div><div><label for="department">Department</label><select id="department"><option value="">All departments</option>'''+''.join(f'<option>{escape(name)}</option>' for name in [d["name"] for d in GROUPS])+'''</select></div><button type="reset">Clear</button></form><p id="search-status" role="status" hidden></p><p id="no-results" hidden>No matching articles. Try a broader term or choose all departments.</p>'''
 jumps=''.join(f'<a href="#group-{slug(d["name"])}"><b>{number:02}</b>{escape(d["name"])}</a>' for number,d in enumerate(GROUPS,1))
@@ -267,9 +267,9 @@ write(BASE,shell('Issue 01 — The struggle for a niche',f'Read the full illustr
 write('/forecasts/', shell('Forecasts & scorecard', 'Dated AI forecasts for the next quarter and year, with preserved tests, evidence and a future accuracy scorecard.', '/forecasts/', edition.forecast_hero(render_forecasts()), '<link rel="stylesheet" href="/forecasts/forecasts.css?v=0.28"><script src="/forecasts/forecasts.js?v=0.28" defer></script>', 'forecast-page'))
 
 # Explicit, reproducible inventory used by the migration audit.
-manifest={'version':VERSION,'reviewed_on':'2026-12-19','design_updated_on':DATE,'source_sha256':hashlib.sha256(SOURCE.read_bytes()).hexdigest(),'source_sections':len(sections),'editorial_articles':sum('[CONCEPT:' in a['raw'] for a in articles),'article_pages':len(articles),'concept_panels':raw.count('[CONCEPT:'),'statistic_panels':raw.count('[STATS:'),'source_count':len(refs),'source_sections_count':len(source_sections),'plate_placements':raw.count('[PLATE:'),'figure_placements':raw.count('[FIGURE:'),'pages':[{'source_index':a['index'],'title':a['title'],'path':BASE+a['slug']+'/','category':a['category']} for a in reading]}
+manifest={'version':VERSION,'reviewed_on':edition.INFO['reviewed_on'],'release_target':edition.INFO['release_target'],'design_updated_on':DATE,'source_sha256':hashlib.sha256(SOURCE.read_bytes()).hexdigest(),'source_sections':len(sections),'editorial_articles':sum('[CONCEPT:' in a['raw'] for a in articles),'article_pages':len(articles),'concept_panels':raw.count('[CONCEPT:'),'statistic_panels':raw.count('[STATS:'),'source_count':len(refs),'source_sections_count':len(source_sections),'plate_placements':raw.count('[PLATE:'),'figure_placements':raw.count('[FIGURE:'),'pages':[{'source_index':a['index'],'title':a['title'],'path':BASE+a['slug']+'/','category':a['category']} for a in reading]}
 (ROOT/'content/migration-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
 urls=['/','/statistics/','/forecasts/',BASE,BASE+'sources/']+[a['path'] for a in manifest['pages']]
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{ORIGIN+url}</loc><lastmod>{DATE}</lastmod></url>\n' for url in urls)+'</urlset>\n')
-edition.update_landing(articles)
+edition.update_landing(articles,statistics,render_chart)
 print(f'Built {len(articles)} reading pages, contents and source ledger. {manifest["concept_panels"]} concept panels; {manifest["statistic_panels"]} statistic panels; {len(refs)} sources.')

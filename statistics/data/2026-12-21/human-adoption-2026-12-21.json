@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "snapshot_id": "human-adoption-2026-12-21",
+  "reviewed_on": "2026-12-21",
+  "edition": "Q4 2026 / in progress",
+  "charts": {
+    "human_frequency": {
+      "title": "Workplace AI use",
+      "population": "U.S. employees aged 18+ working for organizations",
+      "periods": [
+        "Q2 2026 / May",
+        "Q3 2026 / August"
+      ],
+      "observation_dates": [
+        "May 2026",
+        "August 5–19, 2026"
+      ],
+      "publication_dates": [
+        "July 20, 2026",
+        "November 16, 2026"
+      ],
+      "rows": [
+        {
+          "label": "At least a few times a year",
+          "values": [
+            52,
+            53
+          ],
+          "change_pp": 1,
+          "raw_pct": [
+            52,
+            53
+          ]
+        },
+        {
+          "label": "A few times a week or more",
+          "values": [
+            30,
+            32
+          ],
+          "change_pp": 2,
+          "raw_pct": [
+            30,
+            32
+          ]
+        },
+        {
+          "label": "Daily",
+          "values": [
+            15,
+            16
+          ],
+          "change_pp": 1,
+          "raw_pct": [
+            15,
+            16
+          ]
+        }
+      ],
+      "comparison": "From May to August, frequent use rose 2 percentage points. The other measures each rose 1 point.",
+      "limits": "Daily users count in both broader groups. Each survey is a snapshot of U.S. employees.",
+      "uncertainty": "Point estimates; no confidence intervals for these contrasts are included. Differences are not claimed to be statistically significant.",
+      "refs": [
+        100,
+        250
+      ],
+      "quarter_comparison": "Q3 minus Q2, 2026",
+      "cadence": "Review quarterly; add comparable waves as released."
+    },
+    "human_reach": {
+      "title": "Generative AI use beyond the workplace",
+      "population": "All U.S. adults aged 18-64 / any purpose",
+      "periods": [
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "observation_dates": [
+        "Q2 2026",
+        "Q3 2026"
+      ],
+      "publication_dates": [
+        "Updated October 20, 2026"
+      ],
+      "rows": [
+        {
+          "label": "Any use",
+          "values": [
+            61.8,
+            60.8
+          ],
+          "change_pp": -1.0,
+          "raw_pct": [
+            61.78024,
+            60.80648
+          ]
+        },
+        {
+          "label": "Use in the previous week",
+          "values": [
+            54.2,
+            53.8
+          ],
+          "change_pp": -0.4,
+          "raw_pct": [
+            54.20874,
+            53.84342
+          ]
+        }
+      ],
+      "comparison": "From Q2 to Q3, use fell 1.0 percentage point and weekly use fell 0.4 points. Changes use unrounded shares.",
+      "limits": "The survey covers all uses of generative AI among U.S. adults aged 18–64. Weekly users count in both groups.",
+      "uncertainty": "Point estimates; source-specific uncertainty for these contrasts is not available in this snapshot.",
+      "refs": [
+        251,
+        "251b"
+      ],
+      "quarter_comparison": "Q3 minus Q2, 2026",
+      "cadence": "Quarterly survey; add each verified wave, preserving the source vintage."
+    },
+    "human_barriers": {
+      "title": "Selected major reasons for not using chatbots",
+      "population": "U.S. adults who say they never use AI chatbots",
+      "periods": [
+        "February 17-23, 2026"
+      ],
+      "observation_dates": [
+        "February 17-23, 2026"
+      ],
+      "publication_dates": [
+        "June 17, 2026"
+      ],
+      "rows": [
+        {
+          "label": "Not interested",
+          "values": [
+            60
+          ]
+        },
+        {
+          "label": "Personal-information concerns",
+          "values": [
+            54
+          ]
+        },
+        {
+          "label": "Accuracy concerns",
+          "values": [
+            45
+          ]
+        },
+        {
+          "label": "Do not know how to use them",
+          "values": [
+            29
+          ]
+        }
+      ],
+      "comparison": "No comparable earlier-quarter reading is available in this record. Carry this dated baseline until a matching survey is released.",
+      "limits": "Major reasons only; respondents could name several. These percentages concern non-users, not all adults. The full survey had 5,119 adults; that is not the non-user subgroup size. Four of five reasons are shown.",
+      "uncertainty": "Subgroup confidence intervals are not supplied in this snapshot.",
+      "refs": [
+        103
+      ],
+      "quarter_comparison": null,
+      "cadence": "Review quarterly; refresh only when a comparable survey appears."
+    },
+    "human_benefits": {
+      "title": "Benefits reported by workplace AI users",
+      "population": "U.S. employees using AI at work at least a few times in the past year",
+      "periods": [
+        "January 26-March 24, 2026"
+      ],
+      "observation_dates": [
+        "January 26-March 24, 2026"
+      ],
+      "publication_dates": [
+        "October 6, 2026 / Q4 release"
+      ],
+      "rows": [
+        {
+          "label": "Work faster",
+          "values": [
+            63
+          ]
+        },
+        {
+          "label": "Find more creative solutions",
+          "values": [
+            56
+          ]
+        },
+        {
+          "label": "Produce higher-quality work",
+          "values": [
+            46
+          ]
+        }
+      ],
+      "comparison": "Newly published in Q4, using Q1 survey data. No matching earlier-quarter benefits comparison has been verified.",
+      "limits": "Self-assessed benefits among 7,845 AI users; full employee sample 15,482. Benefits overlap. These percentages are shares reporting a benefit, not sizes of productivity gains. Three of four benefits are shown.",
+      "uncertainty": "Subgroup confidence intervals are not supplied in this snapshot.",
+      "refs": [
+        104
+      ],
+      "quarter_comparison": null,
+      "cadence": "Review quarterly; retain dates and separate perceptions from measured outcomes."
+    }
+  },
+  "recurring_panels": [
+    {
+      "id": "use-frequency",
+      "title": "Frequency of use",
+      "ambiance": "The regular visitors",
+      "chart_ids": [
+        "human_frequency",
+        "human_reach"
+      ],
+      "rule": "Compare identical questions, populations and frequency cutoffs across waves. Publish percentage-point changes. Never stitch the two surveys together."
+    },
+    {
+      "id": "adoption-barriers",
+      "title": "Barriers to adoption",
+      "ambiance": "At the forest edge",
+      "chart_ids": [
+        "human_barriers"
+      ],
+      "rule": "Keep non-users as the denominator, major reasons separate from minor reasons, and overlapping responses visible. Missing quarters remain unavailable."
+    },
+    {
+      "id": "adoption-benefits",
+      "title": "Reported versus measured benefits",
+      "ambiance": "What the partnership delivers",
+      "chart_ids": [
+        "human_benefits"
+      ],
+      "rule": "Place self-reports beside relevant independent outcome studies. Preserve tasks, dates, units and methods; no combined productivity score or universal multiplier."
+    }
+  ],
+  "sources": {
+    "99": {
+      "title": "Gallup / Q1 workplace use",
+      "url": "https://www.gallup.com/workplace/704225/rising-adoption-spurs-workforce-changes.aspx",
+      "published": "2026-04-12"
+    },
+    "100": {
+      "title": "Gallup / Q2 workplace use",
+      "url": "https://www.gallup.com/workplace/712736/organizational-adoption-jumps-six-points.aspx",
+      "published": "2026-07-20"
+    },
+    "101": {
+      "title": "Harvard / GenAI Adoption Tracker",
+      "url": "https://pw.hks.harvard.edu/post/the-generative-ai-adoption-tracker",
+      "published": null,
+      "retrieved": "2026-10-30",
+      "companion_url": "https://www.genaiadoptiontracker.com/"
+    },
+    "102": {
+      "title": "Bick, Blandin & Deming / Management Science",
+      "url": "https://doi.org/10.1287/mnsc.2025.02523",
+      "published": "2026-01-20"
+    },
+    "103": {
+      "title": "Pew / reasons for non-use",
+      "url": "https://www.pewresearch.org/internet/2026/06/17/why-dont-people-use-chatbots/",
+      "published": "2026-06-17"
+    },
+    "104": {
+      "title": "Gallup / American Job Quality Study",
+      "url": "https://news.gallup.com/poll/714602/benefits-work-unevenly-distributed.aspx",
+      "published": "2026-10-06"
+    },
+    "250": {
+      "title": "Gallup / Q3 workplace use",
+      "url": "https://www.gallup.com/workplace/716585/ai-changing-employees-spend-time-work.aspx",
+      "published": "2026-11-16"
+    },
+    "251": {
+      "title": "Real-Time Population Survey / any use",
+      "url": "https://fred.stlouisfed.org/series/RPSGENAIUSAGESHAREALL",
+      "published": "2026-10-20"
+    },
+    "251b": {
+      "title": "Real-Time Population Survey / previous week",
+      "url": "https://fred.stlouisfed.org/series/RPSGENAIUSAGESHARELWALL",
+      "published": "2026-10-20"
+    }
+  },
+  "previous_snapshot": "human-adoption-2026-10-30",
+  "changed_charts": [
+    "human_frequency",
+    "human_reach"
+  ]
+}

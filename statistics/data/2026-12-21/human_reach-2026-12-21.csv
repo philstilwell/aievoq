@@ -1,0 +1,5 @@
+measure,population,observation,percent,delta_pp_from_previous,publication_or_update,retrieved,source_url
+Any use,All U.S. adults aged 18-64 / any purpose,Q2 2026,61.78024,,2026-10-20,2026-12-21,https://fred.stlouisfed.org/series/RPSGENAIUSAGESHAREALL
+Any use,All U.S. adults aged 18-64 / any purpose,Q3 2026,60.80648,-0.97376,2026-10-20,2026-12-21,https://fred.stlouisfed.org/series/RPSGENAIUSAGESHAREALL
+Use in the previous week,All U.S. adults aged 18-64 / any purpose,Q2 2026,54.20874,,2026-10-20,2026-12-21,https://fred.stlouisfed.org/series/RPSGENAIUSAGESHARELWALL
+Use in the previous week,All U.S. adults aged 18-64 / any purpose,Q3 2026,53.84342,-0.36532,2026-10-20,2026-12-21,https://fred.stlouisfed.org/series/RPSGENAIUSAGESHARELWALL

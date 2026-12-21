@@ -300,3 +300,9 @@ figure.open-shares figcaption {text-align:left; font:inherit; color:#fff8e7; pad
   .month-brief .month-range{font-size:11px;padding-inline:10px}
   .month-events li p{font-size:17px}
 }
+.new-notes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.85rem 1.35rem;padding:1.1rem 0 1.4rem;margin:1rem 0 1.65rem;border-block:1px solid #b8b6aa}
+.new-notes strong{grid-column:1/-1;font:700 .78rem/1.3 system-ui;letter-spacing:.12em;text-transform:uppercase;color:#814127}
+.new-notes a{font:700 1.04rem/1.3 system-ui;color:#104cae;text-decoration-thickness:1px;text-underline-offset:3px}
+.new-notes a:hover,.new-notes a:focus-visible{text-decoration:underline}
+@media(max-width:850px){.new-notes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.new-notes{grid-template-columns:1fr}}
