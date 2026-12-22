@@ -15,10 +15,10 @@ import edition
 ROOT = Path(__file__).resolve().parents[1]
 BASE = '/issues/2026-q4/'
 ORIGIN = 'https://aievoq.com'
-VERSION = '0.38'
+VERSION = '0.39'
 CSS_VERSION = hashlib.sha256((ROOT/'webzine.css').read_bytes()).hexdigest()[:12]
-DATE = '2026-12-21'
-REVIEW_DATE = 'December 21, 2026'
+DATE = '2026-12-22'
+REVIEW_DATE = 'December 22, 2026'
 SOURCE = ROOT/'content'/f'q4-2026-v{VERSION}.md'
 raw = SOURCE.read_text()
 assets = json.loads((ROOT/'content/web-assets.json').read_text())
@@ -246,7 +246,7 @@ source_html=source_html.replace('</header>','</header><form class="source-finder
 source_html+=f'</div><p class="end-link"><a href="{BASE}">Return to the complete issue ↑</a></p>'
 write(BASE+'sources/',shell('Sources & figure notes',f'All {SOURCE_COUNT} sources and research notes for the first issue of AI Evolution Quarterly.',BASE+'sources/',source_html))
 
-hero=f'''<section class="issue-cover"><div><p class="eyebrow">Volume 1 / Issue 1 / October–December 2026</p><h1>The struggle<br>for a <em>niche.</em></h1><p class="issue-deck">Biological Metaphors that Reflect the Discoveries and Complexities within This Quarter's AI Ecosystem</p><p class="issue-description">A bird sorts messages. An octopus reaches into office drawers. A spider spins proofs faster than anyone can check them. Where will each earn its keep?</p><div class="issue-actions"><a class="button" href="{BASE}ai-evolution-quarterly/">Start reading <span aria-hidden="true">→</span></a><a href="#contents">Browse all articles ↓</a></div><p class="issue-version">Draft {VERSION} · Selected evidence through {REVIEW_DATE}<br>Release planned for December 31, 2026.</p></div><figure><a href="{BASE}ai-evolution-quarterly/">{image(assets['cover'],'AI Evolution Quarterly, issue 01: an illustrated AI ecosystem on warm ivory paper.',eager=True)}</a><figcaption>The first issue · Phil Stilwell</figcaption></figure></section>
+hero=f'''<section class="issue-cover"><div><p class="eyebrow">Volume 1 / Issue 1 / October–December 2026</p><h1>The struggle<br>for a <em>niche.</em></h1><p class="issue-deck">Biological Metaphors that Reflect the Discoveries and Complexities within This Quarter's AI Ecosystem</p><p class="issue-description">We know how birds compete for food. What can that tell us about AI systems competing for work? <a href="{BASE}welcome-to-the-ai-jungle/">Start with a finch and an overflowing inbox.</a></p><div class="issue-actions"><a class="button" href="{BASE}ai-evolution-quarterly/">Start reading <span aria-hidden="true">→</span></a><a href="#contents">Browse all articles ↓</a></div><p class="issue-version">Draft {VERSION} · Selected evidence through {REVIEW_DATE}<br>Release planned for December 31, 2026.</p></div><figure><a href="{BASE}ai-evolution-quarterly/">{image(assets['cover'],'AI Evolution Quarterly, issue 01: an illustrated AI ecosystem on warm ivory paper.',eager=True)}</a><figcaption>The first issue · Phil Stilwell</figcaption></figure></section>
 <div class="issue-facts"><span><strong>{ARTICLE_COUNT}</strong> articles &amp; field notes</span><span><strong>{STATS_COUNT}</strong> Key statistics panels</span><span><strong>{SOURCE_COUNT}</strong> sources</span><a href="/statistics/">Interactive census &amp; data →</a></div>'''
 contents='''<section id="contents" class="issue-contents"><div class="contents-heading"><div><p class="eyebrow">Explore the complete issue</p><h2>Contents</h2></div><p>Read in order or jump to a department.</p></div><form class="contents-tools" id="contents-tools" role="search" hidden><div><label for="article-search">Find an article, concept or name</label><input id="article-search" type="search" placeholder="Try employment, mathematics, learning…" autocomplete="off"></div><div><label for="department">Department</label><select id="department"><option value="">All departments</option>'''+''.join(f'<option>{escape(name)}</option>' for name in [d["name"] for d in GROUPS])+'''</select></div><button type="reset">Clear</button></form><p id="search-status" role="status" hidden></p><p id="no-results" hidden>No matching articles. Try a broader term or choose all departments.</p>'''
 jumps=''.join(f'<a href="#group-{slug(d["name"])}"><b>{number:02}</b>{escape(d["name"])}</a>' for number,d in enumerate(GROUPS,1))

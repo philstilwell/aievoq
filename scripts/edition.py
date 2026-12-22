@@ -4,7 +4,7 @@ from pathlib import Path
 import re,json,hashlib
 ROOT=Path(__file__).resolve().parents[1]
 BASE='/issues/2026-q4/'
-INFO=json.loads((ROOT/'content/edition-v0.38.json').read_text())
+INFO=json.loads((ROOT/'content/edition-v0.39.json').read_text())
 OUTLOOK=json.loads((ROOT/'forecasts/data/forecast-register-2026-10-30.json').read_text())['forecasts']
 ASSETS=json.loads((ROOT/'content/web-assets.json').read_text())
 def assets():
@@ -106,6 +106,9 @@ def prepare(a,body,articles):
     if key in ('13','34','66','74','75','76','77','78'):
         data='<p class="update-link"><a download href="/statistics/data/2026-12-21/field-readings.csv">Download the field notes data (CSV) ↓</a> Dates, samples, units and original sources</p>'
         body=body.replace('</aside>','</aside>'+data,1)
+    if key=='79':
+        data='<p class="update-link"><a href="/statistics/#model-access">Track model access →</a> &nbsp; <a download href="/statistics/data/2026-12-22/model-access.csv">Download dates, terms and sources (CSV) ↓</a></p>'
+        body=body.replace('</aside>','</aside>'+data,1)
     if key=='68':body=body.replace('</aside>','</aside>'+open_shares(),1)
     if key=='73':
         download='<p class="update-link"><a download href="/statistics/data/forecastbench-2026-12-17.csv">Download the four comparison rows (CSV) ↓</a> Selected scores and question counts from ForecastBench · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>'
@@ -127,7 +130,10 @@ def prepare(a,body,articles):
         location=body.find('</aside>')+8
         body=body[:location]+'<nav aria-label="In this article" class="jump-row"><span>In this article</span>'+options+'</nav>'+body[location:]
     if key in INFO['links']:
-        if key in ('1','2'):body+=month_strip(articles)
+        if key=='1':
+            body+=f'<p class="update-link"><a href="{BASE}{articles[1]["slug"]}/">Why begin with a bird? Read the opening essay →</a></p>'+month_strip(articles)
+        elif key=='2':
+            body+=route(articles,INFO['links'][key],'Follow the analogy')+month_strip(articles)
         else:
             related=INFO['links'][key]
             if key in INFO['months']:related=[i for i in related if i!=INFO['months'][key]['target']]
@@ -179,7 +185,10 @@ def update_landing(articles,statistics,render_chart):
                   f'<h2>Where open models come from</h2>'
                   f'<p>Seven labs based in China supplied the models that processed 83% of OpenRouter’s identified open-weight tokens in the year through November. Open weights let others download and adapt a model’s learned settings under its license.</p>'
                   f'{open_shares()}<a href="{BASE}chinas-open-models-travel/">How a model from China learned Wolof →</a></section><!-- /open weights -->')
-            html=html.replace('<!-- readings -->',view+'<!-- readings -->',1)
+            html=re.sub(r'<!-- access -->.*?<!-- /access -->','',html,flags=re.S)
+            if 'href="#model-access"' not in html:
+                html=html.replace('<a href="#open-weights">Open models</a>','<a href="#open-weights">Open models</a><a href="#model-access">Model access</a>')
+            html=html.replace('<!-- readings -->',view+access_reading()+'<!-- readings -->',1)
         path.write_text(html)
 
 def winter_readings():
@@ -210,3 +219,25 @@ def field_readings():
     <p><a href="{BASE}the-errand-that-grew-a-detour/">Agents</a> &nbsp; · &nbsp; <a href="{BASE}what-did-the-pupil-keep/">Classrooms</a> &nbsp; · &nbsp; <a href="{BASE}a-demanding-proving-ground/">Math budgets</a></p>
     <a download href="/statistics/data/2026-12-21/field-readings.csv">Download measures, dates and sources (CSV) ↓</a></div>
     </section><!-- /readings -->'''
+
+def access_reading():
+    from csv import DictReader
+    path='/statistics/data/2026-12-22/model-access.csv'
+    with (ROOT/path.lstrip('/')).open() as data:
+        records=list(DictReader(data))
+    clock={row['model']:row for row in records if row['elapsed_calendar_days']}
+    def days(model):
+        n=int(clock[model]['elapsed_calendar_days'])
+        return f'{n} day' + ('s' if n != 1 else '')
+    return f'''<!-- access --><section class="dec-readings" id="model-access" aria-labelledby="access-title">
+    <div><p class="eyebrow">Model access · United States · December 22, 2026</p>
+    <h2 id="access-title">How long does a head start last?</h2>
+    <p>Count calendar days from a public announcement of restricted access until a wider rollout begins. We keep counting while the restriction applies.</p>
+    <a href="{BASE}who-gets-through-the-gate/">Who gets through the gate? Five routes into AI →</a></div>
+    <div><p class="eyebrow">One completed interval</p>
+    <p><strong>GPT-5.6 Sol · {days('GPT-5.6 Sol')}</strong><br>June 26 to July 9. The rollout began on eligible paid ChatGPT plans.</p>
+    <p class="eyebrow">Two clocks still running</p>
+    <p><strong>Claude Mythos 5.2 · {days('Claude Mythos 5.2')} so far</strong><br>Since November 9. Anthropic screens organizations.</p>
+    <p><strong>GPT-Ada · {days('GPT-Ada')} so far</strong><br>Since December 21. OpenAI selects Voyager partners.</p>
+    <a download href="{path}">Download dates, terms and sources (CSV) ↓</a></div>
+    </section><!-- /access -->'''
