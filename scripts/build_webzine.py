@@ -15,7 +15,7 @@ import edition
 ROOT = Path(__file__).resolve().parents[1]
 BASE = '/issues/2026-q4/'
 ORIGIN = 'https://aievoq.com'
-VERSION = '0.39'
+VERSION = '0.40'
 CSS_VERSION = hashlib.sha256((ROOT/'webzine.css').read_bytes()).hexdigest()[:12]
 DATE = '2026-12-22'
 REVIEW_DATE = 'December 22, 2026'
@@ -129,12 +129,12 @@ def render(section,source_mode=False,idx=None):
         if m:
             item=assets['plates'][m[1]]
             cls='editorial-plate editorial-plate-small' if int(m[2])<=100 else 'editorial-plate'
-            artwork=image(item,item['alt'],eager=(m[1] in ('after-mathematics','open-models-travel','storm-watch')))
+            artwork=image(item,item['alt'],eager=(m[1] in ('after-mathematics','open-models-travel','storm-watch','garden-gate')))
             full_link=''
             if item.get('full_size') and str(idx) not in edition.INFO['months']:
                 href=escape(item['full_size'],quote=True)
                 artwork=f'<a href="{href}" aria-label="Open illustration at full size">{artwork}</a>'
-                label='View full-size illustration' if m[1] in ('after-mathematics','open-models-travel','storm-watch') else 'View full-size overview'
+                label='View full-size illustration' if m[1] in ('after-mathematics','open-models-travel','storm-watch','garden-gate') else 'View full-size overview'
                 full_link=f' <a href="{href}">{label}</a>'
             out.append(f'<figure class="{cls}">'+artwork+f'<figcaption><span>Figure {item["number"]:02}</span> {inline(item["caption"])}{full_link}</figcaption></figure>');continue
         if line.startswith('|'):

@@ -1,6 +1,6 @@
 {
-  "version": "0.39",
-  "source_sha256": "f6ed4f34be8405072e5eb0eebe91b79ab46ae9fc0f00e6f753e9afdcef6b5793",
+  "version": "0.40",
+  "source_sha256": "d2f1a5f9bb6592cc561ede89f9dcfa74fb9de670e06fc9fc05c9c455f4fc1e24",
   "plates": {
     "living-jungle": {
       "src": "/assets/issue-01/living-jungle.webp",
@@ -245,6 +245,15 @@
       "number": 30,
       "alt": "Wind lifts oak leaves past the Ledgerfinch. The Relay Octopus holds a wind gauge and the Proofweaver touches its wet web. Two forecasters check the horizon and a barometer as lightning flashes offshore.",
       "full_size": "/assets/issue-01/storm-watch-original.png"
+    },
+    "garden-gate": {
+      "src": "/assets/issue-01/garden-gate.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "Two Ledgerfinches, one orchard. Who gets the first bite?",
+      "number": 31,
+      "alt": "Inside a lush orchard a Ledgerfinch takes a cherry, a Relay Octopus holds grapes above a spring and a Proofweaver tends its web. On dry ground outside, another finch watches as a second octopus reaches toward the locked gate.",
+      "full_size": "/assets/issue-01/garden-gate-original.png"
     }
   },
   "figures": {

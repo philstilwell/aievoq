@@ -4,7 +4,7 @@ from pathlib import Path
 import re,json,hashlib
 ROOT=Path(__file__).resolve().parents[1]
 BASE='/issues/2026-q4/'
-INFO=json.loads((ROOT/'content/edition-v0.39.json').read_text())
+INFO=json.loads((ROOT/'content/edition-v0.40.json').read_text())
 OUTLOOK=json.loads((ROOT/'forecasts/data/forecast-register-2026-10-30.json').read_text())['forecasts']
 ASSETS=json.loads((ROOT/'content/web-assets.json').read_text())
 def assets():

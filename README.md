@@ -6,11 +6,11 @@ The public website for **https://aievoq.com**: an illustrated quarterly explorin
 
 This is a static webzine with local artwork, full reading pages and a statistical census. There are no package dependencies, trackers or server services. The contents search runs in the browser; all articles and sources remain readable without JavaScript.
 
-The complete developing first issue is at `/issues/2026-q4/`. Draft 0.39 contains 77 articles and field notes, plus front matter and a guide to the evidence, 59 Key statistics panels, 268 numbered sources, all 30 illustrated scenes, the species and human casts, and 25 figure placements. The contents page supports full manuscript search and department filtering. Each reading page has a permanent URL and previous/next links; citations open the matching source entry. The homepage links to the full articles.
+The complete developing first issue is at `/issues/2026-q4/`. Draft 0.40 contains 77 articles and field notes, plus front matter and a guide to the evidence, 59 Key statistics panels, 268 numbered sources, all 31 illustrated scenes, the species and human casts, and 25 figure placements. The contents page supports full manuscript search and department filtering. Each reading page has a permanent URL and previous/next links; citations open the matching source entry. The homepage links to the full articles.
 
 The publication is web first. Q4 remains in progress, with selected evidence reviewed through December 22, 2026. Release is planned for December 31. The preserved manuscript and artwork support a possible later print edition. The working PDF remains in the editorial workspace.
 
-The web edition reuses the three fictional species, all thirty illustrated scenes, eight public-figure caricatures and the approved cover. The website uses lightweight WebP copies; charts retain their original vector shapes and labels. The original report and full-resolution artwork are maintained separately. No new images were generated for the migration.
+The web edition reuses the three fictional species, all thirty-one illustrated scenes, eight public-figure caricatures and the approved cover. The website uses lightweight WebP copies; charts retain their original vector shapes and labels. The original report and full-resolution artwork are maintained separately. No new images were generated for the migration.
 
 The design echoes the report with charcoal, cobalt, ivory, copper and amber; small capsule illustrations with 3px borders; softly rounded information panels; subtle shadows; and large unframed artwork with fading edges. Native HTML disclosure controls provide optional extra detail without JavaScript. The statistics page progressively adds SVG charts and two display controls; its tables and downloads remain available without JavaScript. System fonts avoid external font requests.
 
@@ -19,7 +19,7 @@ The design echoes the report with charcoal, cobalt, ivory, copper and amber; sma
 - `index.html`: webzine home, featured articles and publication status.
 - `issues/2026-q4/`: complete contents, 79 reading sections and the combined source ledger.
 - `field.css` and `field.js` add the amber and charcoal design, mobile navigation, table labels, source finder and return links.
-- `content/edition-v0.39.json` holds the short repeat comparisons, source contexts, species codes and reading routes shared by the web and print editions. `scripts/edition.py` renders these for the web.
+- `content/edition-v0.40.json` holds the short repeat comparisons, source contexts, species codes and reading routes shared by the web and print editions. `scripts/edition.py` renders these for the web.
 - `webzine.css`, `webzine.js`: reading layouts, print stylesheet and optional contents search.
 - `content/`: exact versioned manuscript, statistics panels, figure captions and migration inventory.
 - `scripts/build_webzine.py`: dependency-free generator for the reading pages, source ledger, search index and sitemap.
@@ -145,3 +145,7 @@ Use the issue builder to refresh the web edition and both updated adoption chart
 ## Draft 0.39 / December 22, 2026
 
 The [opening essay](https://aievoq.com/issues/2026-q4/welcome-to-the-ai-jungle/) links the cost of feeding to the cost of correctly sorting a message. [Who gets through the gate?](https://aievoq.com/issues/2026-q4/who-gets-through-the-gate/) joins Demand & power. The [access reading](https://aievoq.com/statistics/#model-access) uses [a dated US comparison](statistics/data/2026-12-22/model-access.csv) with five routes and a historical example. Measure elapsed calendar days from the public restricted announcement to the start of a wider standard offer. Keep unfinished waits separate. Recheck the exact version, country, product, permitted uses and conditions before recording a change. Preserve this file when collecting the next quarter.
+
+## Draft 0.40 / December 22, 2026
+
+[Who gets through the gate?](https://aievoq.com/issues/2026-q4/who-gets-through-the-gate/) opens with Figure 31, an orchard shared unequally. The [original illustration](assets/issue-01/garden-gate-original.png) opens from the picture or its caption. The earlier gated web remains in its other articles.
