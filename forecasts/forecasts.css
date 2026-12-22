@@ -28,3 +28,8 @@
 @media print{.forecast-filter{display:none}.forecast-card[hidden]{display:block!important}.forecast-card{break-inside:avoid;box-shadow:none}.forecast-grid{display:block}.forecast-card{margin-bottom:20px}.forecast-table-scroll{overflow:visible}.forecast-table-scroll table{min-width:0}}
 
 .forecast-scorecard>.eyebrow,.forecast-archive>.eyebrow{font:11px/1.6 var(--mono)}
+
+@media(min-width:761px){
+  .forecast-grid:not(:has(.forecast-card[hidden])) .forecast-card:last-child:nth-child(odd){grid-column:1/-1}
+}
+.forecast-card:target{scroll-margin-top:5rem;outline:3px solid #e3a03b;outline-offset:3px}

@@ -1,0 +1,40 @@
+# AI Evolution Quarterly / December 22, 2026
+
+Seven workshop forecasts cover 2027. The six records dated October 30 are unchanged. Y04 was proposed December 22. All seven await a final decision before the outcome windows begin. The October 27 pilot envelopes remain separate.
+
+## Y04 / A second harvest behind the gate
+
+The question is whether a lead in access can grow from one restricted release to two in succession. This measure cannot tell us how much better the models are, how many people have access or what other models could do instead.
+
+**Starting line.** Use the [December 22 U.S. access record](https://aievoq.com/statistics/data/2026-12-22/model-access.csv). The two named starting releases are GPT-Ada and Claude Mythos 5.2. Evaluate each line separately. Keep both lines in the review, including any that opened before 2027. See the [access feature](https://aievoq.com/issues/2026-q4/who-gets-through-the-gate/) and sources [259–261](https://aievoq.com/issues/2026-q4/sources/#source-259), [264](https://aievoq.com/issues/2026-q4/sources/#source-264), [265](https://aievoq.com/issues/2026-q4/sources/#source-265) and [268](https://aievoq.com/issues/2026-q4/sources/#source-268).
+
+**Which release counts?** Follow the first substantive successor made usable by outside U.S. organizations in each line. Require a distinct model revision identified by the supplier as a new generation or upgrade of the named release. A documented successor may change its name. Exclude a rebrand, price change, interface update or ordinary usage cap change. Another product that shares underlying technology counts as public access only if it actually supplies the same release with the same permissions for the relevant work. For example, broader availability of Fable alone cannot establish Mythos access.
+
+**When does the clock start?** Use the first documented day an eligible outside U.S. organization can use the successor with approval from the provider or government. An invitation or vetting must control access. A routine enterprise subscription alone cannot qualify. Exclude internal tests, sales pitches, applications, output demonstrations and announced future availability. For this forecast the start is actual external availability, which may differ from the public notice date used for the ongoing access series.
+
+**When does it stop?** Use U.S. Eastern calendar dates. Require a start in 2027 and 30 elapsed days by December 31, 2027. The earliest of broader public access to either release, loss of restricted access to the successor, or the year-end cutoff ends the interval. A standard free or paid U.S. individual offering counts, including direct developer access or download under standard terms. A high price alone cannot keep the clock running. A previous public opening disqualifies that line even if access later tightens. Retiring the older model without ever offering it publicly leaves its public-access date empty.
+
+**Examples.** With the original still restricted, access starting December 1 and continuing through December 31 reaches 30 days. December 2 leaves only 29. A September 1 partner release followed by public availability of either version on September 20 yields 19 days. No additional days accrue in 2028.
+
+**Evidence and verdict.** Check dated release notices, plan terms, government decisions and recipient accounts. Preserve links and the evidence for both access dates. Use sources published by March 31, 2028. One qualifying line settles yes. Score no if both lines demonstrably miss, including a documented absence of a successor, a public opening too early, or a successor first offered too late. Silence alone cannot prove a miss. If neither line qualifies and at least one is indeterminate after the evidence cutoff, mark unresolvable. Keep the status pending until a judgment is possible. Score this as one annual forecast.
+
+## Original scoring rules and earlier tests
+
+The following October rules remain in force. The [original register](forecast-register-2026-10-30.json) and [original methodology](methodology-2026-10-30.md) remain available.
+
+- Resolve only locked issue forecasts in the official scorecard. Keep the October 27 E-01–E-03 pilot cohort separate, with its original wording and no retrospectively assigned probability.
+- Save an outcome record citing the dated evidence, actual observation, reviewer, verdict and reason. Outcomes are `yes`, `no`, `pending` or `unresolvable`; missing data never means no. For measurable statistics, preserve the source version used at review and any later corrections separately. Only publications dated on or before the cutoff qualify. For a live measure with a revision window, follow the forecast's stated capture rule. A late review does not extend the cutoff.
+- A changed population, question, measurement definition, discontinued measure or unusable comparable period makes the affected forecast unresolvable unless its original rule explicitly handles that change. A survey threshold concerns the published point estimate, not a statistically established population increase. Record uncertainty beside it.
+- Agent forecasts count providers, not documents; Google and DeepMind count as one. Repeated claims do not count twice. The rule is about eligible dated public reports, not proof that the underlying improvement works.
+- For revenue, use the named release's same-quarter prior-year comparable, in reported currency. Acquisitions do not automatically invalidate total company revenue; disclose them and avoid organic-growth or AI-causation claims. If any of the three annual watchlist comparables is missing or incompatible at cutoff, mark that whole forecast unresolvable, even if a partial outcome looks favorable.
+- December 2027 Statcounter data must be captured after its 45-day revision window, with a review by March 31, 2028. Retain platform, geography, denominator and definitions. This forecast concerns the share of tracked identifiable chatbot-sent website visits, not users, queries or absolute visit volume.
+
+## Recurring scorecard
+
+Show cohort and review date, locked/open/resolved/unresolvable counts, hits and misses, hit-rate numerator and denominator, mean binary Brier error and number scored. Report quarter and annual horizons separately. Count each original locked forecast once. Related forecasts share a topic and may be correlated; they are not independent experiments. Do not compare raw quarterly averages as evidence of improving skill when event difficulty or composition changes.
+
+A hit means the more likely outcome occurred: probability above 0.5 predicts yes; below 0.5 predicts no. An exactly 0.5 forecast has no directional call and is excluded from hit rate but included in probability scoring. Binary Brier error is `(p - y)^2`, with y=1 for yes and y=0 for no; average it across resolved, eligible forecasts. Range 0–1, lower is better. This one-event convention is half the two-category sum in Brier's original formulation. Do not turn `1 - Brier` into an accuracy percentage. A constant 50% reference gives 0.25 for each binary event; it is a simple reference, not a sophisticated rival forecast. Use equal weights established in advance.
+
+With no eligible outcomes, hit rate and Brier error are null/not yet available, not zero. Show pending and unresolvable records with reasons rather than hiding them. Calibration asks whether stated probabilities match event frequencies over many predictions. Delay a calibration chart until confidence groups contain enough outcomes to make a useful comparison; display counts and uncertainty and do not claim calibration from a handful of cases. This is an editorial display judgment, not a scientific threshold.
+
+Every issue should reopen due envelopes and include: the original wording; what happened and its source; where the reasoning held or failed; and the revised outlook as a new dated forecast. Identify premature forecasts that later came true, without changing their original missed-deadline verdict. Sources 126 and 127 explain the scoring background, not the probabilities assigned here.

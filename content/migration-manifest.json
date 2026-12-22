@@ -1,9 +1,9 @@
 {
-  "version": "0.40",
+  "version": "0.41",
   "reviewed_on": "2026-12-22",
   "release_target": "2026-12-31",
   "design_updated_on": "2026-12-22",
-  "source_sha256": "d2f1a5f9bb6592cc561ede89f9dcfa74fb9de670e06fc9fc05c9c455f4fc1e24",
+  "source_sha256": "aae8b9ea3e3ef28bfd1fe6d9c497d991669ca2fae4a1ddc7ab6096f4f8b85ca7",
   "source_sections": 130,
   "editorial_articles": 77,
   "article_pages": 79,
@@ -11,7 +11,7 @@
   "statistic_panels": 59,
   "source_count": 268,
   "source_sections_count": 51,
-  "plate_placements": 53,
+  "plate_placements": 54,
   "figure_placements": 25,
   "pages": [
     {

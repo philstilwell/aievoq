@@ -15,7 +15,7 @@ import edition
 ROOT = Path(__file__).resolve().parents[1]
 BASE = '/issues/2026-q4/'
 ORIGIN = 'https://aievoq.com'
-VERSION = '0.40'
+VERSION = '0.41'
 CSS_VERSION = hashlib.sha256((ROOT/'webzine.css').read_bytes()).hexdigest()[:12]
 DATE = '2026-12-22'
 REVIEW_DATE = 'December 22, 2026'
@@ -264,7 +264,7 @@ contents+=f'</section><aside class="issue-evidence"><div><p class="eyebrow">Keep
 write(BASE,shell('Issue 01 — The struggle for a niche',f'Read the full illustrated Q4 2026 webzine: {ARTICLE_COUNT} articles and field notes, {STATS_COUNT} Key statistics panels and {SOURCE_COUNT} sources.',BASE,hero+edition.paths(articles)+contents,'<script src="/webzine.js?v=33" defer></script>','issue-page'))
 (OUT/'search-index.json').write_text(json.dumps(search,ensure_ascii=False)+'\n')
 
-write('/forecasts/', shell('Forecasts & scorecard', 'Dated AI forecasts for the next quarter and year, with preserved tests, evidence and a future accuracy scorecard.', '/forecasts/', edition.forecast_hero(render_forecasts()), '<link rel="stylesheet" href="/forecasts/forecasts.css?v=0.28"><script src="/forecasts/forecasts.js?v=0.28" defer></script>', 'forecast-page'))
+write('/forecasts/', shell('Forecasts & scorecard', 'Dated AI forecasts for the next quarter and year, with preserved tests, evidence and a future accuracy scorecard.', '/forecasts/', edition.forecast_hero(render_forecasts(edition.INFO["forecast_register"])), '<link rel="stylesheet" href="/forecasts/forecasts.css?v=0.41"><script src="/forecasts/forecasts.js?v=0.28" defer></script>', 'forecast-page'))
 
 # Explicit, reproducible inventory used by the migration audit.
 manifest={'version':VERSION,'reviewed_on':edition.INFO['reviewed_on'],'release_target':edition.INFO['release_target'],'design_updated_on':DATE,'source_sha256':hashlib.sha256(SOURCE.read_bytes()).hexdigest(),'source_sections':len(sections),'editorial_articles':sum('[CONCEPT:' in a['raw'] for a in articles),'article_pages':len(articles),'concept_panels':raw.count('[CONCEPT:'),'statistic_panels':raw.count('[STATS:'),'source_count':len(refs),'source_sections_count':len(source_sections),'plate_placements':raw.count('[PLATE:'),'figure_placements':raw.count('[FIGURE:'),'pages':[{'source_index':a['index'],'title':a['title'],'path':BASE+a['slug']+'/','category':a['category']} for a in reading]}

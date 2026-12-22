@@ -4,8 +4,8 @@ from pathlib import Path
 import re,json,hashlib
 ROOT=Path(__file__).resolve().parents[1]
 BASE='/issues/2026-q4/'
-INFO=json.loads((ROOT/'content/edition-v0.40.json').read_text())
-OUTLOOK=json.loads((ROOT/'forecasts/data/forecast-register-2026-10-30.json').read_text())['forecasts']
+INFO=json.loads((ROOT/'content/edition-v0.41.json').read_text())
+OUTLOOK=json.loads((ROOT/'forecasts/data'/INFO['forecast_register']).read_text())['forecasts']
 ASSETS=json.loads((ROOT/'content/web-assets.json').read_text())
 def assets():
     return ''.join(f'<link rel="stylesheet" href="/{file}?v={hashlib.sha256((ROOT/file).read_bytes()).hexdigest()[:10]}">' if file.endswith('css') else f'<script src="/{file}?v={hashlib.sha256((ROOT/file).read_bytes()).hexdigest()[:10]}" defer></script>' for file in ('field.css','field.js'))
@@ -107,7 +107,7 @@ def prepare(a,body,articles):
         data='<p class="update-link"><a download href="/statistics/data/2026-12-21/field-readings.csv">Download the field notes data (CSV) ↓</a> Dates, samples, units and original sources</p>'
         body=body.replace('</aside>','</aside>'+data,1)
     if key=='79':
-        data='<p class="update-link"><a href="/statistics/#model-access">Track model access →</a> &nbsp; <a download href="/statistics/data/2026-12-22/model-access.csv">Download dates, terms and sources (CSV) ↓</a></p>'
+        data='<p class="update-link"><a href="/issues/2026-q4/the-next-season/#y04-a-second-harvest-behind-the-gate-1">Will the gap widen? Forecast Y04 →</a> &nbsp; <a href="/statistics/#model-access">Track model access →</a> &nbsp; <a download href="/statistics/data/2026-12-22/model-access.csv">Download dates, terms and sources (CSV) ↓</a></p>'
         body=body.replace('</aside>','</aside>'+data,1)
     if key=='68':body=body.replace('</aside>','</aside>'+open_shares(),1)
     if key=='73':
@@ -123,6 +123,7 @@ def prepare(a,body,articles):
         for f in OUTLOOK:
             code=f['id'].split('-')[-1]
             body=re.sub('(<h3 id="'+code.lower()+'-[^"]+">)([^<]+)</h3>',lambda m:m[1]+m[2]+'</h3><p class="test-dates">Outcome by '+f['end']+' &nbsp; / &nbsp; Evidence by '+f['evidence_cutoff']+'</p>',body)
+        body=body.replace('<h3 id="a-window-for-events-a-window-for-evidence-1">','<p class="update-link"><a href="/forecasts/#y04">See the full Y04 record →</a> &nbsp; <a href="/statistics/#model-access">Compare access dates →</a></p><h3 id="a-window-for-events-a-window-for-evidence-1">')
     links=INFO['routes'].get(key)
     if links:
         headings=[(k,t)for k,t in re.findall(r'<h3 id="([^"]+)">([^<]+)</h3>',body)]
@@ -144,7 +145,7 @@ def forecast_hero(html):
     e=html.index('<section id="outlook"')
     art=re.search('<figure>.*?</figure>',html[s:e],re.S)[0]
     html=html.replace('<section id="outlook"', '<p class="update-link"><a href="/issues/2026-q4/the-december-readings/">December evidence ↗</a> The business survey uses a new label for AI and some chatbot visits lost their labels. Check comparability before locking Q01, Y01 and Y02.</p><section id="outlook"')
-    return html[:s]+'''<section class="forecast-hero"><p class="eyebrow">Forecasts &amp; accountability &nbsp; / &nbsp; October 30 draft</p><h1>The next <em>season.</em></h1><div class="concept-intro"><span class="concept-label">AI concept</span><p>A forecast names an outcome, a deadline and a test. The probability is an editorial judgment. Each prediction stays on record so readers can see how well it held up.</p></div>'''+art+winter().replace('/forecasts/#q01','#q01')+'''<div class="issue-actions"><a class="button" href="#outlook">Explore six drafts ↓</a><a href="#scorecard">View the scorecard</a><a href="/issues/2026-q4/who-saw-the-storm-coming/">AI vs. expert forecasters →</a></div></section>'''+html[e:]
+    return html[:s]+'''<section class="forecast-hero"><p class="eyebrow">Forecasts &amp; accountability &nbsp; / &nbsp; December 22 draft</p><h1>The next <em>season.</em></h1><div class="concept-intro"><span class="concept-label">AI concept</span><p>A forecast names an outcome, a deadline and a test. The probability is an editorial judgment. Each prediction stays on record so readers can see how well it held up.</p></div>'''+art+winter().replace('/forecasts/#q01','#q01')+'''<div class="issue-actions"><a class="button" href="#outlook">Explore seven drafts ↓</a><a href="#y04">Y04 · Model access</a><a href="#scorecard">View the scorecard</a><a href="/issues/2026-q4/who-saw-the-storm-coming/">AI vs. expert forecasters →</a></div></section>'''+html[e:]
 def update_landing(articles,statistics,render_chart):
     for name in ['index.html','statistics/index.html']:
         path=ROOT/name
@@ -233,7 +234,7 @@ def access_reading():
     <div><p class="eyebrow">Model access · United States · December 22, 2026</p>
     <h2 id="access-title">How long does a head start last?</h2>
     <p>Count calendar days from a public announcement of restricted access until a wider rollout begins. We keep counting while the restriction applies.</p>
-    <a href="{BASE}who-gets-through-the-gate/">Who gets through the gate? Five routes into AI →</a></div>
+    <a href="{BASE}who-gets-through-the-gate/">Who gets through the gate? Five routes into AI →</a><br><a href="/forecasts/#y04">Will the gap widen in 2027? Forecast Y04 →</a></div>
     <div><p class="eyebrow">One completed interval</p>
     <p><strong>GPT-5.6 Sol · {days('GPT-5.6 Sol')}</strong><br>June 26 to July 9. The rollout began on eligible paid ChatGPT plans.</p>
     <p class="eyebrow">Two clocks still running</p>

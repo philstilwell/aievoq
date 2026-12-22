@@ -1,6 +1,6 @@
 {
-  "version": "0.40",
-  "source_sha256": "d2f1a5f9bb6592cc561ede89f9dcfa74fb9de670e06fc9fc05c9c455f4fc1e24",
+  "version": "0.41",
+  "source_sha256": "aae8b9ea3e3ef28bfd1fe6d9c497d991669ca2fae4a1ddc7ab6096f4f8b85ca7",
   "plates": {
     "living-jungle": {
       "src": "/assets/issue-01/living-jungle.webp",
