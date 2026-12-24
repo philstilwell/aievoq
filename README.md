@@ -36,13 +36,19 @@ The site introduces questions and features without assigning unsupported surviva
 
 ## Hosting
 
-Namecheap is the registrar. Cloudflare Pages builds [aievoq.pages.dev](https://aievoq.pages.dev) from the `main` branch of this repository. The production domain is `aievoq.com`. Check the domain status in Pages before relying on a new DNS configuration.
+Namecheap handles registration and renewal. Cloudflare manages DNS and serves [aievoq.com](https://aievoq.com/) through the Pages project [aievoq.pages.dev](https://aievoq.pages.dev/). Pages automatically builds the `main` branch of this repository. Both the main domain and `www` point to `aievoq.pages.dev` through Cloudflare. A permanent redirect sends www readers to the same path and query on the main HTTPS site. It leaves `/.well-known/` available for certificate checks.
 
 The Pages build runs `python3 scripts/pages_build.py` and serves `tmp/pages`. It checks the committed reading pages and publishes the website, illustrations, data downloads, verification file and sitemap. Rebuild the web edition before committing editorial changes. Use an empty output directory for local staging.
 
-Enable Web Analytics once in the Pages project under Metrics. Cloudflare adds its script during deployment. Avoid a second analytics script in the templates or a second automatic installation at the domain level.
+Cloudflare Web Analytics is enabled under Pages → Metrics. The dashboard groups the public hostnames under `aievoq.pages.dev`. Cloudflare inserts the analytics script automatically. Keep the site templates free of duplicate tracking scripts.
 
-The separate R2 archive is for released PDFs. Keep workshop drafts out of the public archive. Use names such as `2026-Q4.pdf` and verify the public file before linking it from an issue.
+### Publishing a quarterly PDF
+
+Files in the R2 bucket `aievoq-archive` are publicly readable by their exact names at `archive.aievoq.com`. The archive has no public file listing. Keep workshop drafts in the editorial workspace.
+
+1. After release approval, upload the final PDF to `aievoq-archive` with a name such as `2026-Q4.pdf` and the content type `application/pdf`. Check for an existing file first. Use a distinct name for a corrected edition to preserve the original.
+2. Open the full address, for example `https://archive.aievoq.com/2026-Q4.pdf`. Verify the download against the approved file and check that the last page opens.
+3. Add the verified address to the web edition and check the link after Pages deploys. Keep PDFs out of the Pages build.
 
 ### Previous hosting configuration
 
