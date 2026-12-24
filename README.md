@@ -4,7 +4,7 @@ The public website for **https://aievoq.com**: an illustrated quarterly explorin
 
 ## Website
 
-This is a static webzine with local artwork, full reading pages and a statistical census. There are no package dependencies, trackers or server services. The contents search runs in the browser; all articles and sources remain readable without JavaScript.
+This is a static webzine with local artwork, full reading pages and a statistical census. Cloudflare Pages adds Web Analytics when serving the publication. The contents search runs in the browser. All articles and sources remain readable without JavaScript.
 
 The complete developing first issue is at `/issues/2026-q4/`. Draft 0.41 contains 77 articles and field notes, plus front matter and a guide to the evidence, 59 Key statistics panels, 268 numbered sources, all 31 illustrated scenes, the species and human casts, and 25 figure placements. The contents page supports full manuscript search and department filtering. Each reading page has a permanent URL and previous/next links; citations open the matching source entry. The homepage links to the full articles.
 
@@ -36,9 +36,17 @@ The site introduces questions and features without assigning unsupported surviva
 
 ## Hosting
 
-GitHub Pages publishes the root of the `main` branch. The `CNAME` file sets `aievoq.com` as the custom domain. Namecheap manages domain registration and DNS.
+Namecheap is the registrar. Cloudflare Pages builds [aievoq.pages.dev](https://aievoq.pages.dev) from the `main` branch of this repository. The production domain is `aievoq.com`. Check the domain status in Pages before relying on a new DNS configuration.
 
-Expected DNS:
+The Pages build runs `python3 scripts/pages_build.py` and serves `tmp/pages`. It checks the committed reading pages and publishes the website, illustrations, data downloads, verification file and sitemap. Rebuild the web edition before committing editorial changes. Use an empty output directory for local staging.
+
+Enable Web Analytics once in the Pages project under Metrics. Cloudflare adds its script during deployment. Avoid a second analytics script in the templates or a second automatic installation at the domain level.
+
+The separate R2 archive is for released PDFs. Keep workshop drafts out of the public archive. Use names such as `2026-Q4.pdf` and verify the public file before linking it from an issue.
+
+### Previous hosting configuration
+
+The original GitHub Pages site serves the root of `main` using the repository's `CNAME` file. These are the fallback records for that host.
 
 | Type | Host | Value |
 | --- | --- | --- |
@@ -48,7 +56,7 @@ Expected DNS:
 | A | @ | 185.199.111.153 |
 | CNAME | www | philstilwell.github.io |
 
-Keep existing mail and verification records when updating web routing. HTTPS is provided by GitHub Pages.
+Keep existing mail and verification records when updating web routing. Verify HTTPS on the active host for both the main domain and www.
 
 ## Local review
 
