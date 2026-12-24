@@ -28,7 +28,8 @@ manifest=json.loads((ROOT/'content/migration-manifest.json').read_text())
 source=ROOT/'content'/f"q4-2026-v{manifest['version']}.md"
 assert hashlib.sha256(source.read_bytes()).hexdigest()==manifest['source_sha256']
 sections=source.read_text().split('---PAGE---')
-docs={p:Document(p.read_text()) for p in ROOT.rglob('*.html') if '.git' not in p.parts}
+docs={p:Document(p.read_text()) for p in ROOT.rglob('*.html')
+      if p.relative_to(ROOT).parts[0] not in {'.git', 'tmp'}}
 failures=[];local_links=0
 for path,doc in docs.items():
     if len(doc.ids)!=len(set(doc.ids)):failures.append(f'Duplicate IDs: {path.relative_to(ROOT)}')
