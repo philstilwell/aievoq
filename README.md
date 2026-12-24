@@ -46,9 +46,10 @@ Cloudflare Web Analytics is enabled under Pages → Metrics. The dashboard group
 
 Files in the R2 bucket `aievoq-archive` are publicly readable by their exact names at `archive.aievoq.com`. The archive has no public file listing. Keep workshop drafts in the editorial workspace.
 
-1. After release approval, upload the final PDF to `aievoq-archive` with a name such as `2026-Q4.pdf` and the content type `application/pdf`. Check for an existing file first. Use a distinct name for a corrected edition to preserve the original.
-2. Open the full address, for example `https://archive.aievoq.com/2026-Q4.pdf`. Verify the download against the approved file and check that the last page opens.
-3. Add the verified address to the web edition and check the link after Pages deploys. Keep PDFs out of the Pages build.
+1. After approval, upload the final issue to `aievoq-archive`. For the December 31 release, use `2026-Q4.pdf` with `Content-Type: application/pdf` and `Content-Disposition: attachment; filename="AI-Evolution-Quarterly-2026-Q4.pdf"`. Check for an existing file first and preserve the original when issuing corrections.
+2. Download `https://archive.aievoq.com/2026-Q4.pdf` without signing in. Match its SHA-256 checksum to the approved PDF and open the last page.
+3. Link directly to the verified file with a prominent **Download the issue (PDF)** button and the final size in MB. Place it beside **Read the issue** on the homepage (`index.html`) and **Start reading** on the issue contents page (`issue-actions` in `scripts/build_webzine.py`). Keep the PDF outside the Pages build.
+4. Regenerate the issue and check the web edition before pushing to `main`. After Cloudflare Pages deploys, test both downloads and both reading links on desktop and mobile.
 
 ### Previous hosting configuration
 
