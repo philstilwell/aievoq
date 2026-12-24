@@ -26,4 +26,13 @@ for path in paths:
     target.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(src, target)
 
+# Pages normally redirects .html URLs. Give Google's verifier a direct response
+# at the exact filename it issued, using the same file as the extensionless URL.
+verification = sorted(out.glob("google*.html"))
+if verification:
+    (out / "_redirects").write_text(
+        "".join(f"/{file.name} /{file.stem} 200\n" for file in verification),
+        encoding="utf-8",
+    )
+
 print(f"Staged {len(list(out.rglob('*.html')))} HTML files in tmp/pages.")
