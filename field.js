@@ -99,7 +99,7 @@
     const el = point.closest('tr,.contents-entry,.source-entry,h1,h2,h3,h4,p,li,figcaption,figure,summary,section');
     if (!el) return;
     const rect = el.getBoundingClientRect();
-    anchor = {el, top:rect.top, fraction:(y - rect.top) / rect.height};
+    anchor = {el, hash:location.hash, top:rect.top, fraction:(y - rect.top) / rect.height};
   }
   function schedule() {
     cancelAnimationFrame(frame);
@@ -109,7 +109,8 @@
   window.addEventListener('resize',() => {
     const change = Math.abs(innerWidth - width);
     width = innerWidth;
-    if (change > 60 && anchor && !document.querySelector('dialog[open]')) {
+    // A link followed during the resize takes precedence over the old passage.
+    if (change > 60 && anchor && anchor.hash === location.hash && !document.querySelector('dialog[open]')) {
       const {el,top,fraction} = anchor;
       const rect = el.getBoundingClientRect();
       if (rect.height) {
