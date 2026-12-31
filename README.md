@@ -50,6 +50,7 @@ Files in the R2 bucket `aievoq-archive` are publicly readable by their exact nam
 2. Download `https://archive.aievoq.com/2026-Q4.pdf` without signing in. Match its SHA-256 checksum to the approved PDF and open the last page.
 3. Link directly to the verified file with a prominent **Download the issue (PDF)** button and the final size in MB. Place it beside **Read the issue** on the homepage (`index.html`) and **Start reading** on the issue contents page (`issue-actions` in `scripts/build_webzine.py`). Keep the PDF outside the Pages build.
 4. Regenerate the issue and check the web edition before pushing to `main`. After Cloudflare Pages deploys, test both downloads and both reading links on desktop and mobile.
+5. For every quarter, distribute the identical verified PDF to Academia.edu and PhilArchive using the academic PDF upload workflow. Check for existing records first. Verify **Periodicals** on Academia.edu and in Insights, choose PhilPapers subjects for the issue and verify the PhilPeople listing. Include both academic links and any pending checks in the release report.
 
 ### Previous hosting configuration
 
