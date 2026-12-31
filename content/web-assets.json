@@ -1,6 +1,6 @@
 {
-  "version": "0.41",
-  "source_sha256": "aae8b9ea3e3ef28bfd1fe6d9c497d991669ca2fae4a1ddc7ab6096f4f8b85ca7",
+  "version": "0.72",
+  "source_sha256": "68f64dc31cb64f28bfb8d88bf34d9ecf49379c78e4b641191e21bdc08fee5beb",
   "plates": {
     "living-jungle": {
       "src": "/assets/issue-01/living-jungle.webp",
@@ -254,6 +254,141 @@
       "number": 31,
       "alt": "Inside a lush orchard a Ledgerfinch takes a cherry, a Relay Octopus holds grapes above a spring and a Proofweaver tends its web. On dry ground outside, another finch watches as a second octopus reaches toward the locked gate.",
       "full_size": "/assets/issue-01/garden-gate-original.png"
+    },
+    "finch-seed": {
+      "src": "/assets/issue-01/finch-seed.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "The Ledgerfinch keeps the bigger prize. There’s nothing in it.",
+      "number": 32,
+      "alt": "A green and russet Ledgerfinch grips a large, split, empty husk in its beak. A plump golden seed falls from its open toes beside a mossy apple branch.",
+      "full_size": "/assets/issue-01/finch-seed-original.png"
+    },
+    "pioneer-tree": {
+      "src": "/assets/issue-01/pioneer-tree.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "One shadow shelters a seedling. Another gives away a planet.",
+      "number": 33,
+      "alt": "A wind-shaped pioneer tree shades a bright green seedling among its roots. Overhead, six planets circle the orange star Kepler-80 in an indigo sky.",
+      "full_size": "/assets/issue-01/pioneer-tree-original.png"
+    },
+    "two-watersheds": {
+      "src": "/assets/issue-01/two-watersheds.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "The wire crosses the mountain. So does the water bill.",
+      "number": 34,
+      "alt": "The Relay Octopus tends a cooling valve at a data center beside a stream. A power line crosses a rocky ridge to a power plant on a second river, where two trout shelter in a shallow pool.",
+      "full_size": "/assets/issue-01/two-watersheds-original.png"
+    },
+    "mimicry-watch": {
+      "src": "/assets/issue-01/mimicry-watch.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "The flock objected. The hawk stayed.",
+      "number": 35,
+      "alt": "The Ledgerfinch calls out as a hawk circles above three feeding sparrows. When the sparrows turn to scold it, the finch bows its head and closes its beak. The hawk is still overhead.",
+      "full_size": "/assets/issue-01/mimicry-watch-original.png"
+    },
+    "flock-payroll": {
+      "src": "/assets/issue-01/flock-payroll.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "Ten beaks. One pair of reading glasses.",
+      "number": 36,
+      "alt": "Ten olive-green Ledgerfinches deliver manuscripts tied with red ribbon. Six fly in and four perch on stacks of paper. Between them, a Victorian naturalist clutches his head and peers over his spectacles.",
+      "full_size": "/assets/issue-01/flock-payroll-original.png"
+    },
+    "hard-seeds": {
+      "src": "/assets/issue-01/hard-seeds.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "Breakfast depends on the shape of a beak.",
+      "number": 37,
+      "alt": "A hungry Ledgerfinch probes a striped seed with its slender bill. Beside it, its broad-beaked relative holds a golden kernel at the tip of its bill. Cracked shells lie at its feet.",
+      "full_size": "/assets/issue-01/hard-seeds-original.png"
+    },
+    "river-gauge": {
+      "src": "/assets/issue-01/river-gauge.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "The tags fell off. The fish kept swimming.",
+      "number": 38,
+      "alt": "A naturalist tallies three trout with red-striped brass tags near the surface. More trout swim past untagged in deeper water. Four lost tags gleam among the stones on the riverbed.",
+      "full_size": "/assets/issue-01/river-gauge-original.png"
+    },
+    "taxi-beetles": {
+      "src": "/assets/issue-01/taxi-beetles.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "Two beetles, one bridge. Who gets the fare?",
+      "number": 39,
+      "alt": "On a Victorian map of an imagined Chinese city, an amber taxi beetle with a roof light faces a teal cousin with a driverless taxi’s rooftop sensor. Their orange and teal routes run side by side across a river bridge.",
+      "full_size": "/assets/issue-01/taxi-beetles-original.png"
+    },
+    "acacia-guards": {
+      "src": "/assets/issue-01/acacia-guards.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "The guards have kept the blossom safe. Now who will pollinate it?",
+      "number": 40,
+      "alt": "Four ants patrol a thorny acacia branch among golden, ball-shaped blossoms. One rears up with open jaws as a pollen-laden bee recoils and a second flies away.",
+      "full_size": "/assets/issue-01/acacia-guards-original.png"
+    },
+    "paper-wing": {
+      "src": "/assets/issue-01/paper-wing.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "A repair or a forgery? The same red thread mends one wing and disguises another.",
+      "number": 41,
+      "alt": "A naturalist inspects two butterflies. Red stitches mend a tear in the blue wing on the left. On the right, the Proofweaver draws out the thread as the Ledgerfinch lifts a blue paper wing to reveal orange and black underneath.",
+      "full_size": "/assets/issue-01/paper-wing-original.png"
+    },
+    "wrong-doorway": {
+      "src": "/assets/issue-01/wrong-doorway.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "Every knot passed inspection. So did the mosquitoes.",
+      "number": 42,
+      "alt": "A Victorian naturalist magnifies a knot in the Proofweaver’s web across a cabin doorway. Three mosquitoes fly in through the open window beside it.",
+      "full_size": "/assets/issue-01/wrong-doorway-original.png"
+    },
+    "second-nest": {
+      "src": "/assets/issue-01/second-nest.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "The seeds arrived on time. Who ordered the second nest?",
+      "number": 43,
+      "alt": "A naturalist holds a wicker cup brimming with sunflower seeds. A strand leads from its handle to a Ledgerfinch weaving a second nest in the rafters. The first nest sits on the opposite beam.",
+      "full_size": "/assets/issue-01/second-nest-original.png"
+    },
+    "flight-paths": {
+      "src": "/assets/issue-01/flight-paths.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "The swifts traced the ridge before the fog lifted.",
+      "number": 44,
+      "alt": "Three swifts cross a misty valley. When the fog lifts, a ridge follows the curves of their dotted flight paths.",
+      "full_size": "/assets/issue-01/flight-paths-original.png"
+    },
+    "morning-test": {
+      "src": "/assets/issue-01/morning-test.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "Yesterday the tray was full. Which piece will the fledgling choose today?",
+      "number": 45,
+      "alt": "A young Ledgerfinch watches the Relay Octopus finish a row of tiles. Later, alone, the bird faces a round tile, a triangular tile and a triangular gap.",
+      "full_size": "/assets/issue-01/morning-test-original.png"
+    },
+    "bird-band": {
+      "src": "/assets/issue-01/bird-band.webp",
+      "width": 1500,
+      "height": 500,
+      "caption": "Change the band and the beak still fits the same seed.",
+      "number": 46,
+      "alt": "A Ledgerfinch wears a red leg band as a naturalist offers a blue one. Two possible specializations, a long probing bill and a thick seed-cracking bill, appear only as pencil sketches.",
+      "full_size": "/assets/issue-01/bird-band-original.png"
     }
   },
   "figures": {
@@ -424,7 +559,7 @@
       "src": "/assets/issue-01/human_reach.svg",
       "width": 516,
       "height": 310,
-      "text": "Generative AI use beyond the workplace\nAll U.S. adults aged 18-64 / any purpose\n\nQ2 2026 / outline                                                        Q3 2026 / solid\n\n\nAny use                                                                                         61.8%\n\n                                                                                               60.8%\n\n\nUse in the previous week                                                                    54.2%\n\n                                                                                            53.8%\n\n                                             0                      25                 50               75   100\n                                                 Percent of the stated population\n\nFrom Q2 to Q3, use fell 1.0 percentage point and weekly use fell 0.4 points. Changes use unrounded shares.\nReal-Time Population Survey via St. Louis Fed, updated October 20, 2026. Sources: [251].\nPoint estimates; uncertainty for these contrasts is not included."
+      "text": "Generative AI use at home or work\nAll U.S. adults aged 18-64 / any purpose\n\nQ3 2026 / outline                                                        Q4 2026 / solid\n\n\nAny use                                                                                        60.8%\n\n                                                                                               61%\n\n\nUse in the previous week                                                                    53.8%\n\n                                                                                            53.9%\n\n                                             0                      25                 50              75     100\n                                                 Percent of the stated population\n\nOverall use rose 0.23 percentage points. Use in the previous week barely moved, up 0.02 points. Changes use\nunrounded estimates.\nReal-Time Population Survey via St. Louis Fed, updated December 22, 2026. Sources: [251].\nPoint estimates; uncertainty for these contrasts is not included."
     },
     "human_barriers": {
       "type": "chart",

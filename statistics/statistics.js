@@ -1,5 +1,5 @@
 'use strict';
-// One reviewed snapshot powers the charts; static tables remain usable without JavaScript.
+// Dated snapshots power the charts. static tables remain usable without JavaScript.
 const SNAPSHOT = 'data/snapshot-2026-10-28.json';
 const C = {blue:'#1255c7', copper:'#ac5538', ink:'#132432', muted:'#53636d', grid:'#d5d1c5'};
 const ns = 'http://www.w3.org/2000/svg';
@@ -38,21 +38,8 @@ function adoption(data,mode) {
   labels.forEach(([i,v])=>text(s,x(i),276,v,{'text-anchor':'middle'}));
   document.getElementById('adoption-caption').textContent=mode==='quarters'?'Final reference window wholly inside each completed quarter; *October snapshot crosses Q3/Q4. Reconstructed from the October workbook, not quarterly averages. Whiskers: ±1 standard error.':'Reference windows, November 2025–October 2026. Whiskers show ±1 standard error.';
 }
-function employment(data,group) {
-  const rows=data.employment,age=group==='young'?'Ages 22–25':'All ages';
-  const s=chart('employment',300,`${age}: annual employment growth`,`${age}, June to September 2026. High exposure and least exposure groups. Values are in the table below; exposure is not proof of an AI-caused job loss.`);
-  const x=i=>93+i*202,y=v=>242-(v+5)*31;
-  for(const v of [-4,-2,0,2]){line(s,60,y(v),722,y(v),{stroke:v===0?C.ink:C.grid});text(s,46,y(v)+4,`${v>0?'+':''}${v}%`,{'text-anchor':'end'});}
-  for(const [key,color] of [[`${group}_high_yoy_pct`,C.copper],[`${group}_least_yoy_pct`,C.blue]]) {
-    s.append(el('polyline',{points:rows.map((r,i)=>`${x(i)},${y(r[key])}`).join(' '),fill:'none',stroke:color,'stroke-width':2.5}));
-    rows.forEach((r,i)=>{
-      const other = key === `${group}_high_yoy_pct` ? `${group}_least_yoy_pct` : `${group}_high_yoy_pct`;
-      const labelY = y(r[key]) + (r[key] < r[other] ? 24 : -12);
-      dot(s,x(i),y(r[key]),color,`${r.month}: ${signed(r[key])}`);
-      text(s,x(i),labelY,signed(r[key]),{'text-anchor':'middle',fill:color,'font-weight':700,'font-size':16});
-    });
-  }
-  ['June','July','August','September'].forEach((m,i)=>text(s,x(i),280,m,{'text-anchor':'middle'}));
+function employment(group) {
+  document.querySelectorAll('#employment-chart [data-age]').forEach(el=>el.hidden=el.dataset.age!==group);
 }
 function capability(data) {
   const rows=data.capability.filter(r=>r.score_pct>0);
@@ -62,7 +49,7 @@ function capability(data) {
   rows.forEach((r,i)=>{const y=38+i*42,lo=Math.max(0,r.score_pct-r.se_pp),hi=r.score_pct+r.se_pp;
     text(s,9,y+5,r.model,{fill:C.ink,'font-size':14});line(s,x(lo),y,x(hi),y,{stroke:C.blue,'stroke-width':2});
     [lo,hi].forEach(v=>line(s,x(v),y-6,x(v),y+6,{stroke:C.blue,'stroke-width':2}));dot(s,x(r.score_pct),y,C.blue,`${r.model}: ${r.score_pct.toFixed(2)}%, ±${r.se_pp.toFixed(2)} points`);
-    text(s,x(hi)+12,y+5,`${r.score_pct.toFixed(1)}%`,{fill:C.ink,'font-weight':700,'font-size':15});
+    text(s,x(hi)+12,y+5,`${Math.round(r.score_pct*68/100)}/68   ${r.score_pct.toFixed(1)}%`,{fill:C.ink,'font-weight':700,'font-size':15});
   });
 }
 function prices(data) {
@@ -84,31 +71,10 @@ async function init(){
   try {
     const res=await fetch(SNAPSHOT);if(!res.ok)throw new Error('Snapshot unavailable');const data=await res.json();
     if(data.schema_version!==1)throw new Error('Unrecognized data format');
-    adoption(data,'waves');employment(data,'young');capability(data);prices(data);energyChart(data);
+    adoption(data,'waves');employment('young');capability(data);prices(data);energyChart(data);
     document.querySelectorAll('.chart-controls').forEach(n=>n.hidden=false);
     document.getElementById('adoption-view').addEventListener('change',e=>adoption(data,e.target.value));
-    document.getElementById('employment-view').addEventListener('change',e=>employment(data,e.target.value));
+    document.getElementById('employment-view').addEventListener('change',e=>employment(e.target.value));
   } catch(err){const n=document.getElementById('chart-status');n.hidden=false;n.textContent='The charts could not load. The verified tables, source notes and data downloads below are still available.';}
 }
 init();
-
-// On the preview page, keep every department one tap away without hiding its heading.
-const departments = document.querySelector('#main > .section-jumps');
-if (departments) {
-  const picker = document.createElement('select');
-  picker.id = 'department';
-  picker.add(new Option('Choose a section', ''));
-  for (const link of departments.querySelectorAll('a[href^="#"]')) {
-    picker.add(new Option(link.textContent, link.hash));
-  }
-  const label = document.createElement('label');
-  label.htmlFor = picker.id;
-  label.textContent = 'Jump to';
-  picker.addEventListener('change', () => {
-    const hash = picker.value;
-    picker.selectedIndex = 0;
-    if (hash) location.hash = hash;
-  });
-  departments.className = 'department-picker';
-  departments.replaceChildren(label, picker);
-}

@@ -5,6 +5,7 @@ import collections
 import hashlib
 import json
 import math
+import reading_charts
 import re
 import unicodedata
 from adoption_components import render_chart
@@ -15,10 +16,10 @@ import edition
 ROOT = Path(__file__).resolve().parents[1]
 BASE = '/issues/2026-q4/'
 ORIGIN = 'https://aievoq.com'
-VERSION = '0.41'
+VERSION = edition.INFO['version']
 CSS_VERSION = hashlib.sha256((ROOT/'webzine.css').read_bytes()).hexdigest()[:12]
-DATE = '2026-12-22'
-REVIEW_DATE = 'December 22, 2026'
+DATE = edition.INFO['reviewed_on']
+REVIEW_DATE = edition.CUTOFF
 SOURCE = ROOT/'content'/f'q4-2026-v{VERSION}.md'
 raw = SOURCE.read_text()
 assets = json.loads((ROOT/'content/web-assets.json').read_text())
@@ -38,7 +39,7 @@ def slug(text):
 
 def inline(text):
     """The manuscript uses bold, emphasis, bare URLs and numbered references."""
-    pattern = r'https?://[^\s<>]+|\*\*([^*]+)\*\*|\*([^*]+)\*|\[(\d+)\]'
+    pattern = r'https?://[^\s<>]+|\*\*(?!\s)([^*]+)\*\*|\*(?!\s)([^*]+)\*|\[(\d+)\]'
     result=[]; start=0
     for m in re.finditer(pattern,text):
         result.append(escape(text[start:m.start()]))
@@ -63,7 +64,7 @@ for index,section in enumerate(raw.split('---PAGE---')):
     if not title: continue
     subtitle=re.search(r'^## (.+)',section,re.M)
     title=title.group(1)
-    sections.append({'index':index,'title':title,'subtitle':subtitle.group(1) if subtitle else '', 'slug':slug(title),'raw':section.strip(),'category':category(index),'minutes':max(1,math.ceil(len(section.split())/220)), 'source':title.startswith('Sources')})
+    sections.append({'index':index,'title':title,'subtitle':subtitle.group(1) if subtitle else '', 'slug':edition.INFO.get('article_paths',{}).get(str(index),slug(title)),'raw':section.strip(),'category':category(index),'minutes':max(1,math.ceil(len(section.split())/220)), 'source':title.startswith('Sources')})
 articles=[a for a in sections if not a['source']]
 source_sections=[a for a in sections if a['source']]
 refs={}
@@ -80,6 +81,9 @@ def image(item,alt,cls='',eager=False):
     return f'<img src="{item["src"]}" width="{item["width"]}" height="{item["height"]}" alt="{escape(alt,quote=True)}" class="{cls}" loading="{"eager" if eager else "lazy"}" decoding="async">'
 
 def figure(kind):
+    if kind in reading_charts.CHARTS:return reading_charts.diagram(kind,edition.INFO)
+    if kind in ('finch_selection','discovery_path','integrity_replay','integrity_replies','refusal_cost'):
+        return edition.evidence_chart(kind)
     if kind.startswith('adjacent_'):
         return render_adjacent_chart(kind)
     if kind.startswith('human_'):
@@ -91,12 +95,12 @@ def figure(kind):
         html='<div class="people-pair">'
         for key in pairs[int(kind[-1])-1]:
             p=assets['portraits'][key]
-            html+=f'<figure>{image(p,"Editorial caricature of "+p["name"])}<figcaption><h3>{escape(p["name"])}</h3><p class="portrait-title">{escape(p["title"])}</p><p>{inline(p["role_line"])}</p><p>{inline(p["caption"])}</p></figcaption></figure>'
+            html+=f'<figure>{image(p,"Editorial caricature of "+p["name"])}<figcaption><h3>{escape(p["name"])}</h3><p class="portrait-title">{escape(edition.INFO.get("portrait_titles",{}).get(key,p["title"]))}</p><p>{inline(p["role_line"])}</p><p>{inline(edition.INFO["portrait_captions"][key])}</p></figcaption></figure>'
         return html+'</div>'
     item=assets['figures'][kind]
     if item['type']=='portrait':
         name={'ledgerfinch':'The Ledgerfinch','relay_octopus':'The Relay Octopus','proofweaver':'The Proofweaver'}[kind]
-        return f'<figure class="species-reading"><img src="{item["src"]}" width="1122" height="1402" alt="{name}" loading="lazy"><figcaption><h3>Reading the portrait</h3><dl>'+''.join(f'<div><dt>{escape(a)}</dt><dd>{escape(b)}</dd></div>' for a,b in item['entries'])+'</dl></figcaption></figure>'
+        return f'<figure class="species-reading"><img src="{item["src"]}" width="1122" height="1402" alt="{name}" loading="lazy"><figcaption><h3>Reading the portrait</h3><dl>'+''.join(f'<div><dt>{escape(a)}</dt><dd>{escape(b)}</dd></div>' for a,b in edition.INFO.get('species_entries',{}).get(kind,item['entries']))+'</dl></figcaption></figure>'
     title=item['text'].splitlines()[0].strip().title()
     readable_text='\n'.join(re.sub(r'\s+',' ',line).strip() for line in item['text'].splitlines() if line.strip())
     return f'<figure class="issue-diagram"><div class="diagram-scroll" tabindex="0" role="region" aria-label="{escape(title,quote=True)}; scroll to see the full figure">{image(item,title+". Full text follows below.")}</div><figcaption><a href="{item["src"]}">Enlarge figure</a> <span>Scroll across on small screens.</span></figcaption><details><summary>Read the figure’s text <span aria-hidden="true">+</span></summary><pre>{inline(readable_text)}</pre></details></figure>'
@@ -104,12 +108,17 @@ def figure(kind):
 def statistics(key,idx):
     d=panels[key]
     head=f'<p class="key-statistics-title">Key statistics</p><p class="key-statistics-scope">{inline(d["scope"])}</p><dl>'+''.join(f'<div><dt>{inline(m["label"])}</dt><dd>{inline(m["value"])}</dd></div>' for m in d['metrics'])+'</dl>'
-    bottom=f'<p class="key-statistics-comparison">{inline(d["comparison"])}</p><p class="key-statistics-limit">{inline(d["limits"])}</p><p class="key-statistics-source">{inline(d["source"])} '+', '.join(inline(f'[{n}]') for n in d['refs'])+'</p>'
+    comparison=f'<p class="key-statistics-comparison">{inline(d["comparison"])}</p>'
+    bottom=comparison+f'<p class="key-statistics-limit">{inline(d["limits"])}</p><p class="key-statistics-source">{inline(d["source"])} '+', '.join(inline(f'[{n}]') for n in d['refs'])+'</p>'
     if str(idx) in edition.INFO['months']:
         return edition.month_feature(inline,idx,head+bottom)
     if str(idx) in edition.INFO['callbacks']:
         return edition.callout(inline,articles[idx-1],head+bottom,articles,panels)
-    return f'<aside class="key-statistics" id="key-{key}" data-panel="{key}" aria-label="Key statistics">'+head+'<details><summary>Comparison, limits and sources</summary>'+bottom+'</details></aside>'
+    if key=='winter-use':
+        bottom=bottom.replace('These are survey estimates.', 'The revised survey calls AI “Super Intelligence”. These are survey estimates.')
+    if key in {'river','research-integrity','forecast-race','clicks','public-control','employment','learning','barclays','human-frequency','access'}:
+        return f'<aside class="key-statistics" id="key-{key}" data-panel="{key}" aria-label="Key statistics">'+head+bottom+'</aside>'
+    return f'<aside class="key-statistics" id="key-{key}" data-panel="{key}" aria-label="Key statistics">'+head+comparison+'<details><summary>How to read this · Sources</summary>'+bottom.removeprefix(comparison)+'</details></aside>'
 
 def render(section,source_mode=False,idx=None):
     lines=section.strip().splitlines(); out=[];i=0; headings=collections.Counter()
@@ -118,9 +127,19 @@ def render(section,source_mode=False,idx=None):
         if not line or line.startswith('# '): continue
         if line.startswith('[CONCEPT:'):
             out.append('<div class="concept-intro"><span class="concept-label">AI concept</span><p>'+inline(line[len('[CONCEPT:'):-1].strip())+'</p></div>');continue
+        m=re.fullmatch(r'\[NOTE:([^|]+)\|(.+)\]',line)
+        if m:
+            copy=m[2].strip()
+            comparison=''
+            if ' :: ' in copy:
+                fields,copy=copy.split(' :: ',1)
+                cells=fields.split(' // ')
+                assert 2<=len(cells)<=3
+                comparison='<ul class="note-figures">'+''.join('<li>'+inline(cell)+'</li>' for cell in cells)+'</ul>'
+            out.append('<aside class="quarter-note"><h3>'+inline(m[1].strip())+'</h3>'+comparison+'<p>'+inline(copy)+'</p></aside>');continue
         m=re.fullmatch(r'\[WATCH:([^|]+)\|(.+)\]',line)
         if m:
-            out.append('<aside class="field-watch" id="watch-'+slug(m[1].strip())+'" aria-label="Developing field note"><p class="field-watch-label">Developing field note</p><h3>'+inline(m[1].strip())+'</h3><p>'+inline(m[2].strip())+'</p></aside>');continue
+            out.append('<aside class="field-watch" id="watch-'+slug(m[1].strip())+'" aria-label="Field note"><p class="field-watch-label">Field note</p><h3>'+inline(m[1].strip())+'</h3><p>'+inline(m[2].strip())+'</p></aside>');continue
         m=re.fullmatch(r'\[STATS:([^\]]+)\]',line)
         if m:out.append(statistics(m[1],idx));continue
         m=re.fullmatch(r'\[FIGURE:(\w+)\]',line)
@@ -128,37 +147,59 @@ def render(section,source_mode=False,idx=None):
         m=re.fullmatch(r'\[PLATE:([a-z-]+):(\d+)\]',line)
         if m:
             item=assets['plates'][m[1]]
+            caption=edition.INFO.get('plate_captions',{}).get(m[1],item['caption'])
+            caption=edition.INFO.get('article_captions',{}).get(str(idx),{}).get(m[1],caption)
             cls='editorial-plate editorial-plate-small' if int(m[2])<=100 else 'editorial-plate'
-            artwork=image(item,item['alt'],eager=(m[1] in ('after-mathematics','open-models-travel','storm-watch','garden-gate')))
+            artwork=image(item,item['alt'],eager=(m[1] in ('after-mathematics','open-models-travel','storm-watch','garden-gate','finch-seed','pioneer-tree','two-watersheds','mimicry-watch','flock-payroll','hard-seeds','river-gauge','taxi-beetles','acacia-guards','paper-wing','wrong-doorway','second-nest','flight-paths','morning-test','bird-band')))
             full_link=''
             if item.get('full_size') and str(idx) not in edition.INFO['months']:
                 href=escape(item['full_size'],quote=True)
                 artwork=f'<a href="{href}" aria-label="Open illustration at full size">{artwork}</a>'
-                label='View full-size illustration' if m[1] in ('after-mathematics','open-models-travel','storm-watch','garden-gate') else 'View full-size overview'
+                label='View full-size illustration' if m[1] in ('after-mathematics','open-models-travel','storm-watch','garden-gate','finch-seed','pioneer-tree','two-watersheds','mimicry-watch','flock-payroll','hard-seeds','river-gauge','taxi-beetles','acacia-guards','paper-wing','wrong-doorway','second-nest','flight-paths','morning-test','bird-band') else 'View full-size overview'
                 full_link=f' <a href="{href}">{label}</a>'
-            out.append(f'<figure class="{cls}">'+artwork+f'<figcaption><span>Figure {item["number"]:02}</span> {inline(item["caption"])}{full_link}</figcaption></figure>');continue
+            out.append(f'<figure class="{cls}">'+artwork+f'<figcaption><span>Figure {item["number"]:02}</span> {inline(caption)}{full_link}</figcaption></figure>');continue
         if line.startswith('|'):
             block=[line]
             while i<len(lines) and lines[i].strip().startswith('|'):block.append(lines[i].strip());i+=1
             rows=[[cell.strip() for cell in r.strip('|').split('|')] for r in block if not re.match(r'^\|[\s:|\-]+\|$',r)]
             definition_table=rows[0]==['Term','Meaning and example']
             table_class='article-table definition-table' if definition_table else 'article-table'
+            table_type={'Chance of Yes':'forecast-change','Of search referrals':'ref-share','Of chatbot referrals':'ref-share missing-labels',
+                'Shared dynamic':'field-questions stack-rows','December update / Quarter ends':'money-rows stack-rows',
+                'Observation month':'job-rows','Window':'census-rows stack-rows','Use dates':'census-rows stack-rows',
+                'What to watch':'baseline-rows stack-rows','Kind of question':'score-rows stack-rows'}.get(rows[0][0])
+            if table_type:table_class+=' reading-table '+table_type
             table_label='Terms, meanings and examples' if definition_table else 'Data table; scroll horizontally if needed'
+            if table_type:table_label=rows[0][0]+' • '+rows[0][-1]
             table=f'<div class="{table_class}" role="region" tabindex="0" aria-label="{table_label}"><table><thead><tr>'+''.join('<th scope="col">'+inline(c)+'</th>' for c in rows[0])+'</tr></thead><tbody>'
-            for row in rows[1:]:table+='<tr>'+''.join('<td>'+inline(c)+'</td>' for c in row)+'</tr>'
+            for row in rows[1:]:
+                table+='<tr>'
+                for col,cell in enumerate(row):
+                    attrs=f' data-field="{escape(rows[0][col],quote=True)}"' if table_type else ''
+                    value=inline(cell)
+                    if col==0 and table_type and cell.startswith('**') and '** ' in cell:
+                        title,other=cell.split('** ',1)
+                        value=inline(title+'**')+' <span>'+inline(other)+'</span>'
+                    if table_type and col>0:value='<span>'+value+'</span>'
+                    table+=f'<td{attrs}>{value}</td>'
+                table+='</tr>'
             out.append(table+'</tbody></table></div>');continue
         if line.startswith('##'):
             level=3 if line.startswith('### ') else 2
-            text=line[level+1:];key=slug(text);headings[key]+=1
+            text=line[level+1:];key=slug(edition.INFO.get('heading_aliases',{}).get(str(idx),{}).get(text,text));headings[key]+=1
             out.append(f'<h{level} id="{key}-{headings[key]}">{inline(text)}</h{level}>');continue
         block=[line]
-        while i<len(lines) and lines[i].strip() and not lines[i].startswith(('#','|','[FIGURE:','[PLATE:','[CONCEPT:','[STATS:','[WATCH:')):
+        while i<len(lines) and lines[i].strip() and not lines[i].startswith(('#','|','[FIGURE:','[PLATE:','[CONCEPT:','[STATS:','[WATCH:','[NOTE:')):
             block.append(lines[i].strip());i+=1
         text=' '.join(block)
         ref=re.match(r'^\[(\d+)\] ',text) if source_mode else None
         if ref:
             origin=articles[source_context[ref[1]]-1]
-            where=f'<a class="record-story" href="{BASE}{origin["slug"]}/">Read {escape(edition.name(origin))} →</a>'
+            fragment=('#the-seed-the-finch-left-behind-1' if ref[1] in ('289','290','291','292') else
+                      '#the-ecology-of-discovery-1' if ref[1] in ('293','294','295') else
+                      '#when-an-author-writes-back-1' if 300<=int(ref[1])<=303 else
+                      '#who-gets-the-veto-1' if 309<=int(ref[1])<=313 else '')
+            where=f'<a class="record-story" href="{BASE}{origin["slug"]}/{fragment}">Cited in {escape(edition.name(origin))} →</a>'
             out.append(f'<p class="source-entry" id="source-{ref[1]}"><span class="source-number">[{ref[1]}]</span> '+inline(text[ref.end():])+where+'</p>')
         else:out.append('<p>'+inline(text)+'</p>')
     return '\n'.join(out)
@@ -176,8 +217,8 @@ def shell(title,description,path,body,extra_head='',body_class=''):
 <link rel="canonical" href="{canonical}"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/webzine.css?v={CSS_VERSION}">
 <meta property="og:type" content="article"><meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{escape(description,quote=True)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{ORIGIN}{share_image}"><meta name="twitter:card" content="summary_large_image">{extra_head}</head>
 <body class="{body_class}"><a class="skip-link" href="#main">Skip to content</a><div class="page">
-<header class="masthead"><a class="wordmark" href="/" aria-label="AI Evolution Quarterly home"><span class="wordmark-title"><span class="wordmark-ai">AI</span> EVOLUTION</span><span class="wordmark-sub">Quarterly <span aria-hidden="true">/</span> AIEVOQ</span></a>{edition.menu()}</header>
-<main id="main">{body}</main><footer><div><a class="footer-brand" href="/">AIEVOQ</a><p>AI Evolution Quarterly · Phil Stilwell<br>An illustrated webzine. A print edition may follow.</p></div><p class="footer-motto">Observe. Question. Revisit.</p><p class="copyright">© 2026 Phil Stilwell</p></footer></div></body></html>'''
+{edition.menu()}
+<main id="main">{body}</main><footer><div><a class="footer-brand" href="/">AIEVOQ</a><p>AI Evolution Quarterly · Phil Stilwell<br><a href="{BASE}">Issue cover</a> · <a href="{BASE}#contents">Contents</a></p></div><p class="footer-motto">Observe. Question. Revisit.</p><p class="copyright">© 2026 Phil Stilwell</p></footer></div></body></html>'''
 
 def write(path,html):
     dest=ROOT/path.strip('/')/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(html)
@@ -187,10 +228,12 @@ reading=[articles[i-1] for i in order]
 for number,record in enumerate(reading,1):record['ordinal']=number
 search=[]
 source_context=dict(edition.INFO['source_context'])
+terms=json.loads((ROOT/'content/search-terms.json').read_text())
 for pos,a in enumerate(reading):
     path=BASE+a['slug']+'/'
     headline=edition.name(a)
     article_context=a['category']+(' · '+a['title'] if headline!=a['title'] else '')
+    if a['index']==80: article_context+=' · Quarterly watch'
     if str(a['index']) in edition.INFO['hero']: article_context+=' · '+edition.INFO['hero'][str(a['index'])]
     concept=re.search(r'\[CONCEPT: (.+)\]',a['raw'])
     description=concept[1] if concept else a['subtitle']
@@ -201,8 +244,9 @@ for pos,a in enumerate(reading):
         header=header.replace('<article class="reading-article">',edition.month_tabs(articles,a['index'])+'<article class="reading-article month-brief">')
     if a['index']==59:
         header='<div class="season-intro">'+header.split('<article class="reading-article">')[0]+'</div><article class="reading-article"><section class="season-night">'+header.split('<article class="reading-article">')[1]
-        body=body.replace('<aside class="key-statistics"','</section><aside class="key-statistics"',1)
+        body=body.replace('<section class="reader-ballot"','</section><section class="reader-ballot"',1)
     if a['index'] in (7,8,9,59,15,68,70,73):header=header.replace('class="reading-article"','class="reading-article wide-story"')
+    header=header.replace('<article class=',f'<article data-minutes="{a["minutes"]}" class=',1)
     # Give every actual citation an address so a reader can return from the source.
     count=iter(range(1,9999))
 
@@ -219,12 +263,23 @@ for pos,a in enumerate(reading):
     source_note=address_citations(source_note)
     previous=reading[pos-1] if pos else None
     nxt=reading[pos+1] if pos<len(reading)-1 else None
+    crossing=edition.INFO['crossings'].get(str(a['index']))
+    assert bool(crossing)==bool(nxt and a['category']!=nxt['category'])
+    lead=''
+    label='Next in '+escape(nxt['category']) if nxt else 'Source ledger'
+    if crossing:
+        assert nxt['index']==crossing['to']
+        number=next(n for n,d in enumerate(GROUPS,1) if nxt['index'] in d['ids'])
+        label=f'Next / {number:02}  {escape(nxt["category"])}'
+        lead=f'<em>{escape(crossing["text"])}</em>'
     nav='<nav class="article-pagination" aria-label="Continue reading">'
-    nav+=f'<a href="{BASE+previous["slug"]+"/" if previous else BASE}"><span>← Previous</span><strong>{escape(edition.name(previous)) if previous else "Issue contents"}</strong></a>'
-    nav+=f'<a href="{BASE+nxt["slug"]+"/" if nxt else BASE+"sources/"}"><span>Next →</span><strong>{escape(edition.name(nxt)) if nxt else "Sources and figure notes"}</strong></a></nav>'
+    nav+=f'<a rel="prev" href="{BASE+previous["slug"]+"/" if previous else BASE}"><span>← Previous</span><strong>{escape(edition.name(previous)) if previous else "Issue contents"}</strong></a>'
+    nav+=f'<a rel="next" href="{BASE+nxt["slug"]+"/" if nxt else BASE+"sources/"}"><span>{label} →</span><strong>{escape(edition.name(nxt)) if nxt else "Sources and figure notes"}</strong>{lead}</a></nav>'
+    assert body.count('<!-- reading-order -->')==1
+    body=body.replace('<!-- reading-order -->',nav)
     data={'@context':'https://schema.org','@type':'Article','headline':headline,'description':description,'author':{'@type':'Person','name':'Phil Stilwell'},'dateModified':DATE,'isPartOf':{'@type':'PublicationIssue','name':'AI Evolution Quarterly — Q4 2026','issueNumber':'1'},'mainEntityOfPage':ORIGIN+path}
-    write(path,shell(headline,description,path,header+body+source_note+'</article>'+nav, '<script type="application/ld+json">'+json.dumps(data).replace('<','\\u003c')+'</script>','article-page'))
-    search.append({'slug':a['slug'],'title':headline+' '+a['title'],'subtitle':a['subtitle'],'category':a['category'],'text':re.sub(r'\[(?:CONCEPT|STATS|FIGURE|PLATE|WATCH):',' ',a['raw'])})
+    write(path,shell(headline,description,path,header+body+source_note+'</article>', '<script type="application/ld+json">'+json.dumps(data).replace('<','\\u003c')+'</script>','article-page'))
+    search.append({'slug':a['slug'],'label':headline,'terms':terms.get(a['slug'],[])+edition.INFO.get('old_titles',{}).get(str(a['index']),[]),'minutes':a['minutes'],'title':headline+' '+a['title'],'subtitle':a['subtitle'],'category':a['category'],'text':re.sub(r'\[(?:CONCEPT|STATS|FIGURE|PLATE|WATCH):',' ',a['raw'])})
 
 # Preserve addresses readers may have bookmarked in earlier drafts.
 for old,idx in [('october-the-trail-so-far',17),('november-december',54)]:
@@ -239,18 +294,18 @@ for old,idx in [('october-the-trail-so-far',17),('november-december',54)]:
 
 # Source sections stay together, with unique numbered destinations.
 source_toc='<nav class="source-toc" aria-label="Source sections">'+''.join(f'<a href="#source-section-{a["index"]}">{escape(a["title"])}</a>' for a in source_sections)+'</nav>'
-source_html=f'<div class="reading-toolbar"><a href="{BASE}">← Contents</a><span>Issue 01 · Draft {VERSION}</span></div><header class="sources-heading"><p class="eyebrow">The evidence trail</p><h1>Sources &amp; figure notes</h1><p>All {SOURCE_COUNT} references, with the original research notes, attribution and limits. Selected evidence reviewed through {REVIEW_DATE}.</p></header>'+source_toc+'<div class="reading-article source-ledger">'
+source_html=f'<div class="reading-toolbar"><a href="{BASE}#contents">← Contents</a><span>Issue 01 · Q4 2026</span></div><header class="sources-heading"><p class="eyebrow">The evidence trail</p><h1>Sources &amp; figure notes</h1><p>All {SOURCE_COUNT} references, with the original research notes, attribution and limits. Selected evidence reviewed through {REVIEW_DATE}.</p></header>'+source_toc+'<div class="reading-article source-ledger">'
 for a in source_sections:
     source_html+=f'<section id="source-section-{a["index"]}" class="source-section"><h2 class="source-section-title">{escape(a["title"])}</h2>'+render(a['raw'],True)+'</section>'
 source_html=source_html.replace('</header>','</header><form class="source-finder" id="find-source" hidden><label for="source-no">Find a source by number</label><input type="number" inputmode="numeric" min="1" max="'+str(SOURCE_COUNT)+'" required id="source-no" placeholder="1–'+str(SOURCE_COUNT)+'"><button>Find</button><a hidden id="back-to-reading">Back to the article ↑</a></form>',1)
-source_html+=f'</div><p class="end-link"><a href="{BASE}">Return to the complete issue ↑</a></p>'
+source_html+=f'</div><p class="end-link"><a href="{BASE}#contents">Contents ↑</a></p>'
 write(BASE+'sources/',shell('Sources & figure notes',f'All {SOURCE_COUNT} sources and research notes for the first issue of AI Evolution Quarterly.',BASE+'sources/',source_html))
 
-hero=f'''<section class="issue-cover"><div><p class="eyebrow">Volume 1 / Issue 1 / October–December 2026</p><h1>The struggle<br>for a <em>niche.</em></h1><p class="issue-deck">Biological Metaphors that Reflect the Discoveries and Complexities within This Quarter's AI Ecosystem</p><p class="issue-description">We know how birds compete for food. What can that tell us about AI systems competing for work? <a href="{BASE}welcome-to-the-ai-jungle/">Start with a finch and an overflowing inbox.</a></p><div class="issue-actions"><a class="button" href="{BASE}ai-evolution-quarterly/">Start reading <span aria-hidden="true">→</span></a><a href="#contents">Browse all articles ↓</a></div><p class="issue-version">Draft {VERSION} · Selected evidence through {REVIEW_DATE}<br>Release planned for December 31, 2026.</p></div><figure><a href="{BASE}ai-evolution-quarterly/">{image(assets['cover'],'AI Evolution Quarterly, issue 01: an illustrated AI ecosystem on warm ivory paper.',eager=True)}</a><figcaption>The first issue · Phil Stilwell</figcaption></figure></section>
+hero=f'''<section class="issue-cover"><div><p class="eyebrow">Volume 1 / Issue 1 / October–December 2026</p><h1>The struggle<br>for a <em>niche.</em></h1><p class="issue-deck">Biological Metaphors that Reflect the Discoveries and Complexities within This Quarter's AI Ecosystem</p><p class="issue-description">We know how birds compete for food. What can that tell us about AI systems competing for work?</p><div class="issue-actions"><a class="button" href="{BASE}welcome-to-the-ai-jungle/">Start reading <span aria-hidden="true">→</span></a>{edition.pdf_button()}<a href="#contents">Contents ↓</a></div><p class="issue-version">Reporting through {REVIEW_DATE}</p></div><figure><a href="{BASE}welcome-to-the-ai-jungle/">{image(assets['cover'],'AI Evolution Quarterly, issue 01: an illustrated AI ecosystem on warm ivory paper.',eager=True)}</a><figcaption>The first issue · Phil Stilwell</figcaption></figure></section>
 <div class="issue-facts"><span><strong>{ARTICLE_COUNT}</strong> articles &amp; field notes</span><span><strong>{STATS_COUNT}</strong> Key statistics panels</span><span><strong>{SOURCE_COUNT}</strong> sources</span><a href="/statistics/">Interactive census &amp; data →</a></div>'''
-contents='''<section id="contents" class="issue-contents"><div class="contents-heading"><div><p class="eyebrow">Explore the complete issue</p><h2>Contents</h2></div><p>Read in order or jump to a department.</p></div><form class="contents-tools" id="contents-tools" role="search" hidden><div><label for="article-search">Find an article, concept or name</label><input id="article-search" type="search" placeholder="Try employment, mathematics, learning…" autocomplete="off"></div><div><label for="department">Department</label><select id="department"><option value="">All departments</option>'''+''.join(f'<option>{escape(name)}</option>' for name in [d["name"] for d in GROUPS])+'''</select></div><button type="reset">Clear</button></form><p id="search-status" role="status" hidden></p><p id="no-results" hidden>No matching articles. Try a broader term or choose all departments.</p>'''
+contents='''<section id="contents" class="issue-contents"><div class="contents-heading"><div><p class="eyebrow">Explore the complete issue</p><h2>Contents</h2></div><p>'''+f'{len(reading)} sections · {ARTICLE_COUNT} articles and field notes, plus the issue introduction and the evidence guide.'+'''</p></div><form class="contents-tools" id="contents-tools" role="search" hidden><div><label for="article-search">Find an article, concept or name</label><input id="article-search" type="search" placeholder="Try robotaxis, jobs, math…" autocomplete="off"></div><div><label for="department">Department</label><select id="department"><option value="">All departments</option>'''+''.join(f'<option>{escape(name)}</option>' for name in [d["name"] for d in GROUPS])+'''</select></div><button type="reset">Clear</button></form><p id="search-status" role="status" hidden></p><p id="no-results" hidden>No matching articles. Try a broader term or choose all departments.</p>'''
 jumps=''.join(f'<a href="#group-{slug(d["name"])}"><b>{number:02}</b>{escape(d["name"])}</a>' for number,d in enumerate(GROUPS,1))
-contents=contents.replace('<form class="contents-tools"',f'<nav class="part-index" aria-label="Jump to a department">{jumps}</nav><form class="contents-tools"')
+contents+=f'<div class="browse-options"><nav class="part-index" aria-label="Jump to a department">{jumps}</nav>'+edition.month_strip(articles)+'<details class="topics"><summary>Explore by topic</summary>'+edition.paths(articles)+'</details></div>'
 for number,d in enumerate(GROUPS,1):
     name=d['name']
     group=[a for a in reading if a['category']==name]
@@ -261,15 +316,15 @@ for number,d in enumerate(GROUPS,1):
         contents+=f'<li class="contents-entry" data-slug="{a["slug"]}" data-category="{escape(name,quote=True)}"><a href="{BASE+a["slug"]}/"><span class="contents-number">{a["ordinal"]:02}</span><span><strong>{escape(label)}</strong><small>{escape(sub)}</small></span><span class="reading-time">{a["minutes"]} min <span aria-hidden="true">↗</span></span></a></li>'
     contents+='</ol></section>'
 contents+=f'</section><aside class="issue-evidence"><div><p class="eyebrow">Keep the evidence close</p><h2>Where did that number come from?</h2><p>Find all {SOURCE_COUNT} citations and the complete research notes, including the limits of each comparison and the provenance of the illustrations.</p><a href="{BASE}sources/">Open the source ledger →</a></div><div><h3>What counts as a change?</h3><p>A new model can outperform its predecessor in one test. A quarterly trend asks a different question. Did the same measure move over time?</p><p><a href="{BASE}our-continuing-workshop/">How to read the evidence →</a></p></div></aside>'
-write(BASE,shell('Issue 01 — The struggle for a niche',f'Read the full illustrated Q4 2026 webzine: {ARTICLE_COUNT} articles and field notes, {STATS_COUNT} Key statistics panels and {SOURCE_COUNT} sources.',BASE,hero+edition.paths(articles)+contents,'<script src="/webzine.js?v=33" defer></script>','issue-page'))
+write(BASE,shell('Issue 01 — The struggle for a niche',f'Read the full illustrated Q4 2026 webzine: {ARTICLE_COUNT} articles and field notes, {STATS_COUNT} Key statistics panels and {SOURCE_COUNT} sources.',BASE,hero+contents,'','issue-page'))
 (OUT/'search-index.json').write_text(json.dumps(search,ensure_ascii=False)+'\n')
 
-write('/forecasts/', shell('Forecasts & scorecard', 'Dated AI forecasts for the next quarter and year, with preserved tests, evidence and a future accuracy scorecard.', '/forecasts/', edition.forecast_hero(render_forecasts(edition.INFO["forecast_register"])), '<link rel="stylesheet" href="/forecasts/forecasts.css?v=20261231a"><script src="/forecasts/forecasts.js?v=0.28" defer></script>', 'forecast-page'))
+write('/forecasts/', shell('Forecasts & scorecard', 'Dated AI forecasts for the next quarter and year, with preserved tests, evidence and a future accuracy scorecard.', '/forecasts/', edition.forecast_hero(render_forecasts(edition.INFO["forecast_register"])), '<link rel="stylesheet" href="/forecasts/forecasts.css?v=20261231a"><script src="/forecasts/forecasts.js?v=0.42" defer></script>', 'forecast-page'))
 
 # Explicit, reproducible inventory used by the migration audit.
 manifest={'version':VERSION,'reviewed_on':edition.INFO['reviewed_on'],'release_target':edition.INFO['release_target'],'design_updated_on':DATE,'source_sha256':hashlib.sha256(SOURCE.read_bytes()).hexdigest(),'source_sections':len(sections),'editorial_articles':sum('[CONCEPT:' in a['raw'] for a in articles),'article_pages':len(articles),'concept_panels':raw.count('[CONCEPT:'),'statistic_panels':raw.count('[STATS:'),'source_count':len(refs),'source_sections_count':len(source_sections),'plate_placements':raw.count('[PLATE:'),'figure_placements':raw.count('[FIGURE:'),'pages':[{'source_index':a['index'],'title':a['title'],'path':BASE+a['slug']+'/','category':a['category']} for a in reading]}
 (ROOT/'content/migration-manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
 urls=['/','/statistics/','/forecasts/',BASE,BASE+'sources/']+[a['path'] for a in manifest['pages']]
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{ORIGIN+url}</loc><lastmod>{DATE}</lastmod></url>\n' for url in urls)+'</urlset>\n')
-edition.update_landing(articles,statistics,render_chart)
+edition.update_landing(articles,statistics,render_chart,panels,ARTICLE_COUNT,SOURCE_COUNT)
 print(f'Built {len(articles)} reading pages, contents and source ledger. {manifest["concept_panels"]} concept panels; {manifest["statistic_panels"]} statistic panels; {len(refs)} sources.')

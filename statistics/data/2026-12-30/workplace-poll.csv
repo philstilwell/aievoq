@@ -1,0 +1,6 @@
+field_dates,population,question,response,n,base,weighted_percent,retrieved,source
+2026-10-09/2026-10-11,Employed US adults 18+,us4_work_services,None (no AI use for work),702,1291,55.4,2026-12-30,https://epoch.ai/data/polling/polling_on_ai_usage_oct_2026.csv
+2026-10-09/2026-10-11,Employed US adults 18+,us4_work_services,No answer,15,1291,1.1,2026-12-30,https://epoch.ai/data/polling/polling_on_ai_usage_oct_2026.csv
+2026-11-13/2026-11-15,Employed US adults 18+,us4_work_services,None (no AI use for work),659,1298,52.2,2026-12-30,https://epoch.ai/data/polling/polling_on_ai_usage_nov_2026.csv
+2026-11-13/2026-11-15,Employed US adults 18+,us4_work_services,No answer,5,1298,0.44,2026-12-30,https://epoch.ai/data/polling/polling_on_ai_usage_nov_2026.csv
+2026-11-13/2026-11-15,Employed US adults 18+,us7_job_changes,I do new tasks using AI,160,1298,11.94,2026-12-30,https://epoch.ai/data/polling/polling_on_ai_usage_nov_2026.csv

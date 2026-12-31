@@ -1,0 +1,2004 @@
+{
+  "version": "0.72",
+  "accent": "#FFC247",
+  "callbacks": {
+    "19": {
+      "key": "haiku",
+      "origin": 7,
+      "value": "27.6%",
+      "copy": "Share Haiku 5.5 left unfinished on Anthropic’s October 7 offline computer test. Subtract the completion rate from 100%. [3]"
+    },
+    "25": {
+      "key": "learning",
+      "origin": 23,
+      "value": "−17%",
+      "copy": "Students who practiced math with GPT Base scored 17% lower on an exam without AI than classmates who practiced without it. One school, published in 2025. [44]"
+    },
+    "29": {
+      "key": "employment",
+      "origin": 12,
+      "value": "1.5 points",
+      "copy": "Fall in annual employment growth in the least exposed U.S. jobs, ages 22–25. From +0.2% in September to −1.3% in November. [79], [174]"
+    },
+    "32": {
+      "key": "adoption",
+      "origin": 11,
+      "value": "4.0 points",
+      "copy": "In the September 21–October 4 survey, the share expecting to use AI exceeded recent use by four percentage points. The two groups can overlap. [86]"
+    },
+    "33": {
+      "key": "workplace-gains",
+      "origin": 27,
+      "value": "15% more",
+      "copy": "Issues resolved per hour with AI at one support desk. A buyer deciding whether to renew would also want the cost per lasting fix. Study published in 2025. [46]"
+    },
+    "36": {
+      "key": "energy",
+      "origin": 16,
+      "value": "2025",
+      "copy": "The International Energy Agency’s estimate covers a year of data center use. What can it tell a buyer waiting for the right chip this afternoon? [74]"
+    },
+    "41": {
+      "key": "funding",
+      "origin": 22,
+      "value": "$15 million",
+      "copy": "Combined money and resources committed on October 15 to help mathematicians examine AI work. [15]"
+    },
+    "48": {
+      "key": "haiku",
+      "origin": 7,
+      "value": "56.7 points",
+      "copy": "The increase on Anthropic’s October computer test. Did the assistant learn many new tricks or finally master one step that spoiled a lot of jobs? [3]"
+    },
+    "49": {
+      "key": "prices",
+      "origin": 14,
+      "value": "10 to 1",
+      "copy": "October price ratio for a fixed basket of billed text, Terra to Haiku. A real order can require different amounts of text, retries and staff time. [4], [7]"
+    }
+  },
+  "routes": {
+    "15": [
+      [
+        "Reading the river",
+        "Visits"
+      ],
+      [
+        "Follow the clicks",
+        "Shares"
+      ],
+      [
+        "Business reports",
+        "Search revenue"
+      ],
+      [
+        "Software:",
+        "Software"
+      ],
+      [
+        "New plumage",
+        "AI sales"
+      ],
+      [
+        "The permanent",
+        "Measures"
+      ]
+    ],
+    "34": [
+      [
+        "First encounters",
+        "1–3"
+      ],
+      [
+        "Finding a use",
+        "4–6"
+      ],
+      [
+        "Changing the work",
+        "7–9"
+      ],
+      [
+        "Three paths",
+        "Exceptions"
+      ],
+      [
+        "Frequency of use",
+        "Frequency"
+      ],
+      [
+        "Barriers to",
+        "Barriers"
+      ],
+      [
+        "Reported benefits",
+        "Benefits"
+      ],
+      [
+        "The 100-times",
+        "Productivity"
+      ]
+    ],
+    "35": [
+      [
+        "Who checks",
+        "Review"
+      ],
+      [
+        "When suspicion",
+        "Trust"
+      ],
+      [
+        "Torvalds",
+        "Torvalds"
+      ],
+      [
+        "A right to",
+        "Dissent"
+      ]
+    ],
+    "59": [
+      [
+        "Next quarter",
+        "Q1 2027"
+      ],
+      [
+        "Q04 /",
+        "Workplace rebound"
+      ],
+      [
+        "Next year",
+        "Full year"
+      ],
+      [
+        "Y04 /",
+        "Model access"
+      ],
+      [
+        "A window",
+        "Evidence dates"
+      ]
+    ],
+    "60": [
+      [
+        "The recurring",
+        "Scoring"
+      ],
+      [
+        "The first",
+        "Deadlines"
+      ],
+      [
+        "No moving",
+        "Rules"
+      ]
+    ],
+    "66": [
+      [
+        "Where the youngest",
+        "Jobs"
+      ],
+      [
+        "When a river",
+        "Referrals"
+      ],
+      [
+        "The software",
+        "Software"
+      ]
+    ]
+  },
+  "display": {
+    "52": "The mimicry watch",
+    "61": "How to read the evidence"
+  },
+  "hero": {
+    "7": "LF-01",
+    "8": "RO-01",
+    "9": "PW-01"
+  },
+  "links": {
+    "15": [
+      78,
+      66,
+      64
+    ],
+    "34": [
+      35,
+      76,
+      66,
+      12,
+      26
+    ],
+    "35": [
+      34,
+      50
+    ],
+    "7": [
+      14,
+      19
+    ],
+    "8": [
+      20,
+      53
+    ],
+    "9": [
+      18,
+      40,
+      69,
+      63
+    ],
+    "18": [
+      22,
+      38,
+      40,
+      9
+    ],
+    "59": [
+      79,
+      47,
+      60
+    ],
+    "60": [
+      47,
+      59
+    ],
+    "54": [
+      71,
+      25,
+      63,
+      64,
+      67
+    ],
+    "17": [
+      18,
+      69,
+      72,
+      27,
+      35,
+      31
+    ],
+    "2": [
+      3,
+      79
+    ],
+    "1": [
+      17,
+      54,
+      62
+    ],
+    "10": [
+      7,
+      18,
+      66,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      61
+    ],
+    "12": [
+      66,
+      26,
+      29,
+      30
+    ],
+    "26": [
+      28,
+      71,
+      12,
+      27,
+      34
+    ],
+    "40": [
+      69,
+      63,
+      70
+    ],
+    "46": [
+      47,
+      73,
+      59,
+      60
+    ],
+    "50": [
+      54,
+      51,
+      35
+    ],
+    "52": [
+      53,
+      21
+    ],
+    "3": [
+      4,
+      5,
+      6
+    ],
+    "62": [
+      73,
+      63,
+      71,
+      67,
+      36,
+      79,
+      80,
+      81
+    ],
+    "63": [
+      9,
+      40,
+      69,
+      70
+    ],
+    "64": [
+      8,
+      15,
+      65
+    ],
+    "65": [
+      74,
+      14,
+      45,
+      12
+    ],
+    "66": [
+      78,
+      11,
+      12,
+      15,
+      80
+    ],
+    "67": [
+      77,
+      79,
+      16,
+      36,
+      57
+    ],
+    "11": [
+      66,
+      34
+    ],
+    "42": [
+      63,
+      69,
+      47
+    ],
+    "25": [
+      75,
+      39,
+      23,
+      72
+    ],
+    "68": [
+      72,
+      79,
+      14,
+      71
+    ],
+    "69": [
+      40,
+      63,
+      70
+    ],
+    "70": [
+      80,
+      69,
+      63,
+      59
+    ],
+    "71": [
+      26,
+      12,
+      68,
+      79
+    ],
+    "72": [
+      68,
+      25,
+      71
+    ],
+    "73": [
+      46,
+      59,
+      60
+    ],
+    "74": [
+      65,
+      45,
+      51,
+      81
+    ],
+    "75": [
+      23,
+      39,
+      72
+    ],
+    "76": [
+      34,
+      27,
+      78
+    ],
+    "77": [
+      16,
+      36,
+      33
+    ],
+    "78": [
+      15,
+      66,
+      76
+    ],
+    "45": [
+      74
+    ],
+    "39": [
+      75
+    ],
+    "16": [
+      77
+    ],
+    "23": [
+      75,
+      39,
+      25
+    ],
+    "79": [
+      68,
+      38,
+      67,
+      81
+    ],
+    "38": [
+      40,
+      79,
+      14
+    ],
+    "36": [
+      67,
+      68,
+      16
+    ],
+    "80": [
+      70,
+      52,
+      61,
+      81
+    ],
+    "81": [
+      79,
+      74,
+      80
+    ],
+    "22": [
+      18,
+      38,
+      40
+    ],
+    "28": [
+      29,
+      12,
+      30
+    ],
+    "29": [
+      12,
+      28,
+      30
+    ],
+    "31": [
+      18,
+      65,
+      50
+    ],
+    "48": [
+      45,
+      50,
+      51
+    ],
+    "51": [
+      21,
+      50,
+      53
+    ],
+    "57": [
+      67,
+      68,
+      79
+    ],
+    "19": [
+      14,
+      49,
+      21
+    ]
+  },
+  "source_context": {
+    "18": 55,
+    "19": 55,
+    "20": 56,
+    "21": 56,
+    "22": 57,
+    "23": 57,
+    "24": 58,
+    "25": 58,
+    "88": 12,
+    "110": 35,
+    "111": 35,
+    "112": 35,
+    "181": 17,
+    "182": 17,
+    "168": 17,
+    "153": 54,
+    "154": 54,
+    "134": 54,
+    "135": 54,
+    "136": 54,
+    "155": 54,
+    "156": 54,
+    "187": 54,
+    "150": 45,
+    "144": 54,
+    "138": 54,
+    "139": 54,
+    "178": 62,
+    "177": 66,
+    "147": 63,
+    "148": 63,
+    "163": 62,
+    "164": 67,
+    "157": 65,
+    "158": 65,
+    "159": 62,
+    "160": 62,
+    "137": 64,
+    "141": 62,
+    "142": 62,
+    "170": 62,
+    "171": 62,
+    "172": 10,
+    "173": 10,
+    "174": 12,
+    "175": 66,
+    "188": 66,
+    "189": 66,
+    "179": 66,
+    "180": 66,
+    "176": 66,
+    "186": 15,
+    "143": 63,
+    "145": 63,
+    "146": 63,
+    "140": 64,
+    "185": 64,
+    "151": 65,
+    "149": 65,
+    "152": 65,
+    "183": 33,
+    "184": 33,
+    "161": 67,
+    "162": 67,
+    "166": 57,
+    "167": 57,
+    "169": 67,
+    "165": 67,
+    "220": 63,
+    "221": 50,
+    "222": 50,
+    "223": 67,
+    "224": 67,
+    "225": 42,
+    "190": 68,
+    "191": 68,
+    "192": 68,
+    "193": 68,
+    "194": 68,
+    "195": 68,
+    "196": 68,
+    "197": 69,
+    "198": 69,
+    "199": 69,
+    "200": 63,
+    "201": 63,
+    "202": 63,
+    "203": 63,
+    "204": 70,
+    "205": 70,
+    "206": 70,
+    "207": 70,
+    "208": 70,
+    "209": 71,
+    "210": 71,
+    "211": 71,
+    "212": 71,
+    "213": 25,
+    "214": 25,
+    "215": 72,
+    "216": 72,
+    "217": 72,
+    "218": 72,
+    "219": 72,
+    "226": 73,
+    "227": 73,
+    "228": 73,
+    "229": 73,
+    "230": 73,
+    "231": 73,
+    "232": 73,
+    "11": 9,
+    "233": 74,
+    "234": 74,
+    "235": 74,
+    "236": 79,
+    "237": 75,
+    "238": 75,
+    "239": 75,
+    "240": 75,
+    "241": 76,
+    "242": 76,
+    "243": 76,
+    "244": 77,
+    "245": 77,
+    "246": 77,
+    "247": 78,
+    "248": 66,
+    "249": 78,
+    "250": 34,
+    "251": 34,
+    "252": 13,
+    "253": 34,
+    "254": 57,
+    "255": 2,
+    "256": 2,
+    "257": 79,
+    "258": 79,
+    "259": 79,
+    "260": 79,
+    "261": 79,
+    "262": 79,
+    "263": 79,
+    "264": 79,
+    "265": 79,
+    "266": 79,
+    "267": 67,
+    "268": 79,
+    "269": 73,
+    "270": 52,
+    "271": 52,
+    "272": 27,
+    "273": 27,
+    "274": 63,
+    "275": 67,
+    "276": 15,
+    "277": 10,
+    "278": 15,
+    "279": 15,
+    "280": 74,
+    "281": 63,
+    "282": 63,
+    "283": 67,
+    "284": 36,
+    "285": 36,
+    "286": 71,
+    "287": 71,
+    "288": 36,
+    "289": 45,
+    "290": 45,
+    "291": 45,
+    "292": 45,
+    "293": 70,
+    "294": 70,
+    "295": 70,
+    "296": 80,
+    "297": 80,
+    "298": 80,
+    "299": 80,
+    "300": 80,
+    "301": 80,
+    "302": 80,
+    "303": 80,
+    "304": 81,
+    "305": 81,
+    "306": 81,
+    "307": 81,
+    "308": 81,
+    "309": 81,
+    "310": 81,
+    "311": 81,
+    "312": 81,
+    "313": 81,
+    "14": 18,
+    "13": 18,
+    "15": 22,
+    "16": 40,
+    "17": 38,
+    "26": 42,
+    "77": 26,
+    "98": 34,
+    "79": 12,
+    "2": 50,
+    "7": 14,
+    "314": 79,
+    "315": 79,
+    "316": 72,
+    "317": 72,
+    "318": 19,
+    "319": 26,
+    "320": 11,
+    "321": 10,
+    "322": 10,
+    "323": 21,
+    "324": 51,
+    "325": 19,
+    "326": 33,
+    "327": 21,
+    "328": 27,
+    "329": 34,
+    "330": 34,
+    "331": 27,
+    "332": 10,
+    "333": 59,
+    "133": 15,
+    "334": 79
+  },
+  "reviewed_on": "2026-12-31",
+  "departments": [
+    {
+      "name": "Quarter in brief",
+      "hint": "October’s proofs, November’s fares, December’s bets.",
+      "ids": [
+        1,
+        2,
+        17,
+        54,
+        62,
+        10
+      ]
+    },
+    {
+      "name": "Field guide",
+      "hint": "Meet three specialists competing for work.",
+      "ids": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "Discovery & tools",
+      "hint": "Who checks a proof or an assistant with office keys?",
+      "ids": [
+        18,
+        22,
+        38,
+        40,
+        69,
+        63,
+        70,
+        80,
+        19,
+        20,
+        21,
+        31,
+        72,
+        64,
+        65,
+        74
+      ]
+    },
+    {
+      "name": "By the numbers",
+      "hint": "Follow the clicks, the jobs and the bills.",
+      "ids": [
+        66,
+        78,
+        15,
+        68,
+        11,
+        12,
+        13,
+        14,
+        16
+      ]
+    },
+    {
+      "name": "People & work",
+      "hint": "Who still learns the job when AI does the work?",
+      "ids": [
+        23,
+        24,
+        25,
+        75,
+        39,
+        26,
+        71,
+        28,
+        29,
+        30,
+        27,
+        34,
+        76,
+        35
+      ]
+    },
+    {
+      "name": "Demand & power",
+      "hint": "What does AI need, and who controls the supply?",
+      "ids": [
+        32,
+        33,
+        36,
+        37,
+        41,
+        67,
+        77,
+        79,
+        81,
+        55,
+        56,
+        57,
+        58
+      ]
+    },
+    {
+      "name": "Evolution & surprises",
+      "hint": "Which traits spread, and what took us by surprise?",
+      "ids": [
+        3,
+        4,
+        5,
+        6,
+        42,
+        43,
+        44,
+        45,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    },
+    {
+      "name": "Forecasts & evidence",
+      "hint": "Make a forecast. Decide how to test it.",
+      "ids": [
+        73,
+        46,
+        47,
+        59,
+        60,
+        61
+      ]
+    }
+  ],
+  "print_links": {
+    "17": [
+      [
+        69,
+        "Shanghai"
+      ],
+      [
+        72,
+        "Languages"
+      ],
+      [
+        27,
+        "Clinics"
+      ],
+      [
+        35,
+        "Linux"
+      ],
+      [
+        31,
+        "Design"
+      ]
+    ],
+    "54": [
+      [
+        63,
+        "Mathematics"
+      ],
+      [
+        64,
+        "Permission"
+      ],
+      [
+        67,
+        "Power"
+      ],
+      [
+        25,
+        "Skills"
+      ]
+    ],
+    "62": [
+      [
+        68,
+        "China"
+      ],
+      [
+        63,
+        "Proofs"
+      ],
+      [
+        80,
+        "Audits"
+      ],
+      [
+        81,
+        "Overreach"
+      ],
+      [
+        79,
+        "Access"
+      ],
+      [
+        59,
+        "Outlook"
+      ]
+    ],
+    "10": [
+      [
+        18,
+        "The proofs"
+      ],
+      [
+        66,
+        "Latest figures"
+      ],
+      [
+        61,
+        "Evidence guide"
+      ]
+    ],
+    "63": [
+      [
+        9,
+        "Proofweaver"
+      ],
+      [
+        69,
+        "Shanghai"
+      ],
+      [
+        70,
+        "After mathematics"
+      ]
+    ],
+    "64": [
+      [
+        8,
+        "Relay Octopus"
+      ],
+      [
+        15,
+        "Neighboring habitats"
+      ],
+      [
+        65,
+        "Agent teams"
+      ]
+    ],
+    "65": [
+      [
+        14,
+        "Price basket"
+      ],
+      [
+        45,
+        "Testing"
+      ],
+      [
+        12,
+        "Employment"
+      ]
+    ],
+    "67": [
+      [
+        16,
+        "Energy"
+      ],
+      [
+        79,
+        "Model access"
+      ],
+      [
+        57,
+        "Chipmakers"
+      ]
+    ],
+    "42": [
+      [
+        63,
+        "Riemann and more"
+      ],
+      [
+        69,
+        "Shanghai"
+      ],
+      [
+        47,
+        "October forecasts"
+      ]
+    ],
+    "68": [
+      [
+        72,
+        "A local ear"
+      ],
+      [
+        14,
+        "Price basket"
+      ],
+      [
+        71,
+        "Robotaxis"
+      ]
+    ],
+    "69": [
+      [
+        40,
+        "Mathematics"
+      ],
+      [
+        63,
+        "Proof checks"
+      ],
+      [
+        70,
+        "Cells and stars"
+      ]
+    ],
+    "70": [
+      [
+        80,
+        "Science audits"
+      ],
+      [
+        69,
+        "Shanghai"
+      ],
+      [
+        63,
+        "Proof checks"
+      ],
+      [
+        59,
+        "The next season"
+      ]
+    ],
+    "71": [
+      [
+        26,
+        "The shrinking habitat"
+      ],
+      [
+        12,
+        "Employment"
+      ],
+      [
+        79,
+        "Model access"
+      ]
+    ],
+    "72": [
+      [
+        68,
+        "Open models"
+      ],
+      [
+        25,
+        "Education"
+      ],
+      [
+        71,
+        "Robotaxis"
+      ]
+    ],
+    "73": [
+      [
+        46,
+        "How to seal a prediction"
+      ],
+      [
+        59,
+        "The next season"
+      ],
+      [
+        60,
+        "Scorecard"
+      ]
+    ],
+    "75": [
+      [
+        23,
+        "Apprentices"
+      ],
+      [
+        39,
+        "Learning"
+      ],
+      [
+        72,
+        "Local languages"
+      ]
+    ],
+    "76": [
+      [
+        34,
+        "Adoption"
+      ],
+      [
+        27,
+        "Partnerships"
+      ],
+      [
+        78,
+        "News habits"
+      ]
+    ],
+    "77": [
+      [
+        16,
+        "Electricity"
+      ],
+      [
+        36,
+        "Limits"
+      ],
+      [
+        33,
+        "Demand"
+      ]
+    ],
+    "78": [
+      [
+        15,
+        "Referrals"
+      ],
+      [
+        66,
+        "December data"
+      ],
+      [
+        76,
+        "Chat habits"
+      ]
+    ],
+    "79": [
+      [
+        81,
+        "Overreach"
+      ],
+      [
+        68,
+        "Open models"
+      ],
+      [
+        38,
+        "Research"
+      ],
+      [
+        67,
+        "Chip rules"
+      ],
+      [
+        59,
+        "Outlook"
+      ]
+    ],
+    "2": [
+      [
+        3,
+        "The analogy"
+      ],
+      [
+        17,
+        "October"
+      ],
+      [
+        79,
+        "Model access"
+      ]
+    ],
+    "59": [
+      [
+        79,
+        "Who gets through the gate?"
+      ],
+      [
+        60,
+        "Scorecard"
+      ]
+    ],
+    "36": [
+      [
+        67,
+        "Electricity and chips"
+      ],
+      [
+        68,
+        "Open models"
+      ],
+      [
+        16,
+        "Energy"
+      ]
+    ],
+    "80": [
+      [
+        70,
+        "After mathematics"
+      ],
+      [
+        52,
+        "Mimicry"
+      ],
+      [
+        61,
+        "Evidence guide"
+      ]
+    ],
+    "81": [
+      [
+        79,
+        "Access"
+      ],
+      [
+        74,
+        "The detour"
+      ],
+      [
+        80,
+        "Science"
+      ],
+      [
+        59,
+        "Outlook"
+      ]
+    ],
+    "38": [
+      [
+        40,
+        "Reuse"
+      ],
+      [
+        79,
+        "Model access"
+      ],
+      [
+        14,
+        "Prices"
+      ]
+    ],
+    "28": [
+      [
+        12,
+        "Payrolls"
+      ],
+      [
+        29,
+        "First jobs"
+      ],
+      [
+        30,
+        "Barclays"
+      ]
+    ],
+    "48": [
+      [
+        45,
+        "The seed"
+      ],
+      [
+        50,
+        "Speciation"
+      ],
+      [
+        51,
+        "Survival"
+      ]
+    ],
+    "31": [
+      [
+        18,
+        "Proofs"
+      ],
+      [
+        65,
+        "AI teams"
+      ],
+      [
+        50,
+        "Speciation"
+      ]
+    ],
+    "19": [
+      [
+        14,
+        "Prices"
+      ],
+      [
+        49,
+        "Hidden costs"
+      ],
+      [
+        21,
+        "Field test"
+      ]
+    ]
+  },
+  "open_shares": [
+    {
+      "lab": "DeepSeek",
+      "tokens": 46,
+      "spend": 31
+    },
+    {
+      "lab": "Moonshot AI",
+      "tokens": 4,
+      "spend": 21
+    }
+  ],
+  "months": {
+    "17": {
+      "name": "October",
+      "span": "October 1–31",
+      "topic": "Who checks the proofs?",
+      "story": "When math papers fall like rain",
+      "target": 18,
+      "stat": "math-catalogue",
+      "figure": "721",
+      "note": "manuscripts in OpenAI’s catalogue on October 27. Where should a mathematician with one spare morning start? [11]",
+      "art": "mathematical-rain"
+    },
+    "54": {
+      "name": "November",
+      "span": "November 1–30",
+      "topic": "Who gets the next fare?",
+      "story": "China’s taxis take root",
+      "target": 71,
+      "stat": "taxi-fleet",
+      "figure": "+40.2%",
+      "note": "growth in Pony.ai’s worldwide robotaxi fleet in Q3, reported November 18. A driver in Guangzhou would want a street map. [210]",
+      "art": "unwalked-trail"
+    },
+    "62": {
+      "name": "December",
+      "span": "December 1–31",
+      "topic": "Who saw the storm coming?",
+      "story": "Who saw the storm coming?",
+      "target": 73,
+      "stat": "forecast-race",
+      "figure": "0.7 points",
+      "note": "separated NeuroFusion from the experts’ combined forecast on December 31. AI led. Different questions, scores out of 100. [269]",
+      "art": "storm-watch"
+    }
+  },
+  "release_target": "2026-12-31",
+  "forecast_register": "forecast-register-2026-12-31.json",
+  "pdf_bytes": 64644712,
+  "pdf_sha256": "ab18de341f05e9b0001bcd9965dd3f0d2ca02da5245c85cd2e6aa3fe1b5cdcbb",
+  "forecastbench_download": "forecastbench-2026-12-31.csv",
+  "finch_download": "mle-bench-2026-12-28.csv",
+  "kepler_download": "kepler-80-2026-12-28.csv",
+  "integrity_replay_download": "study-years-2026-12-29.csv",
+  "integrity_replies_download": "research-checks-2026-12-31-0709pt.csv",
+  "refusal_cost_download": "chatbot-limits-2026-12-29.csv",
+  "ballot": {
+    "Q01": "Will at least 27% of U.S. businesses with employees report AI use in the last two-week survey period wholly inside Q1?",
+    "Q02": "Will at least two labs report in Q1 that a new Q1 agent recovers, resumes or checks work better than a named earlier version?",
+    "Q03": "Will Google Search & other revenue beat the same quarter a year earlier in the three months ending March 31?",
+    "Q04": "Will weekly use of generative AI at work and the estimated share of all work hours saved both beat November in the U.S. survey?",
+    "Y01": "Will ChatGPT send under 70% of the visits Statcounter can trace to chatbots worldwide in December, across all platforms?",
+    "Y02": "Will at least 35% of U.S. businesses with employees report AI use in the last two-week survey period wholly inside Q4?",
+    "Y03": "Will at least two of Salesforce, ServiceNow and Adobe grow total revenue year over year in their last fiscal quarters ending in 2027?",
+    "Y04": "Will an approved U.S. organization outside the lab get 30 days with a successor to GPT-Ada or Claude Mythos 5.2 while both generations stay closed to the U.S. public?"
+  },
+  "portrait_captions": {
+    "sam-altman": "The gate swings open. The first people through get a head start building tools that others may come to depend on. [18]",
+    "dario-amodei": "The greenhouse has a dial. What reading would persuade the keeper to slow growth, and who else can see it? [19]",
+    "demis-hassabis": "A chess game ends in a win, a loss or a draw. How do you tell when an AI has made a winning move in a laboratory? [20]",
+    "fei-fei-li": "Walk around the hill. What comes into view? Imagining how a scene changes as you move is one form of spatial intelligence. [21]",
+    "jensen-huang": "One grow lamp, several seedlings. When labs compete for the same chips, which experiments have to wait? [22]",
+    "arthur-mensch": "A price cut blows in from a rival. Could the freedom to run a model on your own equipment help this sapling weather it? [23]",
+    "mark-zuckerberg": "Put a new assistant on a bridge people cross every morning. How much of its success would come from the bridge? [24]",
+    "elon-musk": "Follow the cord to the little robot. What could it still do on its own if the connection to its helpers went dark? [25]"
+  },
+  "plate_captions": {
+    "empty-perch": "The finch has left its perch to inspect a new web. Who has time to check the next one?"
+  },
+  "access_download": "2026-12-31/model-access.csv",
+  "ballot_context": "Pick Yes or No for each question. Which one would you most enjoy being wrong about?",
+  "forecast_context": {
+    "Q01": "The current survey calendar points to March 15–28, with results due April 15. The latest reading was 24.7% for November 16–29, with a standard error of 0.35 percentage points. [172], [173]",
+    "Q02": "A study of 32 simulated projects found that no tested setup completed an entire project. Look for specific comparisons and report independent checks separately. [323]",
+    "Q03": "First-quarter Search & other revenue was $60.399 billion in 2026. Compare the dollar amounts in the 2027 release even if the published growth rate rounds to zero. [333]",
+    "Q04": "In a 40-hour week, November’s estimated saving works out to 37 minutes. Show how close both measures get to August’s 34.84% and 2.08%, without awarding another point. [321], [328]",
+    "Y01": "ChatGPT’s recorded share rose from 4.58% on November 30 to 94.40% on December 2. The December 30 reading for the partial month was 95.16%. A change in which visits could be identified likely drove much of the swing. We give more weight to the nine months before October. [176], [177]",
+    "Y02": "The October form calls AI “Super Intelligence.” A change of name is acceptable only if the employer population, use in any business function and two-week window remain comparable. [172], [173]",
+    "Y03": "All three grew by double digits. How many can do it again? Show the number reaching at least 10% growth alongside the result. Only the original question earns a score. [123], [179], [180]",
+    "Y04": "OpenAI began rolling out GPT-5.6 Sol to eligible paying users 13 days after its partner preview. A December 1 start can still reach 30 days by year-end. A December 2 start cannot. [264]"
+  },
+  "article_paths": {
+    "1": "ai-evolution-quarterly",
+    "2": "welcome-to-the-ai-jungle",
+    "17": "october-in-brief",
+    "54": "november-in-brief",
+    "62": "december-in-brief",
+    "10": "the-quarterly-census",
+    "7": "the-ledgerfinch",
+    "8": "the-relay-octopus",
+    "9": "the-proofweaver",
+    "18": "october-6",
+    "22": "october-14-16",
+    "38": "october-25-26",
+    "40": "mathematics-after-the-rain",
+    "69": "a-proof-takes-flight-in-shanghai",
+    "63": "what-did-the-spider-catch",
+    "70": "after-mathematics",
+    "80": "the-immune-system-of-science",
+    "19": "october-7",
+    "20": "october-8-13",
+    "21": "beyond-the-glasshouse",
+    "31": "october-22-design",
+    "72": "a-local-ear",
+    "64": "who-holds-the-key",
+    "65": "a-flock-on-the-payroll",
+    "74": "the-errand-that-grew-a-detour",
+    "66": "the-december-readings",
+    "78": "a-reader-without-a-click",
+    "15": "neighboring-habitats",
+    "68": "chinas-open-models-travel",
+    "11": "adoption-spreads",
+    "12": "work-under-pressure",
+    "13": "a-demanding-proving-ground",
+    "14": "the-feeding-bill",
+    "16": "the-metabolic-bill",
+    "23": "october-21",
+    "24": "the-borrowed-metabolism",
+    "25": "keeping-claws-in-reserve",
+    "75": "what-did-the-pupil-keep",
+    "39": "october-26-research",
+    "26": "the-shrinking-habitat",
+    "71": "chinas-taxis-take-root",
+    "28": "the-employment-field-notebook",
+    "29": "october-21-employment",
+    "30": "october-22-employment",
+    "27": "a-partnership-worth-keeping",
+    "34": "the-adoption-gradient",
+    "76": "the-conversation-next-door",
+    "35": "fork-it-the-right-to-branch",
+    "32": "october-22",
+    "33": "what-keeps-the-creatures-coming",
+    "36": "when-the-feeding-grounds-fill",
+    "37": "three-seasons-ahead",
+    "41": "the-habitat-engineers",
+    "67": "who-gets-the-current",
+    "77": "the-second-water-bill",
+    "79": "who-gets-through-the-gate",
+    "81": "when-guards-chase-off-the-bees",
+    "55": "the-human-cast",
+    "56": "from-puzzles-to-worlds",
+    "57": "what-keeps-the-jungle-growing",
+    "58": "paths-into-the-wider-world",
+    "3": "why-this-is-an-evolutionary-story",
+    "4": "common-dynamics-1",
+    "5": "common-dynamics-2",
+    "6": "where-the-analogy-earns-its-keep",
+    "42": "the-naturalist-was-wrong",
+    "43": "expectations-under-pressure",
+    "44": "the-wall-grew-doors",
+    "45": "when-the-measuring-stick-moves",
+    "48": "new-tricks-and-unexpected-turns",
+    "49": "the-price-of-feathers",
+    "50": "the-speciation-hearing",
+    "51": "could-it-survive-a-change-of-weather",
+    "52": "more-features-for-the-field-journal",
+    "53": "letters-from-the-undergrowth",
+    "73": "who-saw-the-storm-coming",
+    "46": "predictions-in-sealed-envelopes",
+    "47": "the-three-sealed-envelopes",
+    "59": "the-next-season",
+    "60": "the-naturalist-s-scorecard",
+    "61": "our-continuing-workshop"
+  },
+  "heading_aliases": {
+    "2": {
+      "What can a finch teach us about AI?": "Why begin with a bird?"
+    },
+    "17": {
+      "Who can check all those proposed proofs?": "A sudden hatch of ideas"
+    },
+    "54": {
+      "New routes for China’s robotaxis": "New territory, one fare at a time"
+    },
+    "62": {
+      "AI and human forecasters read the sky": "Reading the weather"
+    },
+    "10": {
+      "AI use, jobs, math tests, prices and electricity": "Five measures worth returning to"
+    },
+    "7": {
+      "A small AI with a gift for sorting": "A small appetite, a busy beak"
+    },
+    "8": {
+      "An AI assistant that borrows tools": "Useful arms, borrowed equipment"
+    },
+    "9": {
+      "An AI that builds mathematical proofs": "Follow the loose thread"
+    },
+    "22": {
+      "Who pays to check the proofs?": "A field station for the Proofweaver"
+    },
+    "40": {
+      "How a mathematician turned an AI idea into a stronger result": "A shorter proof of a stronger result"
+    },
+    "69": {
+      "What chaotic motion can tell us about the shape of space": "Could you draw a landscape from the flight paths alone?"
+    },
+    "63": {
+      "Can a flawless proof answer the wrong question?": "A perfect web in the wrong doorway"
+    },
+    "70": {
+      "Genes, cells and distant planets": "Where will the Proofweaver go next?"
+    },
+    "19": {
+      "Can Haiku use a computer?": "A nimble forager meets resistance"
+    },
+    "20": {
+      "The octopus gets the office keys": "The office reef acquires hands"
+    },
+    "21": {
+      "Can an AI that passed the test handle an ordinary Tuesday?": "Can the creature manage an ordinary Tuesday?"
+    },
+    "31": {
+      "The Elephant and the Goldfish": "The elephant remembers; the goldfish asks why"
+    },
+    "72": {
+      "Can a voice assistant understand your accent?": "A birdwatcher learns the local calls"
+    },
+    "64": {
+      "Who can authorize an AI to book your flight?": "The octopus meets the ticket agent"
+    },
+    "65": {
+      "Ten AI agents, one human judge": "When does a flock beat a bird?"
+    },
+    "74": {
+      "A team of AI agents plans an unscheduled wedding": "Who ordered a wedding?"
+    },
+    "66": {
+      "Jobs, business software and missing clicks": "Businesses and workers"
+    },
+    "78": {
+      "How to count people who get their news from chatbots": "Where did you hear that?"
+    },
+    "15": {
+      "Where the clicks go and what software companies earn": "Two currents in the same river"
+    },
+    "68": {
+      "A Chinese model learns Wolof": "Seeds and receipts"
+    },
+    "11": {
+      "Which businesses use AI now and which expect to use it?": "Who used AI and who expected to?"
+    },
+    "12": {
+      "Why the jobs gap narrowed for young workers": "Why did the gap narrow?"
+    },
+    "13": {
+      "One assistant against 32 on the same math budget": "What does a bigger budget buy?"
+    },
+    "14": {
+      "What AI companies charge for the same amount of text": "Operating prices / one fixed basket of text"
+    },
+    "16": {
+      "How much electricity do data centers use in a year?": "Energy / an annual clock inside a quarterly record"
+    },
+    "24": {
+      "When a team can still do the work but can’t meet the deadline": "When a helpful neighbour becomes essential"
+    },
+    "25": {
+      "Which skills survive when AI does the work?": "A loss-of-function ledger for the human habitat"
+    },
+    "75": {
+      "Three ways schools use AI to teach": "Three ways to tend a nursery"
+    },
+    "39": {
+      "Can the consultant fly solo?": "The borrowed exoskeleton"
+    },
+    "71": {
+      "Robotaxis in Guangzhou": "The first contested territory is a fare"
+    },
+    "28": {
+      "Five ways to tell how AI is changing work": "Five tracks through a changing habitat"
+    },
+    "29": {
+      "A smaller gap, fewer jobs": "Fewer footholds for the young"
+    },
+    "30": {
+      "Barclays plans a smaller workforce": "A habitat redesigned from above"
+    },
+    "27": {
+      "Who gets the hour an AI assistant saves?": "What does the human actually gain?"
+    },
+    "34": {
+      "Nine ways people embrace or resist AI": "How humans respond to a changing habitat"
+    },
+    "76": {
+      "Whom would you have called without a chatbot?": "A helpful neighbor with a very long reach"
+    },
+    "35": {
+      "Why Linux developers disagree about AI tools": "Suspicion, dissent and the price of trust"
+    },
+    "33": {
+      "What a paid renewal tells us that a trial can’t": "Four signs of demand, four different stories"
+    },
+    "36": {
+      "Why spare chips can’t always meet AI demand": "How can there be a shortage and a surplus?"
+    },
+    "37": {
+      "What could drive or stall growth in 2027?": "Possible paths through 2027, with an eye on 2030"
+    },
+    "41": {
+      "How funders, companies and governments steer AI": "When the newcomer rearranges the river"
+    },
+    "67": {
+      "Who pays when a data center moves in?": "A thirsty neighbor"
+    },
+    "77": {
+      "The water it takes to power AI": "Two rivers, one machine"
+    },
+    "79": {
+      "Which AI models still require an invitation?": "Two releases, one Monday"
+    },
+    "81": {
+      "The case of the missing protein sequences": "The missing sequences"
+    },
+    "55": {
+      "Sam Altman and Dario Amodei": "Keepers and habitat engineers"
+    },
+    "3": {
+      "Who selects the traits that survive?": "The case for a jungle with engineers"
+    },
+    "4": {
+      "Why different customers choose different AI assistants": "What changes, what is inherited, what spreads"
+    },
+    "5": {
+      "What happens when AI skills travel to new jobs": "How creatures change one another's prospects"
+    },
+    "6": {
+      "Where the comparison with living things breaks down": "What changed, and what carried over?"
+    },
+    "42": {
+      "Would AI need centuries to settle a question about π and e?": "A wait of centuries?"
+    },
+    "43": {
+      "What a price tag or a test score can hide": "What October is making us reconsider"
+    },
+    "44": {
+      "How tools and time can make the same AI more capable": "More than one route to a better creature"
+    },
+    "45": {
+      "Can AI recognize its own best answer?": "A longer journey is no guarantee of arrival"
+    },
+    "48": {
+      "How to tell when AI has gained a new skill": "The gain-of-function ledger"
+    },
+    "49": {
+      "How much time does AI save once you check its work?": "An impressive adaptation comes with a bill"
+    },
+    "50": {
+      "When does an AI specialist become a new species?": "A new creature, or a new coat?"
+    },
+    "51": {
+      "How an AI assistant copes when a tool disappears": "Fitness needs an address"
+    },
+    "52": {
+      "Can a patient sway a chatbot?": "When the patient pushes back"
+    },
+    "53": {
+      "A letter from a Relay Octopus about office drawers": "Dispatch 01 / the problem with drawers"
+    },
+    "73": {
+      "AI versus the expert consensus": "A narrow lead"
+    },
+    "47": {
+      "The original predictions, recorded October 27, 2026": "Original wording / recorded October 27, 2026"
+    },
+    "59": {
+      "Eight AI forecasts for early 2027 and the year ahead": "What might thrive in Q1 2027 and across 2027?"
+    },
+    "60": {
+      "How to grade a forecast once the results are in": "Reopen the envelopes"
+    }
+  },
+  "old_titles": {
+    "22": [
+      "A field station for the Proofweaver"
+    ],
+    "19": [
+      "A nimble forager meets resistance"
+    ],
+    "20": [
+      "The office reef acquires hands"
+    ],
+    "21": [
+      "Beyond the Glasshouse"
+    ],
+    "31": [
+      "The elephant remembers; the goldfish asks why"
+    ],
+    "13": [
+      "A demanding proving ground"
+    ],
+    "39": [
+      "The borrowed exoskeleton"
+    ],
+    "29": [
+      "Fewer footholds for the young"
+    ],
+    "30": [
+      "A habitat redesigned from above"
+    ],
+    "33": [
+      "What keeps the creatures coming?"
+    ],
+    "37": [
+      "Three seasons ahead"
+    ],
+    "41": [
+      "The Habitat Engineers"
+    ],
+    "55": [
+      "The human cast"
+    ],
+    "57": [
+      "What keeps the jungle growing"
+    ],
+    "58": [
+      "Paths into the wider world"
+    ],
+    "4": [
+      "Common dynamics / 1"
+    ],
+    "5": [
+      "Common dynamics / 2"
+    ],
+    "42": [
+      "The Naturalist Was Wrong"
+    ],
+    "43": [
+      "Expectations under pressure"
+    ],
+    "49": [
+      "The Price of Feathers"
+    ],
+    "53": [
+      "Letters from the Undergrowth"
+    ],
+    "46": [
+      "Predictions in sealed envelopes"
+    ],
+    "47": [
+      "The three sealed envelopes"
+    ]
+  },
+  "species_entries": {
+    "ledgerfinch": [
+      [
+        "Small body",
+        "A model built to run on less computing power."
+      ],
+      [
+        "Narrow beak",
+        "Picks out a detail, such as an invoice date."
+      ],
+      [
+        "Sorted tiles",
+        "Groups similar items in a large pile."
+      ],
+      [
+        "Wing tips",
+        "Selects a button on a computer screen."
+      ]
+    ],
+    "relay_octopus": [
+      [
+        "Many arms",
+        "Handles several tools in one assignment."
+      ],
+      [
+        "Brass key",
+        "Opens only the files it may read."
+      ],
+      [
+        "Empty cuff",
+        "Leaves room to attach another tool."
+      ],
+      [
+        "Trailing cord",
+        "Lose the connection and a tool goes dark."
+      ]
+    ],
+    "proofweaver": [
+      [
+        "Web",
+        "Each step of the proof relies on others."
+      ],
+      [
+        "Amber thread",
+        "A promising idea still to explore."
+      ],
+      [
+        "Separate frame",
+        "A second system checks the steps."
+      ],
+      [
+        "Clearing",
+        "Other researchers can try the idea."
+      ]
+    ]
+  },
+  "portrait_titles": {
+    "arthur-mensch": "The sapling keeper",
+    "mark-zuckerberg": "The bridge builder",
+    "elon-musk": "The tinkerer"
+  },
+  "article_captions": {
+    "2": {
+      "living-jungle": "The finch sorts, the octopus fetches and the spider spins proofs. Each has found a niche."
+    },
+    "18": {
+      "mathematical-rain": "The papers fall by the hundred. There’s one magnifying glass."
+    },
+    "38": {
+      "access-to-web": "A magnifying glass on one side of the web. A locked gate on the other."
+    },
+    "40": {
+      "understanding-the-web": "A mathematician finds a shorter route through the Proofweaver’s web."
+    },
+    "20": {
+      "office-reef": "Eight arms can reach the drawer. Only a key can open it."
+    },
+    "21": {
+      "beyond-glasshouse": "The glasshouse test left out the locked gate."
+    },
+    "31": {
+      "elephant-goldfish": "The Elephant knows how they got here. The Goldfish has only the map."
+    },
+    "78": {
+      "neighboring-river": "A story reaches the reader. Will a single drop flow back to the publisher?"
+    },
+    "15": {
+      "neighboring-river": "Follow the water past the gates. Which businesses depend on each channel?"
+    },
+    "24": {
+      "borrowed-metabolism": "Two microbes trade supplies. What happens when one stops delivering?"
+    },
+    "25": {
+      "claws-in-reserve": "The tools stay in the case today. The finch is keeping its beak in practice."
+    },
+    "75": {
+      "learning-nursery": "Cover the finished tray. Can the fledgling sort the pieces tomorrow?"
+    },
+    "39": {
+      "learning-nursery": "Take away the helper and the tray. Can the pupil explain the method?"
+    },
+    "26": {
+      "laborans-two-arrangements": "One worker leaves the sorting to the octopus. The other checks the tiles."
+    },
+    "30": {
+      "habitat-engineers": "The beaver has plans for the river. Downstream, the workers wait."
+    },
+    "34": {
+      "adoption-gradient": "Nine ways to meet a new food source, from sealing the burrow to reshaping the landscape.",
+      "laborans-two-arrangements": "Same worker, same assistant. What changed hands between the two scenes?"
+    },
+    "76": {
+      "octopus-correspondence": "The octopus answers at once. Which friend will never get a letter?"
+    },
+    "35": {
+      "penguin-branches": "The penguins disagree about the new helper. Who will vouch for its work?"
+    },
+    "32": {
+      "crowded-watering-hole": "A crowd at the water’s edge. How many will be back tomorrow?"
+    },
+    "33": {
+      "office-reef": "The octopus has the office keys. Will the boss pay to keep it?"
+    },
+    "36": {
+      "hard-seeds": "A feast for one beak. A hungry morning for the other."
+    },
+    "37": {
+      "changing-weather": "The bridge is out. Who can afford the detour?"
+    },
+    "41": {
+      "habitat-engineers": "One beaver can reroute a stream. Who gets a say downstream?"
+    },
+    "79": {
+      "garden-gate": "One octopus reaches for grapes. The other reaches for the lock."
+    },
+    "3": {
+      "living-jungle": "The finch inherits its beak. Who chose the tools on the octopus’s arms?"
+    },
+    "4": {
+      "possible-branches": "Three beaks on one branch. Which would you copy if the food changed?"
+    },
+    "5": {
+      "habitat-engineers": "A beaver builds a dam. Its neighbors inherit a different river."
+    },
+    "6": {
+      "naturalist-surprised": "The sketch captures the beak. What did the naturalist leave out?"
+    },
+    "42": {
+      "naturalist-surprised": "The naturalist drew a boundary. The Proofweaver spun right past it."
+    },
+    "43": {
+      "naturalist-surprised": "The naturalist sketched a bird working alone. Who else had a hand in the result?"
+    },
+    "44": {
+      "wall-with-doors": "The octopus has a key. The spider can go over the wall."
+    },
+    "48": {
+      "unexpected-use": "The beak that sorts tiles can also pull a thread through an eyelet."
+    },
+    "49": {
+      "price-of-feathers": "The finch has finished sorting. The sand keeps falling while someone checks the work."
+    },
+    "51": {
+      "changing-weather": "The bridge has shifted. Can the finch cross alone, or will it need a hand?"
+    },
+    "53": {
+      "octopus-correspondence": "Eight arms, a ring of keys and one drawer too many."
+    },
+    "46": {
+      "sealed-forecasts": "Write down what would prove you wrong before the wax sets."
+    },
+    "47": {
+      "sealed-forecasts": "Three predictions from October 27. Which will crack first?"
+    },
+    "59": {
+      "next-season": "The finch stores food. The octopus packs tools. The spider braces its web.",
+      "garden-gate": "How many harvests will the first visitors enjoy before the gate opens?"
+    },
+    "60": {
+      "sealed-forecasts": "Break the seal. How close did yesterday’s forecast come? What would you change?"
+    },
+    "61": {
+      "living-jungle": "Pick a strand and follow it back. Every figure has a source."
+    }
+  },
+  "crossings": {
+    "10": {
+      "to": 7,
+      "text": "Two firms could tick “yes” to AI. One sorts mail. The other hunts for a proof."
+    },
+    "9": {
+      "to": 18,
+      "text": "In October it rained proofs. Which threads would hold?"
+    },
+    "74": {
+      "to": 66,
+      "text": "Count only the seeds and you miss the nest. What can a website miss?"
+    },
+    "16": {
+      "to": 23,
+      "text": "The meter stops when the tutor goes dark. Now give the pupil a fresh problem."
+    },
+    "35": {
+      "to": 32,
+      "text": "The penguins pay with their time. What will a customer pay in cash?"
+    },
+    "58": {
+      "to": 3,
+      "text": "If a finch thrives beside a busy bridge, do rivals copy the beak or the bridge?"
+    },
+    "53": {
+      "to": 73,
+      "text": "P.S. You asked if it will rain tomorrow. I have applied for access to the window."
+    }
+  }
+}

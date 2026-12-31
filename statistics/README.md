@@ -36,3 +36,9 @@ The full measurement contract is in the editorial project at `research/adjacent/
 ## October 30 explanatory revision r2
 
 `adjacent-ecosystems-2026-10-30-r2.json` and three matching chart CSVs clarify definitions and labels only. Numbers, observation periods, source dates and comparisons are identical to the first snapshot; the original revenue CSV remains applicable. Keep the original files and archive link. This revision is not a new measurement. Define referral as a click-produced visit to another website, with tracked destination and identifiable origin; explain separate source-category totals, unrecorded no-click answers and multiple visits per person. Search engines themselves can use AI.
+
+## The immune system of science
+
+The Research integrity section opens in Q4 2026. Its interactive chart and the reading page share a single dated file, [Science Audit counts](data/research-checks-2026-12-29.csv). Show both the number of papers with acknowledged errors divided by the number contacted and the same number divided by replies. A reply includes a personal promise to check. An error may affect a caption. Neither percentage estimates misconduct. The last row is a separate sample of papers with readable files and must stay outside both calculations.
+
+The [paired sequences](data/study-years-2026-12-29.csv) show the year column of a single retracted table alongside the output of a computer program. Future issues can add new case studies. Keep old downloads intact. For published follow-ups, report elapsed days since the original alert, numbers reviewed and distinct papers receiving a journal notice or an investigator withdrawal. Give each group its own denominator. Do not combine counts from different projects.

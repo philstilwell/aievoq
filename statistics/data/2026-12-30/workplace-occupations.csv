@@ -1,0 +1,89 @@
+series,measure,population,quarter,percent,updated,retrieved,source
+RPSGENAITSOCC1,Time saved,Management Occupations,2026-Q3,5.2237666709,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC1
+RPSGENAITSOCC1,Time saved,Management Occupations,2026-Q4,2.3014528987,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC1
+RPSGENAITSOCC2,Time saved,Business and Financial Operations Occupations,2026-Q3,2.7387720741,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC2
+RPSGENAITSOCC2,Time saved,Business and Financial Operations Occupations,2026-Q4,2.1310195682,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC2
+RPSGENAITSOCC3,Time saved,Computer and Mathematical Occupations,2026-Q3,3.6448202961,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC3
+RPSGENAITSOCC3,Time saved,Computer and Mathematical Occupations,2026-Q4,3.9341262491,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC3
+RPSGENAITSOCC4,Time saved,Architecture and Engineering Occupations,2026-Q3,1.9876028510,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC4
+RPSGENAITSOCC4,Time saved,Architecture and Engineering Occupations,2026-Q4,2.2485503665,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC4
+RPSGENAITSOCC5,Time saved,"Life, Physical, and Social Science Occupations",2026-Q3,2.7009976692,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC5
+RPSGENAITSOCC5,Time saved,"Life, Physical, and Social Science Occupations",2026-Q4,3.1526124522,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC5
+RPSGENAITSOCC6,Time saved,Community and Social Service Occupations,2026-Q3,2.6949306545,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC6
+RPSGENAITSOCC6,Time saved,Community and Social Service Occupations,2026-Q4,1.5148918924,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC6
+RPSGENAITSOCC7,Time saved,Legal Occupations,2026-Q3,2.6067146636,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC7
+RPSGENAITSOCC7,Time saved,Legal Occupations,2026-Q4,1.2390248176,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC7
+RPSGENAITSOCC8,Time saved,Educational Instruction and Library Occupations,2026-Q3,2.1967397110,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC8
+RPSGENAITSOCC8,Time saved,Educational Instruction and Library Occupations,2026-Q4,1.6797606704,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC8
+RPSGENAITSOCC9,Time saved,"Arts, Design, Entertainment, Sports, and Media Occupations",2026-Q3,2.9599776005,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC9
+RPSGENAITSOCC9,Time saved,"Arts, Design, Entertainment, Sports, and Media Occupations",2026-Q4,2.4745306196,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC9
+RPSGENAITSOCC10,Time saved,Healthcare Practitioners and Technical Occupations,2026-Q3,1.1382406327,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC10
+RPSGENAITSOCC10,Time saved,Healthcare Practitioners and Technical Occupations,2026-Q4,0.7107085583,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC10
+RPSGENAITSOCC11,Time saved,Healthcare Support Occupations,2026-Q3,1.1461490592,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC11
+RPSGENAITSOCC11,Time saved,Healthcare Support Occupations,2026-Q4,0.4345240407,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC11
+RPSGENAITSOCC12,Time saved,Protective Service Occupations,2026-Q3,0.4245685700,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC12
+RPSGENAITSOCC12,Time saved,Protective Service Occupations,2026-Q4,0.3469974220,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC12
+RPSGENAITSOCC13,Time saved,Food Preparation and Serving Related Occupations,2026-Q3,0.7121521143,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC13
+RPSGENAITSOCC13,Time saved,Food Preparation and Serving Related Occupations,2026-Q4,0.7325536524,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC13
+RPSGENAITSOCC14,Time saved,Building and Grounds Cleaning and Maintenance Occupations,2026-Q3,0.3542873835,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC14
+RPSGENAITSOCC14,Time saved,Building and Grounds Cleaning and Maintenance Occupations,2026-Q4,0.7918239080,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC14
+RPSGENAITSOCC15,Time saved,Personal Care and Service Occupations,2026-Q3,0.7232095890,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC15
+RPSGENAITSOCC15,Time saved,Personal Care and Service Occupations,2026-Q4,0.7091732812,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC15
+RPSGENAITSOCC16,Time saved,Sales and Related Occupations,2026-Q3,1.5143312459,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC16
+RPSGENAITSOCC16,Time saved,Sales and Related Occupations,2026-Q4,1.8196714738,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC16
+RPSGENAITSOCC17,Time saved,Office and Administrative Support Occupations,2026-Q3,1.5388524433,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC17
+RPSGENAITSOCC17,Time saved,Office and Administrative Support Occupations,2026-Q4,1.2758927686,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC17
+RPSGENAITSOCC18,Time saved,"Farming, Fishing, and Forestry Occupations",2026-Q3,0.9478958497,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC18
+RPSGENAITSOCC18,Time saved,"Farming, Fishing, and Forestry Occupations",2026-Q4,1.5551621295,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC18
+RPSGENAITSOCC19,Time saved,Construction and Extraction Occupations,2026-Q3,1.9393182198,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC19
+RPSGENAITSOCC19,Time saved,Construction and Extraction Occupations,2026-Q4,0.8675991885,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC19
+RPSGENAITSOCC20,Time saved,"Installation, Maintenance, and Repair Occupations",2026-Q3,0.6972064196,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC20
+RPSGENAITSOCC20,Time saved,"Installation, Maintenance, and Repair Occupations",2026-Q4,0.7081230619,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC20
+RPSGENAITSOCC21,Time saved,Production Occupations,2026-Q3,1.7587698330,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC21
+RPSGENAITSOCC21,Time saved,Production Occupations,2026-Q4,1.1015177449,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC21
+RPSGENAITSOCC22,Time saved,Transportation and Material Moving Occupations,2026-Q3,0.6942377174,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC22
+RPSGENAITSOCC22,Time saved,Transportation and Material Moving Occupations,2026-Q4,1.1141503599,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSOCC22
+RPSGENAIWORKHOURSASSIKHJL,Hours assisted,"Life, Physical, and Social Science Occupations",2026-Q3,8.8393254496,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIKHJL
+RPSGENAIWORKHOURSASSIKHJL,Hours assisted,"Life, Physical, and Social Science Occupations",2026-Q4,9.3000851231,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIKHJL
+RPSGENAIWORKHOURSASSIGBH8,Hours assisted,Office and Administrative Support Occupations,2026-Q3,4.9224878890,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIGBH8
+RPSGENAIWORKHOURSASSIGBH8,Hours assisted,Office and Administrative Support Occupations,2026-Q4,4.0020559059,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIGBH8
+RPSGENAIWORKHOURSASSIAUMZ,Hours assisted,Computer and Mathematical Occupations,2026-Q3,11.5681781833,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIAUMZ
+RPSGENAIWORKHOURSASSIAUMZ,Hours assisted,Computer and Mathematical Occupations,2026-Q4,15.0704385934,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIAUMZ
+RPSGENAIWORKHOURSASSI7S1J,Hours assisted,Management Occupations,2026-Q3,9.6379703110,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI7S1J
+RPSGENAIWORKHOURSASSI7S1J,Hours assisted,Management Occupations,2026-Q4,6.8102718750,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI7S1J
+RPSGENAIWORKHOURSASSILCIA,Hours assisted,Production Occupations,2026-Q3,2.8199023666,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSILCIA
+RPSGENAIWORKHOURSASSILCIA,Hours assisted,Production Occupations,2026-Q4,2.9291844659,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSILCIA
+RPSGENAIWORKHOURSASSI0PRG,Hours assisted,Business and Financial Operations Occupations,2026-Q3,8.1915888728,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI0PRG
+RPSGENAIWORKHOURSASSI0PRG,Hours assisted,Business and Financial Operations Occupations,2026-Q4,8.0627687107,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI0PRG
+RPSGENAIWORKHOURSASSITJ7A,Hours assisted,Educational Instruction and Library Occupations,2026-Q3,4.3177623379,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSITJ7A
+RPSGENAIWORKHOURSASSITJ7A,Hours assisted,Educational Instruction and Library Occupations,2026-Q4,2.4891155176,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSITJ7A
+RPSGENAIWORKHOURSASSI8T60,Hours assisted,Healthcare Practitioners and Technical Occupations,2026-Q3,3.6333575953,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI8T60
+RPSGENAIWORKHOURSASSI8T60,Hours assisted,Healthcare Practitioners and Technical Occupations,2026-Q4,2.7074582579,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI8T60
+RPSGENAIWORKHOURSASSIKVLE,Hours assisted,"Farming, Fishing, and Forestry Occupations",2026-Q3,5.2155274529,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIKVLE
+RPSGENAIWORKHOURSASSIKVLE,Hours assisted,"Farming, Fishing, and Forestry Occupations",2026-Q4,2.0109453843,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIKVLE
+RPSGENAIWORKHOURSASSIQ8Z0,Hours assisted,Protective Service Occupations,2026-Q3,0.3168177882,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIQ8Z0
+RPSGENAIWORKHOURSASSIQ8Z0,Hours assisted,Protective Service Occupations,2026-Q4,0.3327125682,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIQ8Z0
+RPSGENAIWORKHOURSASSI0H33,Hours assisted,Healthcare Support Occupations,2026-Q3,6.0052048794,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI0H33
+RPSGENAIWORKHOURSASSI0H33,Hours assisted,Healthcare Support Occupations,2026-Q4,1.5342141682,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI0H33
+RPSGENAIWORKHOURSASSILTUI,Hours assisted,Transportation and Material Moving Occupations,2026-Q3,3.3720743068,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSILTUI
+RPSGENAIWORKHOURSASSILTUI,Hours assisted,Transportation and Material Moving Occupations,2026-Q4,2.9398841675,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSILTUI
+RPSGENAIWORKHOURSASSIS78B,Hours assisted,Sales and Related Occupations,2026-Q3,4.3345837747,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIS78B
+RPSGENAIWORKHOURSASSIS78B,Hours assisted,Sales and Related Occupations,2026-Q4,3.7260738627,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIS78B
+RPSGENAIWORKHOURSASSI0Q6O,Hours assisted,"Installation, Maintenance, and Repair Occupations",2026-Q3,1.3875736841,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI0Q6O
+RPSGENAIWORKHOURSASSI0Q6O,Hours assisted,"Installation, Maintenance, and Repair Occupations",2026-Q4,5.4448279483,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI0Q6O
+RPSGENAIWORKHOURSASSI4FMQ,Hours assisted,Legal Occupations,2026-Q3,4.6114838431,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI4FMQ
+RPSGENAIWORKHOURSASSI4FMQ,Hours assisted,Legal Occupations,2026-Q4,2.5225629128,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI4FMQ
+RPSGENAIWORKHOURSASSIKV9V,Hours assisted,Personal Care and Service Occupations,2026-Q3,1.6213959048,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIKV9V
+RPSGENAIWORKHOURSASSIKV9V,Hours assisted,Personal Care and Service Occupations,2026-Q4,2.3353172196,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIKV9V
+RPSGENAIWORKHOURSASSICFZR,Hours assisted,"Arts, Design, Entertainment, Sports, and Media Occupations",2026-Q3,4.8200120903,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSICFZR
+RPSGENAIWORKHOURSASSICFZR,Hours assisted,"Arts, Design, Entertainment, Sports, and Media Occupations",2026-Q4,8.3472132157,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSICFZR
+RPSGENAIWORKHOURSASSI0IX8,Hours assisted,Food Preparation and Serving Related Occupations,2026-Q3,2.2651813560,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI0IX8
+RPSGENAIWORKHOURSASSI0IX8,Hours assisted,Food Preparation and Serving Related Occupations,2026-Q4,1.0107606163,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI0IX8
+RPSGENAIWORKHOURSASSI3OSJ,Hours assisted,Building and Grounds Cleaning and Maintenance Occupations,2026-Q3,0.5871177761,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI3OSJ
+RPSGENAIWORKHOURSASSI3OSJ,Hours assisted,Building and Grounds Cleaning and Maintenance Occupations,2026-Q4,0.6877143996,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI3OSJ
+RPSGENAIWORKHOURSASSI8M6D,Hours assisted,Architecture and Engineering Occupations,2026-Q3,7.7369210829,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI8M6D
+RPSGENAIWORKHOURSASSI8M6D,Hours assisted,Architecture and Engineering Occupations,2026-Q4,6.0171135713,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSI8M6D
+RPSGENAIWORKHOURSASSIKMAU,Hours assisted,Community and Social Service Occupations,2026-Q3,3.6444685610,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIKMAU
+RPSGENAIWORKHOURSASSIKMAU,Hours assisted,Community and Social Service Occupations,2026-Q4,6.3872777402,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIKMAU
+RPSGENAIWORKHOURSASSIM78R,Hours assisted,Construction and Extraction Occupations,2026-Q3,4.0112156184,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIM78R
+RPSGENAIWORKHOURSASSIM78R,Hours assisted,Construction and Extraction Occupations,2026-Q4,2.9652476001,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIWORKHOURSASSIM78R

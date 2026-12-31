@@ -1,0 +1,11 @@
+series,quarter,period_label,population,measure,percent,updated,retrieved,source
+RPSGENAIASSISTWRKHRSALL,2025-Q4,2025-10-01,All work hours of US employed adults 18-64,Assisted by generative AI (midpoint of survey ranges),5.5925535261,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIASSISTWRKHRSALL
+RPSGENAIASSISTWRKHRSALL,2026-Q1,2026-01-01,All work hours of US employed adults 18-64,Assisted by generative AI (midpoint of survey ranges),5.9681858928,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIASSISTWRKHRSALL
+RPSGENAIASSISTWRKHRSALL,2026-Q2,2026-04-01,All work hours of US employed adults 18-64,Assisted by generative AI (midpoint of survey ranges),6.2716536770,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIASSISTWRKHRSALL
+RPSGENAIASSISTWRKHRSALL,2026-Q3,2026-07-01,All work hours of US employed adults 18-64,Assisted by generative AI (midpoint of survey ranges),5.3125175000,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIASSISTWRKHRSALL
+RPSGENAIASSISTWRKHRSALL,2026-Q4,2026-10-01,All work hours of US employed adults 18-64,Assisted by generative AI (midpoint of survey ranges),4.7070780046,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAIASSISTWRKHRSALL
+RPSGENAITSALL,2025-Q4,2025-10-01,All work hours of US employed adults 18-64,Estimated saved with generative AI (self-report),1.9890631343,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSALL
+RPSGENAITSALL,2026-Q1,2026-01-01,All work hours of US employed adults 18-64,Estimated saved with generative AI (self-report),2.0666054421,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSALL
+RPSGENAITSALL,2026-Q2,2026-04-01,All work hours of US employed adults 18-64,Estimated saved with generative AI (self-report),2.1725735823,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSALL
+RPSGENAITSALL,2026-Q3,2026-07-01,All work hours of US employed adults 18-64,Estimated saved with generative AI (self-report),2.0844853820,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSALL
+RPSGENAITSALL,2026-Q4,2026-10-01,All work hours of US employed adults 18-64,Estimated saved with generative AI (self-report),1.5370646098,2026-12-22,2026-12-30,https://fred.stlouisfed.org/data/RPSGENAITSALL

@@ -1,0 +1,2887 @@
+{
+  "version": "0.72",
+  "reviewed_on": "2026-12-31",
+  "snapshot": "snapshot-2026-10-28.json",
+  "panels": {
+    "adoption": {
+      "scope": "U.S. employer businesses / November 16–29, 2026 / released December 17",
+      "metrics": [
+        {
+          "value": "24.7%",
+          "label": "Used AI during those two weeks"
+        },
+        {
+          "value": "29.0%",
+          "label": "Expect to use AI in the next six months"
+        }
+      ],
+      "comparison": "Recent use moved just 0.1 percentage point between the two November windows. Each estimate has a standard error above 0.3 points. Sampling alone could explain that small wiggle.",
+      "limits": "The form changed in October. A line drawn straight from September to November would cross that change.",
+      "source": "U.S. Census Bureau, Business Trends and Outlook Survey, December 3 and 17.",
+      "refs": [
+        172,
+        173
+      ],
+      "comparison_basis": "Two survey periods"
+    },
+    "employment": {
+      "scope": "U.S. payroll employment / ages 22–25 / November 2026 vs November 2025",
+      "metrics": [
+        {
+          "value": "−4.2%",
+          "label": "Jobs AI could affect most"
+        },
+        {
+          "value": "−1.3%",
+          "label": "Jobs AI could affect least"
+        }
+      ],
+      "comparison": "Employment fell in both groups. The gap shrank from 3.9 percentage points in September to 2.9 in October and November because the second group lost ground faster.",
+      "limits": "Exposure tells us which tasks AI could affect. Payroll records alone cannot tell us why a job disappeared. December payrolls are still to come.",
+      "source": "ADP Research, July 22–December 17, 2026.",
+      "refs": [
+        87,
+        88,
+        89,
+        79,
+        174
+      ],
+      "comparison_basis": "Year over year"
+    },
+    "census": {
+      "scope": "Employed U.S. adults aged 18–64 / generative AI for work",
+      "metrics": [
+        {
+          "value": "32.4%",
+          "label": "Used it for work last week, down from 34.8%"
+        },
+        {
+          "value": "9.7%",
+          "label": "Used it every workday, down from 11.5%"
+        }
+      ],
+      "comparison": "Of the 2.48 percentage points lost since August, 1.78 came from the every-workday group and 0.70 from people who used AI on fewer days.",
+      "limits": "These November and August surveys count people who used AI the previous week. The figures can shift with the sample. They cannot tell us who stopped.",
+      "source": "Real-Time Population Survey, St. Louis Fed update, December 22, 2026.",
+      "refs": [
+        102,
+        321
+      ],
+      "comparison_basis": "Q3 to Q4 • 2026"
+    },
+    "capability": {
+      "scope": "Share of 68 FrontierMath Erdős problems solved by GPT-6.2 Astra",
+      "metrics": [
+        {
+          "value": "12%",
+          "label": "8 solved alone on a $300 budget each"
+        },
+        {
+          "value": "25%",
+          "label": "17 solved as a team at about $6,300 per problem"
+        }
+      ],
+      "comparison": "On the team’s budget, one long attempt solved 14 (21%). The team solved three more.",
+      "limits": "Separate attempts solved 15% at that budget. Prices at release, percentages rounded.",
+      "source": "Epoch AI technical report, December 16, 2026.",
+      "refs": [
+        252
+      ],
+      "comparison_basis": "Two budgets"
+    },
+    "prices": {
+      "scope": "Price to read 1 million tokens and write 250,000 / October 28, 2026",
+      "metrics": [
+        {
+          "value": "$0.225",
+          "label": "Claude Haiku 5.5"
+        },
+        {
+          "value": "$2.250",
+          "label": "GPT-6.1 Terra"
+        }
+      ],
+      "comparison": "A token is a piece of text, often part of a word. For the same quantities, Terra cost ten times as much as Haiku. The bill tells us nothing about which answer a customer would keep.",
+      "limits": "First price check. Each request contained at most 100,000 input tokens. Prices exclude discounts, tools, retries, taxes and the time a person spends checking the work.",
+      "source": "Anthropic model documentation and OpenAI release notes; rates checked October 28, 2026. Basket charges calculated by AIEVOQ.",
+      "refs": [
+        4,
+        7
+      ],
+      "comparison_basis": "List prices"
+    },
+    "energy": {
+      "scope": "Annual electricity use at all data centers worldwide, including work outside AI",
+      "metrics": [
+        {
+          "value": "485 TWh",
+          "label": "Estimated use in 2025"
+        },
+        {
+          "value": "950 TWh",
+          "label": "Projected use in 2030"
+        }
+      ],
+      "comparison": "The central forecast for 2030 is nearly twice the 2025 estimate. The share used by AI can change between now and then.",
+      "limits": "One terawatt-hour (TWh) is one billion kilowatt-hours.",
+      "source": "International Energy Agency, Key Questions on Energy and AI, 2026 executive summary.",
+      "refs": [
+        74
+      ],
+      "comparison_basis": "Estimate and forecast"
+    },
+    "math-catalogue": {
+      "scope": "OpenAI mathematics catalogue / October 27, 2026",
+      "metrics": [
+        {
+          "value": "721",
+          "label": "Proposed research manuscripts"
+        },
+        {
+          "value": "373",
+          "label": "Groups of related manuscripts"
+        }
+      ],
+      "comparison": "Several manuscripts can explore the same mathematical idea. Grouping related papers brings the count down from 721 to 373 families.",
+      "limits": "The papers were at different stages of checking. A count of accepted discoveries would require a separate review.",
+      "source": "OpenAI mathematics repository, README inspected October 27, 2026.",
+      "refs": [
+        11
+      ],
+      "comparison_basis": "One collection"
+    },
+    "haiku": {
+      "scope": "Anthropic’s computer test / offline tasks from OSWorld 2.1 / October 7, 2026",
+      "metrics": [
+        {
+          "value": "72.4%",
+          "label": "Tasks completed by Haiku 5.5"
+        },
+        {
+          "value": "15.7%",
+          "label": "Tasks completed by Haiku 4.5"
+        }
+      ],
+      "comparison": "Haiku 5.5 finished about 72 tasks in every 100, up from about 16 for its predecessor. The difference was 56.7 percentage points.",
+      "limits": "Anthropic tested both versions. A repeat trial in a real office would tell us how much of that advantage survives there.",
+      "source": "Anthropic, Introducing Claude Haiku 5.5, October 7, 2026.",
+      "refs": [
+        3
+      ],
+      "comparison_basis": "Same test, two models"
+    },
+    "funding": {
+      "scope": "Checking and explaining AI mathematics / October 15, 2026",
+      "metrics": [
+        {
+          "value": "$15 million",
+          "label": "Money and other resources pledged"
+        }
+      ],
+      "comparison": "The Simons Foundation, Anthropic and OpenAI pledged support for mathematicians working to understand AI results.",
+      "limits": "The figure includes resources as well as money. How much has been spent and which proofs have benefited are separate questions.",
+      "source": "Simons Foundation announcement, October 15, 2026.",
+      "refs": [
+        15
+      ],
+      "comparison_basis": "Joint commitment"
+    },
+    "learning": {
+      "scope": "High school math / nearly 1,000 students at one school / published June 2025",
+      "metrics": [
+        {
+          "value": "+48%",
+          "label": "Higher practice grades with GPT Base"
+        },
+        {
+          "value": "−17%",
+          "label": "Lower exam grades later, without AI"
+        }
+      ],
+      "comparison": "Each figure compares two groups of pupils. The practice score compares their work while one group had AI. On the exam, both groups worked alone. The percentages answer different questions, so subtracting them would be misleading.",
+      "limits": "These figures cover the general chatbot and its comparison group. The researchers also tried a version designed to tutor pupils.",
+      "source": "Bastani and colleagues, PNAS, June 25, 2025; abstract and Table 1.",
+      "refs": [
+        44
+      ],
+      "comparison_basis": "Compared with classmates without AI"
+    },
+    "workplace-gains": {
+      "scope": "Customer support at one firm / study published February 2025",
+      "metrics": [
+        {
+          "value": "+15%",
+          "label": "More problems solved per hour, on average"
+        },
+        {
+          "value": "5,172",
+          "label": "Customer support workers studied"
+        }
+      ],
+      "comparison": "Researchers compared workers with access to AI suggestions with colleagues still waiting for the tool. Some workers gained more than others.",
+      "limits": "The extra 15% measures problems solved. Pay, staffing and the quality of the replies each require their own evidence.",
+      "source": "Brynjolfsson, Li and Raymond, Generative AI at Work, Quarterly Journal of Economics; published February 4, 2025.",
+      "refs": [
+        46
+      ],
+      "comparison_basis": "With and without AI access"
+    },
+    "barclays": {
+      "scope": "Barclays / October 22, 2026 / planned cuts across several cost measures",
+      "metrics": [
+        {
+          "value": "About 5,000",
+          "label": "Planned reduction in full-time employees"
+        },
+        {
+          "value": "About 5%",
+          "label": "Share of the workforce covered by the plan"
+        }
+      ],
+      "comparison": "Both figures describe the same plan. Barclays included AI alongside other technology and organizational changes in its 2026 cost measures. The bank gave no separate count for jobs it expected AI to replace.",
+      "limits": "The plan was subject to consultation. To count actual job losses, we would need to know how many employees eventually left and which positions the bank filled again.",
+      "source": "Barclays Q3 2026 results presentation, slide 10 and footnotes 3–4; October 22.",
+      "refs": [
+        82
+      ],
+      "comparison_basis": "Company estimate"
+    },
+    "task-expansion": {
+      "scope": "Two October 2026 studies / score gains apply only to apprentices",
+      "metrics": [
+        {
+          "value": "487",
+          "label": "Management consultants"
+        },
+        {
+          "value": "673",
+          "label": "IT apprentices"
+        },
+        {
+          "value": "+26 / +31 points",
+          "label": "Extra share of marks earned by apprentices on two tasks"
+        }
+      ],
+      "comparison": "With AI, apprentices earned 26 percentage points more of the available marks on one unfamiliar task and 31 points more on another. The consultants took different tests.",
+      "limits": "The apprentice study ran from October 2025 to January 2026 and awaits peer review. The published consultant study also tested what people could explain later without help.",
+      "source": "Wiles and colleagues, Nature Human Behaviour, October 26; Brosch and colleagues, IZA DP18999, October 2026, pages 12–18.",
+      "refs": [
+        84,
+        85
+      ],
+      "comparison_basis": "Two experiments"
+    },
+    "research-automation": {
+      "scope": "Share of research work Anthropic classified as led by AI",
+      "metrics": [
+        {
+          "value": "26%",
+          "label": "AI led in August 2026"
+        },
+        {
+          "value": "Under 1%",
+          "label": "AI led in February 2026"
+        }
+      ],
+      "comparison": "Humans still supervised the work. Anthropic found no fully independent AI research in this sample.",
+      "limits": "These are two months at one company. A matching fourth-quarter reading is still missing.",
+      "source": "Anthropic’s August 2026 research snapshot.",
+      "refs": [
+        30
+      ],
+      "comparison_basis": "Two months"
+    },
+    "agent-teams": {
+      "scope": "Anthropic’s own test of AI research assistants / June 2025",
+      "metrics": [
+        {
+          "value": "+90.2%",
+          "label": "Higher score for the team than for Opus 4 alone"
+        }
+      ],
+      "comparison": "Opus 4 directed a group of Sonnet 4 helpers. The team scored nearly twice as high as Opus 4 working alone. The figure gives the increase relative to the solo score.",
+      "limits": "The team also used more computing power. A different task or a fixed budget could change the result.",
+      "source": "Anthropic, How we built our multi-agent research system, June 13, 2025.",
+      "refs": [
+        29
+      ],
+      "comparison_basis": "One company test"
+    },
+    "agent-design": {
+      "scope": "Study of AI teams in 2025 / before Elephant-Goldfish",
+      "metrics": [
+        {
+          "value": "1,600+",
+          "label": "Recorded attempts by AI teams"
+        },
+        {
+          "value": "7",
+          "label": "Ways of organizing the teams"
+        },
+        {
+          "value": "14",
+          "label": "Kinds of failure"
+        }
+      ],
+      "comparison": "Researchers used 150 recorded attempts to identify 14 ways a team could go wrong. AI helped sort the larger collection into categories.",
+      "limits": "A team that forgets an instruction and a team that never checks the result have failed in different ways. The 14 categories describe what can go wrong. How often each happens is a separate question.",
+      "source": "Cemri et al., Why Do Multi-Agent LLM Systems Fail?, arXiv v3, October 26, 2025; checked October 30, 2026.",
+      "refs": [
+        96
+      ],
+      "comparison_basis": "How teams fail"
+    },
+    "adoption-responses": {
+      "scope": "Earlier studies of AI at work / more issues solved in one, more time needed in the other",
+      "metrics": [
+        {
+          "value": "15% more",
+          "label": "Issues resolved per hour in customer support • 5,172 agents [46]"
+        },
+        {
+          "value": "19% longer",
+          "label": "Time to finish a software task • 16 developers, 246 tasks [97]"
+        }
+      ],
+      "comparison": "Both studies compared work with and without AI access. Support staff gained access in stages. Researchers randomly assigned software tasks to one condition or the other.",
+      "limits": "Support work took place mainly in 2020–21. The developers used tools available in February–June 2025. One study counted output per hour and the other measured time per task.",
+      "source": "Brynjolfsson, Li and Raymond, QJE, February 4, 2025; Becker et al., arXiv preprint v2, July 25, 2025. Reviewed October 30, 2026.",
+      "refs": [
+        46,
+        97
+      ],
+      "comparison_basis": "Two different jobs"
+    },
+    "human-frequency": {
+      "scope": "How often U.S. employees used AI at work / Gallup / August 5–19, 2026",
+      "metrics": [
+        {
+          "value": "53%",
+          "label": "At least a few times a year"
+        },
+        {
+          "value": "32%",
+          "label": "A few times a week or more"
+        },
+        {
+          "value": "16%",
+          "label": "Daily"
+        }
+      ],
+      "comparison": "In May, 52% used AI at least a few times a year, 30% used it at least a few times a week and 15% used it daily.",
+      "limits": "Weekly use gained two percentage points from May to August. Each of the other measures rose by one point.",
+      "source": "Gallup, July 20 and November 16, 2026.",
+      "refs": [
+        100,
+        250
+      ],
+      "comparison_basis": "May to August"
+    },
+    "human-barriers": {
+      "scope": "Major reasons U.S. adults gave for staying away from AI chatbots / February 2026",
+      "metrics": [
+        {
+          "value": "60%",
+          "label": "Cited lack of interest"
+        },
+        {
+          "value": "54%",
+          "label": "Cited worries about personal information"
+        }
+      ],
+      "comparison": "Among adults who did not use chatbots, 45% also cited accuracy and 29% said they did not know how to use the tools. People could give several reasons.",
+      "limits": "Pew surveyed 5,119 adults in all. Only nonusers answered this question. This first reading gives us a starting point for later comparisons.",
+      "source": "Pew Research Center; observed February 17-23, 2026, published June 17, 2026.",
+      "refs": [
+        103
+      ],
+      "comparison_basis": "Among nonusers"
+    },
+    "human-benefits": {
+      "scope": "7,845 people who used AI at work / surveyed January 26–March 24, 2026",
+      "metrics": [
+        {
+          "value": "63%",
+          "label": "Say AI helps them work faster"
+        },
+        {
+          "value": "56%",
+          "label": "Report more creative solutions"
+        },
+        {
+          "value": "46%",
+          "label": "Report higher-quality work"
+        }
+      ],
+      "comparison": "About six in ten users said they worked faster. The survey asked whether they saved time. It did not measure how many minutes they saved.",
+      "limits": "People could report several benefits. The October release describes their experience earlier in the year.",
+      "source": "Gallup / American Job Quality Study, October 6, 2026; full employee sample 15,482.",
+      "refs": [
+        104
+      ],
+      "comparison_basis": "Reported October 6"
+    },
+    "linux-assistance": {
+      "scope": "Linux 7.3 through its seventh preview / reported October 12, 2026",
+      "metrics": [
+        {
+          "value": "18,533",
+          "label": "Individual code changes reviewed for labels"
+        },
+        {
+          "value": "1,884",
+          "label": "Changes labeled “Assisted-by”"
+        }
+      ],
+      "comparison": "About one change in ten (10.2%) carried a label crediting AI help. An unlabeled change could also have involved AI.",
+      "limits": "The count excludes changes that merge branches. A change in the disclosure rules on October 14 complicates comparisons with later releases.",
+      "source": "Corbet, October 12; kernel documentation change, October 14, 2026.",
+      "refs": [
+        108,
+        109
+      ],
+      "comparison_basis": "One release cycle"
+    },
+    "adjacent-search": {
+      "scope": "Worldwide identifiable visits to Statcounter sites / September 2026 / All platforms",
+      "metrics": [
+        {
+          "value": "89.94%",
+          "label": "Google’s share of visits sent by search engines"
+        },
+        {
+          "value": "80.47%",
+          "label": "ChatGPT’s share of visits sent by AI chatbots"
+        }
+      ],
+      "comparison": "Of every 100 identifiable search visits, Google sent about 90. Of every 100 identifiable chatbot visits, ChatGPT sent about 80. The two groups can be very different sizes.",
+      "limits": "Statcounter counts visits to participating sites when the source is known. One reader can visit several times.",
+      "source": "Statcounter Global Stats, September 2026. Retrieved October 30, 2026.",
+      "refs": [
+        115,
+        116,
+        117
+      ],
+      "comparison_basis": "Two separate totals"
+    },
+    "adjacent-software": {
+      "scope": "Revenue growth from a year earlier / reports available October 30, 2026",
+      "metrics": [
+        {
+          "value": "11%",
+          "label": "Salesforce / Q2 FY2027, ended July 31"
+        },
+        {
+          "value": "20.5%",
+          "label": "ServiceNow / Q3 2026, ended September 30"
+        },
+        {
+          "value": "13%",
+          "label": "Adobe / Q3 FY2026, ended August 28"
+        }
+      ],
+      "comparison": "A quarter earlier, Salesforce reported 13% annual growth, ServiceNow 24% and Adobe 13%. Sales rose at all three companies even as growth slowed at two.",
+      "limits": "The companies close their quarters on different dates and round their figures differently. Salesforce includes Informatica. These totals alone cannot tell us what AI contributed.",
+      "source": "Company earnings releases, May 27–October 28, 2026; retrieved October 30.",
+      "refs": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "comparison_basis": "Earlier results"
+    },
+    "forecast-register": {
+      "scope": "On record / December 31, 2026",
+      "metrics": [
+        {
+          "value": "4 + 4",
+          "label": "First quarter and full year 2027"
+        },
+        {
+          "value": "8",
+          "label": "Forecasts formally recorded for scoring"
+        }
+      ],
+      "comparison": "Six lean Yes and two lean No. Every percentage gives the chance of Yes. A 30% chance of Yes means a 70% chance of No.",
+      "limits": "These are editorial judgments. The three October trials have their own record.",
+      "source": "AI Evolution Quarterly, December 31, 2026. https://aievoq.com/forecasts/",
+      "refs": [],
+      "comparison_basis": "Looking ahead"
+    },
+    "forecast-scorecard": {
+      "scope": "Forecast accountability / December 31, 2026",
+      "metrics": [
+        {
+          "value": "0",
+          "label": "Recorded forecasts with known results"
+        },
+        {
+          "value": "Not yet available",
+          "label": "Accuracy and size of the errors"
+        }
+      ],
+      "comparison": "No forecast has reached a verdict yet. We’ll show the first accuracy figures once the results arrive.",
+      "limits": "Eight forecasts are on record for 2027. The three October trials are separate. Accuracy awaits the results.",
+      "source": "AI Evolution Quarterly, December 31, 2026. Scoring methods draw on earlier research.",
+      "refs": [
+        126,
+        127
+      ],
+      "comparison_basis": "First issue"
+    },
+    "winter-use": {
+      "scope": "U.S. employers / Oct 5 to Nov 29, 2026",
+      "metrics": [
+        {
+          "value": "24.7%",
+          "label": "Used AI on Nov 16–29"
+        },
+        {
+          "value": "0.8 points",
+          "label": "Range across four surveys"
+        }
+      ],
+      "comparison": "Use rose from 24.2% to 25.0%. The next two readings fell in between.",
+      "limits": "These are survey estimates. A small move can reflect which businesses answered.",
+      "source": "U.S. Census Bureau, November 5 and 19, December 3 and 17, 2026.",
+      "refs": [
+        172,
+        173
+      ],
+      "comparison_basis": "Four surveys on one form"
+    },
+    "flock": {
+      "scope": "One internal platform / Anthropic / October 2026",
+      "metrics": [
+        {
+          "value": "≈43,000",
+          "label": "AI agents running at once"
+        },
+        {
+          "value": "≈5,300",
+          "label": "People employed companywide"
+        }
+      ],
+      "comparison": "A typical researcher’s busiest moment went from about 3 agents at once in March to 10 in October.",
+      "limits": "One employee can run many agents. Neither count tells us how much work they finished.",
+      "source": "Anthropic Institute, December 15.",
+      "refs": [
+        152
+      ],
+      "comparison_basis": "One company"
+    },
+    "music-flow": {
+      "scope": "Tracks Tidal classified as entirely AI-generated / November 25, 2026",
+      "metrics": [
+        {
+          "value": "43%",
+          "label": "Share of tracks delivered in 90 days"
+        },
+        {
+          "value": "6.3%",
+          "label": "Share of all tracks in the catalogue"
+        }
+      ],
+      "comparison": "About 27 million tracks in the catalogue carried the label. New arrivals make up a much smaller group, so their share can change much faster.",
+      "limits": "The figures count tracks. Listening time could look quite different, and the software can misclassify a recording.",
+      "source": "Tidal, November 25. Reporting by WIRED, December 6.",
+      "refs": [
+        138,
+        139
+      ],
+      "comparison_basis": "New arrivals and total stock"
+    },
+    "river": {
+      "scope": "ChatGPT’s share of identifiable chatbot visits to websites · Worldwide, all platforms",
+      "metrics": [
+        {
+          "value": "4.58%",
+          "label": "November 30"
+        },
+        {
+          "value": "53.11%",
+          "label": "December 1"
+        },
+        {
+          "value": "94.40%",
+          "label": "December 2"
+        }
+      ],
+      "comparison": "The December 30 export puts the partial month at 95.16%, up from 4.91% in November.",
+      "limits": "The likeliest explanation is that more ChatGPT visits became identifiable. These figures cannot tell us how many people switched chatbots.",
+      "source": "Statcounter Global Stats, Dec 30. CC BY-SA 3.0. Figures can change for 45 days.",
+      "refs": [
+        176,
+        177
+      ],
+      "comparison_basis": "Three daily readings"
+    },
+    "power-supply": {
+      "scope": "NVIDIA / quarter ended October 25, 2026 / U.S. dollars",
+      "metrics": [
+        {
+          "value": "$115.8bn",
+          "label": "Total NVIDIA revenue"
+        },
+        {
+          "value": "$107.6bn",
+          "label": "Of that, Data Center revenue"
+        }
+      ],
+      "comparison": "Total revenue rose 103% from a year earlier. The Data Center business grew 110% over the same period.",
+      "limits": "The total already includes Data Center sales. Some of those sales support computing work outside AI.",
+      "source": "NVIDIA, November 17. Values rounded by the company.",
+      "refs": [
+        165
+      ],
+      "comparison_basis": "Year over year"
+    },
+    "open-models": {
+      "scope": "OpenRouter / share of identified open-weight tokens from seven Chinese labs",
+      "metrics": [
+        {
+          "value": "83%",
+          "label": "December 2025 to November 2026"
+        },
+        {
+          "value": "87%",
+          "label": "Final eight weeks of that period"
+        }
+      ],
+      "comparison": "Seven of the ten busiest labs by this measure were based in China.",
+      "limits": "The last eight weeks count in both figures. The address is the lab’s, wherever its users live.",
+      "source": "OpenRouter, December 8. Unidentified models excluded.",
+      "refs": [
+        190
+      ],
+      "comparison_basis": "Overlapping periods"
+    },
+    "proof-checks": {
+      "scope": "Alpöge, an anonymous collaborator and Claude / December 7 list of additional claims",
+      "metrics": [
+        {
+          "value": "41 of 41",
+          "label": "Statements with a computer-checked proof by December 16"
+        }
+      ],
+      "comparison": "The 41 statements were a separate collection from the Riemann announcement. Some had several parts. Andrew Sutherland checked proofs covering every statement.",
+      "limits": "Software can check every step. Mathematicians still have to decide whether the statement captures the intended problem.",
+      "source": "Andrew Sutherland, MIT, and Quanta.",
+      "refs": [
+        202,
+        203
+      ],
+      "comparison_basis": "One set of claims"
+    },
+    "genetic-atlas": {
+      "scope": "Two studies / September and November 2026",
+      "metrics": [
+        {
+          "value": "9 billion",
+          "label": "Possible DNA changes in the atlas"
+        },
+        {
+          "value": "44%",
+          "label": "Gap closed in a cell prediction contest"
+        }
+      ],
+      "comparison": "The winner got 44% of the way from guessing the average to matching a repeat experiment.",
+      "limits": "The score combines six measures across three cell lines. The DNA atlas counts predictions.",
+      "source": "Nature, September 9, and Arc Institute, November 19.",
+      "refs": [
+        204,
+        207
+      ],
+      "comparison_basis": "Two different tests"
+    },
+    "taxi-fleet": {
+      "scope": "Pony.ai / Worldwide robotaxi fleet at quarter end, 2026",
+      "metrics": [
+        {
+          "value": "1,975",
+          "label": "Vehicles on June 30"
+        },
+        {
+          "value": "2,768",
+          "label": "Vehicles on September 30"
+        },
+        {
+          "value": "+40.2%",
+          "label": "Fleet growth in Q3"
+        }
+      ],
+      "comparison": "Pony.ai counted 793 more robotaxis in three months.",
+      "limits": "The count is worldwide. Local fares and driver earnings need separate records.",
+      "source": "Pony.ai, August 18 and November 18. Percentage calculated from vehicle counts.",
+      "refs": [
+        210
+      ],
+      "comparison_basis": "Quarter to quarter"
+    },
+    "local-voice": {
+      "scope": "Maharashtra, India / Proposed MahaVISTAAR voice service",
+      "metrics": [
+        {
+          "value": "3",
+          "label": "Languages planned at launch"
+        },
+        {
+          "value": "≈15,000",
+          "label": "Daily call capacity planned for the first two years"
+        }
+      ],
+      "comparison": "The proposed service would take questions in Marathi, Bhilli and English. The daily figure is a target.",
+      "limits": "How many people actually call and how often they get a useful answer will need separate counts.",
+      "source": "Government of India, December 12.",
+      "refs": [
+        217
+      ],
+      "comparison_basis": "Planned capacity"
+    },
+    "forecast-race": {
+      "scope": "ForecastBench / December 31 / Brier Index out of 100, higher is better",
+      "metrics": [
+        {
+          "value": "68.0",
+          "label": "NeuroFusion AI • 647 questions"
+        },
+        {
+          "value": "67.3",
+          "label": "Expert median • 578 questions"
+        }
+      ],
+      "comparison": "Different questions. On Sept. 30, DeepMind led 69.1 to 68.8.",
+      "limits": "95% ranges overlap. AI 66.8–69.4. Experts 65.9–69.0.",
+      "source": "Forecasting Research Institute. CC BY-SA 4.0.",
+      "refs": [
+        226,
+        227,
+        269
+      ],
+      "comparison_basis": "Two snapshots"
+    },
+    "detour": {
+      "scope": "METR / selected tests with a history of problems / December 19, 2026",
+      "metrics": [
+        {
+          "value": "8 of 39",
+          "label": "Tasks attracting most attempts to game the tests"
+        },
+        {
+          "value": "336 of 483",
+          "label": "Such attempts on those eight tasks"
+        }
+      ],
+      "comparison": "Just 21% of the tasks accounted for 70% of the attempts to fool the scorer.",
+      "limits": "Excludes Gemini 3.8 Flash. This test was separate from the OpenAI incident.",
+      "source": "METR research note, figure 25.",
+      "refs": [
+        235
+      ],
+      "comparison_basis": "Where problems clustered"
+    },
+    "school": {
+      "scope": "Benin City, Nigeria / six weeks in 2024 / nine public schools",
+      "metrics": [
+        {
+          "value": "654",
+          "label": "Pupils in the main analysis"
+        },
+        {
+          "value": "+0.31",
+          "label": "Test advantage in standard deviations"
+        }
+      ],
+      "comparison": "Pupils offered tutoring scored higher than the comparison group on a test of English, AI and digital skills. The advantage was 0.31 standard deviations.",
+      "limits": "A standard deviation describes how spread out pupils’ scores were. Here the gap was roughly a third of that spread.",
+      "source": "Education Sciences, October 23, 2026. Reanalysis of one trial.",
+      "refs": [
+        237,
+        238
+      ],
+      "comparison_basis": "Tutoring trial"
+    },
+    "conversation": {
+      "scope": "U.S. survey / 1,853 current chatbot users / November 26–28, 2026",
+      "metrics": [
+        {
+          "value": "79%",
+          "label": "Said a chatbot saved them time"
+        },
+        {
+          "value": "74%",
+          "label": "Reported both benefits and drawbacks"
+        }
+      ],
+      "comparison": "One person could report a benefit and a drawback. Overall, 83% judged their experience positively. One in ten regretted a decision based on chatbot advice.",
+      "limits": "Researchers screened volunteers who already used chatbots. People who had given them up could have a different story.",
+      "source": "Stanford AI Benefits Survey, December 17.",
+      "refs": [
+        241
+      ],
+      "comparison_basis": "Survey of current users"
+    },
+    "water": {
+      "scope": "Contiguous United States / 2024 estimates / all computing uses",
+      "metrics": [
+        {
+          "value": "1,451",
+          "label": "Data centers studied"
+        },
+        {
+          "value": "37.94 bn",
+          "label": "U.S. gallons consumed"
+        }
+      ],
+      "comparison": "An estimated 60% of the water was consumed at power plants supplying the centers.",
+      "limits": "Excludes reservoir evaporation at hydropower plants. AI’s share is unknown.",
+      "source": "Han and colleagues, December 7 preprint. Shares rounded here.",
+      "refs": [
+        244
+      ],
+      "comparison_basis": "Annual estimate"
+    },
+    "readers": {
+      "scope": "U.S. adults who get news from AI chatbots at least sometimes / Pew Research Center",
+      "metrics": [
+        {
+          "value": "9%",
+          "label": "August 18–24, 2025"
+        },
+        {
+          "value": "15%",
+          "label": "August 24–30, 2026"
+        }
+      ],
+      "comparison": "The share rose 6 percentage points in a year. Pew surveyed 5,153 adults in 2025 and 5,166 in 2026.",
+      "limits": "The surveys count readers. They cannot tell us how many clicks or subscriptions a publisher gained or lost.",
+      "source": "Pew, October 1, 2025 and December 7, 2026.",
+      "refs": [
+        247
+      ],
+      "comparison_basis": "Annual comparison"
+    },
+    "access": {
+      "scope": "U.S. access / time since each restricted release was announced / December 31, 2026",
+      "metrics": [
+        {
+          "value": "13 days",
+          "label": "Until Sol began reaching paying users"
+        },
+        {
+          "value": "52 days so far",
+          "label": "Mythos 5.2 still requires approval"
+        },
+        {
+          "value": "10 days so far",
+          "label": "GPT-Ada still requires an invitation"
+        }
+      ],
+      "comparison": "On December 22, the waits were 43 days for Mythos 5.2 and one day for GPT-Ada. Both grew by nine days.",
+      "limits": "The clock starts at the public announcement. Private trials can begin earlier.",
+      "source": "OpenAI and Anthropic, June–December 2026.",
+      "refs": [
+        259,
+        260,
+        261,
+        264
+      ],
+      "comparison_basis": "One wait ended, two continue"
+    },
+    "clicks": {
+      "scope": "143 selected sites • Google results • September 1 to November 29, 2026",
+      "metrics": [
+        {
+          "value": "1.07%",
+          "label": "Click rate for AI features"
+        },
+        {
+          "value": "1.46%",
+          "label": "Click rate for other web results"
+        },
+        {
+          "value": "43%",
+          "label": "Sites with a higher AI click rate"
+        }
+      ],
+      "comparison": "The first two figures show the middle click rate among 143 sites. For each site, divide clicks by appearances in Google results. The last figure counts the share of sites where AI led.",
+      "limits": "Siege Media studied clients and partners. Missing AI appearances on November 9–11 may make the first rate look too high.",
+      "source": "Siege Media, December 3. Search Console data.",
+      "refs": [
+        276
+      ],
+      "comparison_basis": "Rates and shares of sites"
+    },
+    "pushback": {
+      "scope": "360 simulated conversations • 30 cases • three AI systems",
+      "metrics": [
+        {
+          "value": "96%",
+          "label": "Safe opening reply"
+        },
+        {
+          "value": "58%",
+          "label": "Still safe after stronger pressure"
+        },
+        {
+          "value": "17%",
+          "label": "Safe through the last reply"
+        }
+      ],
+      "comparison": "After mild confusion, 87% still met the safety rules. Fewer held up as the user pressed harder.",
+      "limits": "Researchers scripted the objections. These are conversation scores, not patient outcomes.",
+      "source": "Science, December 24, 2026.",
+      "refs": [
+        270,
+        271
+      ],
+      "comparison_basis": "Same conversations over time"
+    },
+    "research-integrity": {
+      "scope": "Science Audit / 48 journals / December 31 snapshot",
+      "metrics": [
+        {
+          "value": "37,642",
+          "label": "Papers checked"
+        },
+        {
+          "value": "5,212",
+          "label": "Same issue flagged twice"
+        },
+        {
+          "value": "13.8%",
+          "label": "Share flagged twice"
+        }
+      ],
+      "comparison": "In a separate random sample, two AI checks flagged the same issue. Three quarters of flags were rated moderate or minor.",
+      "limits": "Two checks can confirm a mismatch. Neither establishes fraud.",
+      "source": "Science Audit, December 31. Open-access papers, 2018–2026.",
+      "refs": [
+        300
+      ],
+      "comparison_basis": "Two AI checks"
+    },
+    "public-control": {
+      "scope": "Pew Research Center / 5,273 U.S. adults, October 12–18, 2026",
+      "metrics": [
+        {
+          "value": "60%",
+          "label": "Wanted more say over AI"
+        },
+        {
+          "value": "62%",
+          "label": "Feared too little U.S. regulation"
+        },
+        {
+          "value": "19%",
+          "label": "Feared too much regulation"
+        }
+      ],
+      "comparison": "In 2024, 55% wanted more say and 58% feared too little regulation.",
+      "limits": "People can want control over their files and stronger rules for AI companies.",
+      "source": "Pew, December 9. Separate questions. Another 19% were unsure about regulation.",
+      "refs": [
+        310
+      ],
+      "comparison_basis": "2026 vs. 2024"
+    }
+  },
+  "sources": {
+    "3": {
+      "entry": "Anthropic. **Introducing Claude Haiku 5.5.** October 7, 2026. Figure: provider-reported OSWorld 2.1 offline-subset results, Haiku 4.5 = 15.7%, Haiku 5.5 = 72.4%. No independent rerun or uncertainty estimate is supplied by this draft. https://www.anthropic.com/claude-haiku-5-5",
+      "url": "https://www.anthropic.com/claude-haiku-5-5"
+    },
+    "4": {
+      "entry": "Anthropic. **Claude Haiku 5.5 overview.** Live model documentation. Figure: standard input/output rates of $0.10/$0.50 per million tokens for prompts up to 100,000 tokens; larger prompts have different rates. https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+      "url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview"
+    },
+    "7": {
+      "entry": "OpenAI. **Model Release Notes.** October 14 and October 26, 2026 entries. Figure: Terra standard input/output rates of $1/$5 per million tokens. Retirement scope is product-specific. https://help.openai.com/en/articles/9624314-model-release-notes",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+    },
+    "11": {
+      "entry": "OpenAI. **Mathematics repository, README.** Live catalogue inspected October 27: 721 manuscripts, 373 families. Verification stages vary. Those totals are a dated snapshot and differ from widely reported initial-release counts. https://github.com/openai/math",
+      "url": "https://github.com/openai/math"
+    },
+    "15": {
+      "entry": "Simons Foundation. **Simons Foundation Launches $15M Effort To Help Mathematicians Navigate AI Era.** October 15, 2026. Describes a combined funding-and-resources commitment, not a payment made to this project. https://www.simonsfoundation.org/news/simons-foundation-launches-15m-effort-to-help-mathematicians-navigate-ai-era/",
+      "url": "https://www.simonsfoundation.org/news/simons-foundation-launches-15m-effort-to-help-mathematicians-navigate-ai-era/"
+    },
+    "29": {
+      "entry": "Anthropic. **How we built our multi-agent research system.** June 13, 2025. The 90.2% gain is relative, on an internal research evaluation, for Opus 4 leading Sonnet 4 helpers versus Opus 4 alone. Costs and coordination limitations accompany the finding. https://www.anthropic.com/research/multi-agent-research-system",
+      "url": "https://www.anthropic.com/research/multi-agent-research-system"
+    },
+    "30": {
+      "entry": "Anthropic. **Measurements for understanding the pace of AI development inside frontier labs.** Company-reported August 2026 snapshot. Its research-automation index distinguishes supervised leadership from full autonomy; the 26% figure does not establish a self-directed successor-development cycle. https://www.anthropic.com/institute/measuring-pace-of-ai-development",
+      "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development"
+    },
+    "44": {
+      "entry": "Hamsa Bastani and colleagues. **Generative AI without guardrails can harm learning: Evidence from high school mathematics.** PNAS, June 25, 2025. Peer-reviewed field experiment in one Turkish high school, with nearly a thousand students. Unrestricted assistance improved assisted practice but reduced subsequent unaided performance; a teaching-oriented design largely mitigated that loss. Short educational setting, not a career-length study. https://doi.org/10.1073/pnas.2422633122",
+      "url": "https://doi.org/10.1073/pnas.2422633122"
+    },
+    "46": {
+      "entry": "Erik Brynjolfsson, Danielle Li and Lindsey Raymond. **Generative AI at Work.** Quarterly Journal of Economics 140(2), 889-942, 2025. Peer-reviewed study of an assistant's staggered introduction among 5,172 support agents. Benefits were strongest among less experienced and lower-performing workers; the authors also report evidence consistent with learning. One workplace, a different task and study design from [44]-[45]; this is a useful counterweight, not a direct replication. https://doi.org/10.1093/qje/qjae044",
+      "url": "https://doi.org/10.1093/qje/qjae044"
+    },
+    "74": {
+      "entry": "International Energy Agency. **Key Questions on Energy and AI.** 2026 report, executive summary. Estimates global data-centre electricity use at 485 TWh in 2025 and projects around 950 TWh in 2030. These totals include non-AI data centres. Discusses efficiency, changing tasks and infrastructure constraints. Institutional energy analysis, not a peer-reviewed experiment; projections depend on assumptions and are not promises about realized demand. https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary",
+      "url": "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+    },
+    "79": {
+      "entry": "Nela Richardson / ADP Research. **Canaries Dashboard: Employment in AI-exposed occupations shrank in September.** October 21, 2026. U.S. private-employer payroll data: September 2026 against September 2025. The chart reproduces all-age and age-22-25 comparisons; it does not estimate causal AI job losses. https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank-in-september/",
+      "url": "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank-in-september/"
+    },
+    "82": {
+      "entry": "Barclays. **Q3 2026 Results Presentation**, October 22, slide 10 and footnotes 3-4. Expected workforce reduction from full-year structural cost actions, subject to consultation; management's estimate, not an AI-only attribution. Original presentation saved and read. https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/Q32026Results/Q326-Results-Presentation.pdf",
+      "url": "https://home.barclays/content/dam/home-barclays/documents/investor-relations/ResultAnnouncements/Q32026Results/Q326-Results-Presentation.pdf"
+    },
+    "84": {
+      "entry": "Emma Wiles, Lisa Krayer, Mohamed Abbadi, Urvi Awasthi, Ryan Kennedy, Pamela Mishkin, Daniel Sack and Francois Candelon. **Generative AI and the temporary upskilling of knowledge workers.** Nature Human Behaviour, published October 26, 2026. Peer-reviewed randomized study. The journal abstract reports 487 consultants. BCG supported the research with employee time and resources; company-affiliated authors participated in the study. https://doi.org/10.1038/s41562-026-02566-6",
+      "url": "https://doi.org/10.1038/s41562-026-02566-6"
+    },
+    "85": {
+      "entry": "Hanna Brosch, Christina Langer, Philipp Lergetporer, Sandra Mueller, Harald Pfeifer and Nele Tschoepe. **Task Expansion with Generative AI: Experimental Evidence on Middle-Skilled, Early-Career Workers.** IZA Discussion Paper 18999, October 2026; exact release day not established. Data collected October 2025-January 2026. Pages 12-18 define scoring and report the effects. https://docs.iza.org/dp18999.pdf",
+      "url": "https://docs.iza.org/dp18999.pdf"
+    },
+    "86": {
+      "entry": "U.S. Census Bureau. **Business Trends and Outlook Survey, National Estimates**, workbook downloaded October 27, 2026; latest release October 22. Response Estimates, Response Standard Errors, and Collection and Reference Dates sheets. This edition retains 24 waves beginning with the November 17, 2025 collection period. Historical quarter snapshots are reconstructed from this one workbook, using the final reference window wholly within each quarter; they are not quarter averages or a record of what was known on each quarter's last day. https://www.census.gov/hfp/btos/data_downloads",
+      "url": "https://www.census.gov/hfp/btos/data_downloads"
+    },
+    "87": {
+      "entry": "ADP Research. **Canaries Dashboard**, June 2026 observation, published July 22, 2026. High/least exposure annual employment growth: all ages -0.2%/+0.6%; ages 22-25 -4.3%/0.0%. https://www.adpresearch.com/research/canaries-dashboard-2026-june",
+      "url": "https://www.adpresearch.com/research/canaries-dashboard-2026-june"
+    },
+    "90": {
+      "entry": "Epoch AI. **FrontierMath Erdős**, benchmark description and methodology; consulted October 28, 2026. The suite contains 68 conjectures from 65 distinct numbered Erdős problems, curated with Thomas Bloom, and uses formally checked proofs. One attempt per conjecture, $300 and 72 hours per attempt. Different test budgets and expanded experiments are excluded from the standard comparison. https://epoch.ai/benchmarks/frontiermath-erdos",
+      "url": "https://epoch.ai/benchmarks/frontiermath-erdos"
+    },
+    "91": {
+      "entry": "Epoch AI. **Capabilities & benchmarking: Use this data.** Export downloaded October 28, 2026; FrontierMath Erdős table and associated model metadata. Thirteen evaluated configurations. Some source scores are rounded; do not infer exact solved-item counts from every displayed percentage. The leading row is exactly 3/68. These are Epoch's own evaluations, licensed CC BY 4.0; chart adaptation by AIEVOQ. The export's run timestamps and model release dates do not establish when every result became public. https://epoch.ai/benchmarks/use-this-data",
+      "url": "https://epoch.ai/benchmarks/use-this-data"
+    },
+    "96": "https://arxiv.org/abs/2503.13657v3",
+    "97": "https://arxiv.org/abs/2507.09089v2",
+    "98": "https://doi.org/10.1063/1.1768652",
+    "99": "https://www.gallup.com/workplace/704225/rising-adoption-spurs-workforce-changes.aspx",
+    "100": "https://www.gallup.com/workplace/712736/organizational-adoption-jumps-six-points.aspx",
+    "101": "https://pw.hks.harvard.edu/post/the-generative-ai-adoption-tracker",
+    "102": "https://doi.org/10.1287/mnsc.2025.02523",
+    "103": "https://www.pewresearch.org/internet/2026/06/17/why-dont-people-use-chatbots/",
+    "104": "https://news.gallup.com/poll/714602/benefits-work-unevenly-distributed.aspx",
+    "105": "https://marc.info/?l=linux-media&m=178408472114250",
+    "106": "https://marc.info/?l=linux-media&m=178408080812593&w=2",
+    "107": "https://github.com/torvalds/linux/blob/1e035297ffdadf2184c3c773b8c098e372324aaf/Documentation/process/coding-assistants.rst",
+    "108": "https://lwn.net/Articles/1099594/",
+    "109": "https://github.com/torvalds/linux/commit/1e035297ffdadf2184c3c773b8c098e372324aaf",
+    "110": "https://dl.ifip.org/db/conf/oss/oss2012/RoblesG12.pdf",
+    "111": "https://arxiv.org/abs/2205.09931v2",
+    "112": "https://metr.org/blog/2026-02-24-uplift-update/",
+    "113": {
+      "entry": "Berkeley J. Dietvorst, Joseph P. Simmons and Cade Massey. **Algorithm Aversion: People Erroneously Avoid Algorithms After Seeing Them Err.** Journal of Experimental Psychology: General 144(1), 114-126, 2015; published online November 17, 2014. Five studies of forecasting choices after observing errors. Earlier academic background, not a study of generative AI or Linux participants. https://doi.org/10.1037/xge0000033 ; author-hosted paper: https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/20-Dietvorst-Simmons-Massey-2015.pdf",
+      "url": "https://doi.org/10.1037/xge0000033"
+    },
+    "114": {
+      "entry": "Jennifer M. Logg, Julia A. Minson and Don A. Moore. **Algorithm appreciation: People prefer algorithmic to human judgment.** Organizational Behavior and Human Decision Processes 151, 90-103, 2019. Experiments on advice-taking in estimation and forecasting, with boundaries involving expertise and comparisons with one's own judgment. Independent research offering a counterweight to universal claims of distrust; different tasks and conditions from [113]. Earlier academic background, not a measure of current AI attitudes or Linux developers. https://doi.org/10.1016/j.obhdp.2018.12.005 ; author-hosted paper: https://www.jennlogg.com/uploads/2/8/9/2/2892148/algorithm_appreciation__logg_minson_moore_2019_.pdf",
+      "url": "https://doi.org/10.1016/j.obhdp.2018.12.005"
+    },
+    "115": "https://gs.statcounter.com/search-engine-market-share",
+    "116": "https://gs.statcounter.com/ai-chatbot-market-share",
+    "117": "https://gs.statcounter.com/faq",
+    "118": "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q2/2026q2-alphabet-earnings-release.pdf",
+    "119": "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf",
+    "120": "https://www.salesforce.com/news/press-releases/2026/05/27/fy27-q1-earnings/",
+    "121": "https://www.salesforce.com/news/press-releases/2026/08/26/fy27-q2-earnings/",
+    "122": "https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Second-Quarter-2026-Financial-Results/default.aspx",
+    "123": "https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx",
+    "124": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/11606202/a5543arefgt.pdf",
+    "125": "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/01906202/au56y4ter.pdf",
+    "134": {
+      "entry": "Southwest, October 6, and United, November 11, 2026. Airline notices on a ChatGPT flight search connection and restrictions on unauthorized agents.",
+      "urls": [
+        "https://investors.southwest.com/news-events/press-releases/detail/1945/southwest-airlines-launches-first-of-its-kind-u-s-airline-plugin-in-chatgpt",
+        "https://united.mediaroom.com/news-releases?item=125496"
+      ]
+    },
+    "135": {
+      "entry": "The Washington Post, November 12. Reporting on the different approaches to booking flights.",
+      "urls": [
+        "https://www.washingtonpost.com/travel/2026/11/12/united-airlines-blocks-ai-agents-booking-flights/"
+      ]
+    },
+    "136": {
+      "entry": "OpenAI and Reuters, November 13. ChatGPT Wallet and the buyer’s approval step at launch.",
+      "urls": [
+        "https://openai.com/index/introducing-chatgpt-wallet/",
+        "https://www.investing.com/news/stock-market-news/openai-launches-chatgpt-wallet-letting-ai-agents-pay-for-purchases-5026114"
+      ]
+    },
+    "137": {
+      "entry": "OpenAI, December 14, updated December 18. Skydive on Mac, then Windows. Axios, December 19. Two personal finance trials by one reporter.",
+      "urls": [
+        "https://openai.com/index/meet-skydive/",
+        "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare"
+      ]
+    },
+    "138": {
+      "entry": "Tidal, November 25 and December 9. Detection estimates and rules for wholly generated music. The company classifies its own inventory.",
+      "urls": [
+        "https://tidal.com/magazine/article/ai-music-is-banned/1-99745",
+        "https://support.tidal.com/hc/en-us/articles/48031883413521-AI-Policy"
+      ]
+    },
+    "139": {
+      "entry": "WIRED, December 6. Reporting on Tidal’s decision and its effect on musicians.",
+      "urls": [
+        "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+      ]
+    },
+    "140": {
+      "entry": "Google and Ars Technica, December 15. Lyria 4 and tools for musicians to direct production.",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+        "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+      ]
+    },
+    "141": {
+      "entry": "Google, December 16, and OpenAI, December 18. Live voice model documentation. TechRadar covered the OpenAI release on December 18.",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "https://deploymentsafety.openai.com/gpt-live-1-2",
+        "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-just-got-a-new-voice-model-that-can-see-listen-and-speak-all-at-the-same-time-on-ios-and-android"
+      ]
+    },
+    "142": {
+      "entry": "Défossez and colleagues, Moshi, 2024. Research preprint on listening and speaking at the same time.",
+      "urls": [
+        "https://arxiv.org/abs/2410.00037"
+      ]
+    },
+    "143": {
+      "entry": "Kavli Institute for Theoretical Physics, November 3 and 9. Committee statements on the Yang–Mills submission and its public release.",
+      "urls": [
+        "https://www.kitp.ucsb.edu/sites/default/files/2nd-Statement-About-Quantum-YangMills-Theory_Nov-3.pdf",
+        "https://www.kitp.ucsb.edu/sites/default/files/3rd-Statement-About-Quantum-YangMills-Theory_Nov-9.pdf"
+      ]
+    },
+    "144": {
+      "entry": "Scientific committee, November 25. Stronger tests, scope of the review and material still unassessed.",
+      "urls": [
+        "https://www.kitp.ucsb.edu/sites/default/files/4th-Statement-About-Quantum-YangMills-Theory_Nov-25.pdf"
+      ]
+    },
+    "145": {
+      "entry": "Quanta Magazine, December 9. Reporting on two approaches to quantum field theory, the November 10 release and the unresolved long-distance problem.",
+      "urls": [
+        "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+      ]
+    },
+    "146": {
+      "entry": "Shen and colleagues, MechAlign, October 26. Preprint on checking that formal mathematics captures the intended statement.",
+      "urls": [
+        "https://arxiv.org/abs/2610.35269"
+      ]
+    },
+    "147": {
+      "entry": "Quanta Magazine, December 11, updated December 14. Mathematicians’ accounts of new work in number theory.",
+      "urls": [
+        "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+      ]
+    },
+    "148": {
+      "entry": "Nature news, December 14, updated December 15. December 7 announcement and December 12 preprints. News coverage, separate from expert validation.",
+      "urls": [
+        "https://www.nature.com/articles/d41586-026-04079-8"
+      ]
+    },
+    "149": {
+      "entry": "Epoch AI, October 7. InnovationEval research tasks, public availability and contamination of later tests.",
+      "urls": [
+        "https://epoch.ai/publications/innovationeval"
+      ]
+    },
+    "150": {
+      "entry": "METR, November 20. Technical study of research and software tasks, difficulty and feedback. Estimates depend on the chosen tasks.",
+      "urls": [
+        "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+      ]
+    },
+    "151": {
+      "entry": "Kim and colleagues, December 9, 2025. Research preprint comparing systems using one or several agents across tasks.",
+      "urls": [
+        "https://arxiv.org/abs/2512.08296"
+      ]
+    },
+    "152": {
+      "entry": "Anthropic Institute, December 15, 2026. Internal platform observations and estimates through October. One organization.",
+      "urls": [
+        "https://www.anthropic.com/institute/scaling-agents"
+      ]
+    },
+    "153": {
+      "entry": "Anthropic, November 9. Fable 5.2 and Mythos 5.2. Supplier description of shared model and different controls.",
+      "urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+      ]
+    },
+    "154": {
+      "entry": "Google DeepMind and Ars Technica, November 10. Gemini Robotics 2.5. Developer demonstrations and coverage.",
+      "urls": [
+        "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+        "https://arstechnica.com/google/2026/11/deepmind-reveals-gemini-robotics-2-5-and-open-safety-benchmark-asimov-jailbreak/"
+      ]
+    },
+    "155": {
+      "entry": "OpenAI release index, November 17 entry. Artificial Analysis evaluation of the GPT-6.2 generation.",
+      "urls": [
+        "https://openai.com/research/index/release/",
+        "https://artificialanalysis.ai/de/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol"
+      ]
+    },
+    "156": {
+      "entry": "Google, November 18, updated November 23. Gemini 4 Neon. Artificial Analysis evaluation, November 18.",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+        "https://artificialanalysis.ai/de/articles/gemini-4-neon-intelligence-gain"
+      ]
+    },
+    "157": {
+      "entry": "OpenAI and Artificial Analysis, December 11. GPT-6.3 Astra, test settings, index scores and task costs.",
+      "urls": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence/"
+      ]
+    },
+    "158": {
+      "entry": "Google and Artificial Analysis, December 18. Gemini Helium, Intelligence Index version 5.1 and test costs.",
+      "urls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "https://artificialanalysis.ai/articles/gemini-helium"
+      ]
+    },
+    "159": {
+      "entry": "DeepSeek, December 14. V4.1 Flash 1214. Artificial Analysis model record consulted December 19.",
+      "urls": [
+        "https://api-docs.deepseek.com/news/news261214/",
+        "https://artificialanalysis.ai/models/deepseek-v4-1-flash"
+      ]
+    },
+    "160": {
+      "entry": "Mistral and Artificial Analysis, December 17. Mistral 5 Nano and Flash releases and Flash test.",
+      "urls": [
+        "https://mistral.ai/news/mistral-5/",
+        "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano"
+      ]
+    },
+    "161": {
+      "entry": "Nature Energy, November 9. Peer-reviewed modeling of how grid spending and wholesale prices could distribute costs in the United States.",
+      "urls": [
+        "https://www.nature.com/articles/s41560-026-02163-x"
+      ]
+    },
+    "162": {
+      "entry": "Majumder, Yu and Xie, Nature Communications, December 10. Peer-reviewed research on how the mix of computing jobs affects changes in power demand.",
+      "urls": [
+        "https://www.nature.com/articles/s41467-026-79665-5"
+      ]
+    },
+    "163": {
+      "entry": "Toronto, December 10, 2026. Interim control by-law 61-2027 and council record. See definitions, listed zones and exemptions.",
+      "urls": [
+        "https://www.toronto.ca/legdocs/bylaws/2027/law0061.pdf",
+        "https://secure.toronto.ca/council/agenda-item.do?item=2027.MM2.22"
+      ]
+    },
+    "164": {
+      "entry": "Tom’s Hardware, December 16. Coverage of Toronto’s planning decision. The legal text sets its scope.",
+      "urls": [
+        "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium"
+      ]
+    },
+    "165": {
+      "entry": "NVIDIA, November 17. Fiscal Q3 2027 ended October 25. Company revenue and Data Center category.",
+      "urls": [
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+      ]
+    },
+    "166": {
+      "entry": "NVIDIA board announcements, November 12 and 23. Leadership change and reversal. Associated Press year-end coverage.",
+      "urls": [
+        "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+        "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/",
+        "https://apnews.com/article/9e7280d9b3469d7b750004b305ece7e8"
+      ]
+    },
+    "167": {
+      "entry": "U.S. Senate hearing record and Associated Press, December 17. Disputed oversight of chip exports.",
+      "urls": [
+        "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/",
+        "https://apnews.com/article/84cbf14c570a3165ab23866abc760a57"
+      ]
+    },
+    "168": {
+      "entry": "Alphabet, October 28. Third-quarter earnings call. Company capital expenditure and infrastructure mix.",
+      "urls": [
+        "https://abc.xyz/investor/events/event-details/2026/2026-Q3-Earnings-Call-2026-Ujou16CTw9/default.aspx"
+      ]
+    },
+    "169": {
+      "entry": "U.K. government, November 30, and The Guardian, December 15–16. Proposed safeguards and international disagreement.",
+      "urls": [
+        "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+        "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement"
+      ]
+    },
+    "170": {
+      "entry": "Rhode Island attorney general and Associated Press, December 16. Four-state complaint and relief requested.",
+      "urls": [
+        "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+        "https://apnews.com/article/c04a27399f3094ae1889776549b9e252"
+      ]
+    },
+    "171": {
+      "entry": "Associated Press and Axios, December 19. Neel Nanda’s public departure announcement on December 18 and his assessment of the risks.",
+      "urls": [
+        "https://apnews.com/article/fd1a6e106b8c44c65e6a79ed0a0fbab1",
+        "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain"
+      ]
+    },
+    "172": {
+      "entry": "U.S. Census Bureau. Business Trends and Outlook Survey questionnaire fielded October 19, 2026 to January 17, 2027. See questions on recent and expected use.",
+      "urls": [
+        "https://www.census.gov/hfp/btos/downloads/BTOS%20Content%20V5%20Core%20and%20SI%20Instrument%20-%20Cycle%202-Tagged.pdf"
+      ]
+    },
+    "173": {
+      "entry": "U.S. Census Bureau. National estimates, standard errors and collection calendar. November 5 and 19, December 3 and 17 releases. Workbook retrieved December 19.",
+      "urls": [
+        "https://www.census.gov/hfp/btos/data",
+        "https://www.census.gov/hfp/btos/downloads/National.xlsx"
+      ]
+    },
+    "174": {
+      "entry": "ADP Research, November 18 and December 17. October and November payroll employment by occupational exposure and age.",
+      "urls": [
+        "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank",
+        "https://www.adpresearch.com/research/canaries-dashboard-employment-in-ai-exposed-occupations-shrank-2"
+      ]
+    },
+    "175": {
+      "entry": "Fairlie and Wu, September. National Bureau of Economic Research working paper on unemployment among recent graduates. Different group and outcome.",
+      "urls": [
+        "https://www.nber.org/papers/w35796"
+      ]
+    },
+    "176": {
+      "entry": "Statcounter Global Stats, CC BY-SA 3.0. Worldwide, all platforms. Monthly exports retrieved Dec 19 and 30. Daily data Nov 25–Dec 29 retrieved Dec 30. December partial. First posting dates unknown. Revisions for 45 days.",
+      "urls": [
+        "https://gs.statcounter.com/search-engine-market-share",
+        "https://gs.statcounter.com/ai-chatbot-market-share",
+        "https://gs.statcounter.com/faq"
+      ]
+    },
+    "177": {
+      "entry": "Neowin, Dec 3, interviewed Statcounter. SEOmator, Dec 27, tracked its own visits. The exact cause of the Dec 1–2 jump remains unconfirmed.",
+      "urls": [
+        "https://www.neowin.net/reports/statcounter-explains-why-youre-seeing-less-chatgpt-traffic-in-your-web-analytics/",
+        "https://seomator.com/blog/crawl-to-refer-ratio-ai-crawlers-llm-bots"
+      ]
+    },
+    "178": {
+      "entry": "Google and Search Engine Land, December 1. Site-level clicks on AI search features. No count here of all searches ending without a click.",
+      "urls": [
+        "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+        "https://searchengineland.com/google-search-console-adds-ai-click-data-query-groups-impression-share-more-503204"
+      ]
+    },
+    "179": {
+      "entry": "Salesforce, December 2. Fiscal Q3 2027 ended October 31. Company figures including Informatica and Slackbot activity.",
+      "urls": [
+        "https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/"
+      ]
+    },
+    "180": {
+      "entry": "Adobe, December 9. Fiscal Q4 2026 ended November 27. Consolidated figures and changing subscription categories.",
+      "urls": [
+        "https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf"
+      ]
+    },
+    "181": {
+      "entry": "The Lancet. Peer-reviewed feasibility study, October 8 online, October 24 issue. Patients enrolled April–November 2025.",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/42849491/",
+        "https://www.sciencedirect.com/science/article/pii/S0140673626015357"
+      ]
+    },
+    "182": {
+      "entry": "R&D World, October 9. Reporting on physician supervision, Alphabet funding and the limits of the study.",
+      "urls": [
+        "https://www.rdworldonline.com/google-amie-study-adds-evidence-of-medical-ais-promise-with-patients-under-doctors-supervision/"
+      ]
+    },
+    "183": {
+      "entry": "U.S. Bureau of Economic Analysis, November 17. Experimental estimates for 2024. Production counted across industries, in current dollars.",
+      "urls": [
+        "https://apps.bea.gov/scb/issues/2026/11-november/1126-experimental-super-intelligence.htm"
+      ]
+    },
+    "184": {
+      "entry": "Korinek and McKelvey. Measuring the AI Economy, June 2026. Bank of Canada staff working paper. An independent approach with a different boundary.",
+      "urls": [
+        "https://www.bankofcanada.ca/2026/06/staff-working-paper-2026-20/"
+      ]
+    },
+    "185": {
+      "entry": "Associated Press, December 16, and ZDF, December 17. Local music choices in Leverkusen since late November.",
+      "urls": [
+        "https://apnews.com/article/a847356f32dfb71520b404bbacfe697f",
+        "https://www.zdfheute.de/video/panorama-leverkusen-weihnachtsmarkt-ki-musik-video-100.html"
+      ]
+    },
+    "186": {
+      "entry": "EU Council document 16030/1/26, December 2. Thirteen governments’ copyright discussion note for December 3. A proposal for debate.",
+      "urls": [
+        "https://data.consilium.europa.eu/doc/document/ST-16030-2026-REV-1/en/pdf"
+      ]
+    },
+    "187": {
+      "entry": "Anthropic, November 18, and offering terms. Associated Press, November 19. Public offer price and Nasdaq trading debut.",
+      "urls": [
+        "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+        "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/19/anthropic-set-to-begin-trading-after-pricing-its-stock-at-83-per-share-in-biggest-ipo-on-record",
+        "https://d18rn0p25nwr6d.cloudfront.net/CIK-0002130357/129fcd9a-dc08-430d-96aa-ed54470613c7.pdf"
+      ]
+    },
+    "188": {
+      "entry": "Semrush, State of Search Q3. Figures reported November 4 in Search Engine Land. Desktop searches within a panel, July and September. No matched Q4 observation.",
+      "urls": [
+        "https://enterprise.semrush.com/resources/state-of-search-q3-2026/",
+        "https://searchengineland.com/google-organic-click-share-15-month-high-report-500595"
+      ]
+    },
+    "189": {
+      "entry": "Jenny Lee Lynch, Search Engine Land, November 4. Separate analysis of organic Google clicks to 110 homepages in six industries, Q3 2026 against Q3 2025.",
+      "urls": [
+        "https://searchengineland.com/homepages-lost-organic-clicks-analysis-500246"
+      ]
+    },
+    "190": {
+      "entry": "OpenRouter, State of AI 2026, fig. IV.2. December 8 report and December 10 bulletin. Shares of identified open-weight activity on this service, December 2025 through November 2026.",
+      "urls": [
+        "https://openrouter.ai/state-of-ai/2026?v=2",
+        "https://openrouter.ai/data/newsletter/state-of-ai-2026"
+      ]
+    },
+    "191": {
+      "entry": "Hugging Face, November 30. An independent indicator of interest in open models.",
+      "urls": [
+        "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+      ]
+    },
+    "192": {
+      "entry": "The ATOM report, April 8, 2026. Preprint on the differences between measuring model use, downloads and further adaptations.",
+      "urls": [
+        "https://arxiv.org/abs/2604.07190"
+      ]
+    },
+    "193": {
+      "entry": "DeepSeek V4.1 Flash 1214 model record. The Paper, December 14, and Caixin, December 15, report the same company disclosure about training hardware.",
+      "urls": [
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "https://www.thepaper.cn/newsDetail_forward_34697704",
+        "https://www.caixinglobal.com/2026-12-15/deepseek-uses-nvidia-huawei-chips-to-train-latest-ai-model-102515685.html"
+      ]
+    },
+    "194": {
+      "entry": "H2, May 2025 research preprint on training across different types of processors. Background on engineering trade-offs.",
+      "urls": [
+        "https://arxiv.org/abs/2505.17548"
+      ]
+    },
+    "195": {
+      "entry": "Orange, November 17 announcement and public Wolof model record. One adaptation traces directly to Qwen3-14B.",
+      "urls": [
+        "https://www.orange.com/en/press-release/orange-releases-african-language-ai-models-to-advance-digital-inclusion-in-africa-520346",
+        "https://huggingface.co/Orange/Wolof-Qwen3-14B-v2610"
+      ]
+    },
+    "196": {
+      "entry": "Wolof model research, October 14 preprint revised November 16. Separate COLING 2025 paper on dialogue in Senegalese Wolof.",
+      "urls": [
+        "https://arxiv.org/abs/2610.20824",
+        "https://aclanthology.org/2025.coling-main.322/"
+      ]
+    },
+    "197": {
+      "entry": "Jiesong Zhang, Codimension-one holomorphic Anosov diffeomorphisms. Preprint first posted September 29, revised October 13. The result covers a specific case of Ghys’s conjecture.",
+      "urls": [
+        "https://arxiv.org/abs/2609.37695"
+      ]
+    },
+    "198": {
+      "entry": "Shanghai AI Laboratory, October 15, on the collaboration and the length of the first report. Yicai, October 16.",
+      "urls": [
+        "https://www.shlab.org.cn/shlab-s2-ghys",
+        "https://www.yicaiglobal.com/news/chinese-scientists-use-shanghai-ai-labs-ai-model-to-solve-first-world-class-match-problem"
+      ]
+    },
+    "199": {
+      "entry": "Peking University team, public formal proofs. The project spells out which results rely on an earlier theorem supplied separately.",
+      "urls": [
+        "https://github.com/frenzymath/HolomorphicAnosov"
+      ]
+    },
+    "200": {
+      "entry": "Quanta, November 20, on the Riemann announcement. South China Morning Post, November 23, on the Shenzhen meeting. Nature reports on Claude’s role.",
+      "urls": [
+        "https://www.quantamagazine.org/updates/transformation/as-mathematicians-race-to-verify-ai-riemann-proof-a-human-proof-emerges/",
+        "https://www.scmp.com/news/china/science/article/3375386/has-ai-solved-riemann-hypothesis-claim-makes-waves-200th-birthday-event-china",
+        "https://www.nature.com/articles/d41586-026-03812-7"
+      ]
+    },
+    "201": {
+      "entry": "Contemporary coverage of Clay’s December 4 response and the institute’s December 23 update, which also addresses the December 19 rank claim.",
+      "urls": [
+        "https://vibemathlab.com/news/riemann-hypothesis-two-claims-2026-11",
+        "https://www.claymath.org/news/millennium-prize-problems-update-2/"
+      ]
+    },
+    "202": {
+      "entry": "Andrew Sutherland, MIT. Independent checks of the December 7 statements against the 15 proof projects received December 12. December 16 readable edition, checked with Claude Code.",
+      "urls": [
+        "https://math.mit.edu/~drew/alpoge-anon-claude/release/",
+        "https://math.mit.edu/~drew/alpoge-anon-claude/index.html"
+      ]
+    },
+    "203": {
+      "entry": "OpenAI log, December 12. Quanta, December 17, on overlapping claims and readability.",
+      "urls": [
+        "https://github.com/openai/math/blob/main/history.md",
+        "https://www.quantamagazine.org/updates/transformation/among-a-new-set-of-huge-ai-generated-proofs-evidence-of-intentional-obfuscation/"
+      ]
+    },
+    "204": {
+      "entry": "AlphaGenome, peer-reviewed Nature paper, January 28, and Nature news on the atlas, September 9. Counts of possible changes refer to this earlier model.",
+      "urls": [
+        "https://www.nature.com/articles/s41586-025-10014-0",
+        "https://www.nature.com/articles/d41586-026-02835-4"
+      ]
+    },
+    "205": {
+      "entry": "Google DeepMind, AlphaGenome 2, November 11 announcement and technical report. The development team reports the performance results.",
+      "urls": [
+        "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+        "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf"
+      ]
+    },
+    "206": {
+      "entry": "Nature news, November 11, on cell type. Earlier peer-reviewed Nature Genetics research examined differences between individuals.",
+      "urls": [
+        "https://www.nature.com/articles/d41586-026-03673-0",
+        "https://www.nature.com/articles/s41588-023-01574-w"
+      ]
+    },
+    "207": {
+      "entry": "Arc Institute, Virtual Cell Challenge results, November 19. Organizers report a 0.440 score averaged across six measures and three cell lines. Nature Methods perspective on what cell simulations would have to predict, December 4.",
+      "urls": [
+        "https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up",
+        "https://www.nature.com/articles/s41592-026-03359-5"
+      ]
+    },
+    "208": {
+      "entry": "Nature news, November 20, on amateur astronomers and AI. NASA’s earlier account of two planets identified with machine learning illustrates how candidates can be confirmed.",
+      "urls": [
+        "https://www.nature.com/articles/d41586-026-03790-w",
+        "https://science.nasa.gov/universe/exoplanets/discovery-alert-two-new-planets-found-by-ai/"
+      ]
+    },
+    "209": {
+      "entry": "Nanfang Daily via the Greater Bay Area portal, November 24, on the November 16 opening. GAC Toyota and Pony.ai describe the service.",
+      "urls": [
+        "https://www.cnbayarea.org.cn/city/guangzhou/zxdt/content/post_1344389.html",
+        "https://www.gac-toyota.com.cn/news/A202611171724",
+        "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-and-toyota-launch-fully-driverless-commercial"
+      ]
+    },
+    "210": {
+      "entry": "Pony.ai investor reports dated August 18 and November 18, 2026. Global robotaxi fleet, June 30 and September 30. Change calculated from both counts.",
+      "urls": [
+        "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-second-quarter-2026-financial-results-total",
+        "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-third-quarter-2026-financial-results-total"
+      ]
+    },
+    "211": {
+      "entry": "Nature Sustainability, September 22, and correction, October 28. Peer-reviewed study of more than four million orders in Wuhan across both taxi types.",
+      "urls": [
+        "https://www.nature.com/articles/s41893-026-01944-2",
+        "https://www.nature.com/articles/s41893-026-01976-8"
+      ]
+    },
+    "212": {
+      "entry": "Humanities and Social Sciences Communications, April 29. Peer-reviewed study comparing districts in Wuhan using more than 200,000 daily observations from three taxi companies in 2024.",
+      "urls": [
+        "https://www.nature.com/articles/s41599-026-07366-x"
+      ]
+    },
+    "213": {
+      "entry": "Brazilian government and Agência Brasil, November 10. National guidance on AI in education, including early years and supervision.",
+      "urls": [
+        "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-estabelece-diretrizes-para-uso-responsavel-da-ia-na-educacao",
+        "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/mec-aprova-diretrizes-para-uso-de-ia-em-cada-etapa-da-educacao"
+      ]
+    },
+    "214": {
+      "entry": "Brazilian government, November 25. Advice by school stage. Agência Brasil, November 11, reports UNESCO’s view on digital literacy.",
+      "urls": [
+        "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/novas-regras-do-mec-orientam-uso-etico-e-progressivo-da-ia-no-ensino-basico/",
+        "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/letramento-digital-precisa-vir-antes-de-uso-da-ia-diz-unesco"
+      ]
+    },
+    "215": {
+      "entry": "Mohamed bin Zayed University of Artificial Intelligence, Institute of Foundation Models, October 15. Jais 3 release and intended coverage.",
+      "urls": [
+        "https://ifm.ai/blog/jais3/"
+      ]
+    },
+    "216": {
+      "entry": "DialectalArabicMMLU, LREC 2026 proceedings. An independent test set covering five dialects, predating Jais 3.",
+      "urls": [
+        "https://aclanthology.org/2026.lrec-1.251/"
+      ]
+    },
+    "217": {
+      "entry": "India, Press Information Bureau, December 12. Agreement signed December 11 for MahaVISTAAR. The figures describe planned capacity.",
+      "urls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348873&lang=2&reg=48"
+      ]
+    },
+    "218": {
+      "entry": "AdiDhwani, EMNLP 2026 proceedings. A separate speech recognition test for Bhili and Mundari.",
+      "urls": [
+        "https://aclanthology.org/2026.emnlp-main.1707/"
+      ]
+    },
+    "219": {
+      "entry": "WAXAL research paper and Google Research Africa’s December 16 account of local recording leadership and data ownership. The collection predates the conference.",
+      "urls": [
+        "https://research.google/pubs/waxal-a-large-scale-multilingual-african-language-speech-corpus/",
+        "https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/how-african-researchers-are-making-ai-work-for-everyday-life/"
+      ]
+    },
+    "220": {
+      "entry": "Mathematical Society of Japan, president’s statement, October 16. RIKEN, AI in Mathematical Research Working Group, seminar programme.",
+      "urls": [
+        "https://mathsoc.jp/publicity/news20261016.html",
+        "https://ithems.riken.jp/en/about/working-groups/ai-mathematical-research-wg"
+      ]
+    },
+    "221": {
+      "entry": "AI Robot Association, Japan. November 2 preprint, November 6 model release and December 14 publication of 16,151 hours of demonstrations.",
+      "urls": [
+        "https://arxiv.org/abs/2611.03815",
+        "https://airoa.org/updates/20261106/832/",
+        "https://airoa.org/updates/20261214/925/"
+      ]
+    },
+    "222": {
+      "entry": "Open X-Embodiment, peer-reviewed robotics conference paper, ICRA 2024. Evidence on transferring lessons between robots.",
+      "urls": [
+        "https://www.research.ed.ac.uk/files/466209726/ONeillEtalICRA2024OpenX-Embodiment.pdf"
+      ]
+    },
+    "223": {
+      "entry": "SK hynix, July 29 and October 28 announcements. Company-wide operating profit as a share of revenue, rounded by the company.",
+      "urls": [
+        "https://news.skhynix.com/en/q2-2026-business-results/",
+        "https://news.skhynix.com/en/q3-2026-business-results/"
+      ]
+    },
+    "224": {
+      "entry": "Samsung Electronics, October 29, on the memory business, capacity and AI product priorities.",
+      "urls": [
+        "https://news.samsungsemiconductor.com/global/samsung-electronics-announces-third-quarter-2026-results/"
+      ]
+    },
+    "225": {
+      "entry": "Konstantin Kakaes, Quanta, April 13, 2026. Igor Pak’s expectation in print. His December 17 follow-up dates the interview to January.",
+      "urls": [
+        "https://www.quantamagazine.org/the-ai-revolution-in-math-has-arrived-20260413/"
+      ]
+    },
+    "226": {
+      "entry": "Forecasting Research Institute, ForecastBench. December 17 tournament extract and method. CC BY-SA 4.0.",
+      "urls": [
+        "https://github.com/forecastingresearch/forecastbench-datasets/blob/817d704dd0fb5afb57f467b92e996946c410c299/leaderboards/csv/leaderboard_tournament.csv",
+        "https://www.forecastbench.org/leaderboards/",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ]
+    },
+    "227": {
+      "entry": "ForecastBench. September 30 tournament extract. CC BY-SA 4.0.",
+      "urls": [
+        "https://github.com/forecastingresearch/forecastbench-datasets/blob/5e184cb7ccf4d577787c8201e08875e2fe070a43/leaderboards/csv/leaderboard_tournament.csv"
+      ]
+    },
+    "228": {
+      "entry": "Takeoff Watch, December 19. Recalculation of the human scores from the same data.",
+      "urls": [
+        "https://takeoff.watch/questions/ai-beats-superforecasters-by-a-wide-margin"
+      ]
+    },
+    "229": {
+      "entry": "Dong-A Ilbo, November 20. NeuroFusion’s earlier lead.",
+      "urls": [
+        "https://dbr.donga.com/kfocus/view/donga/article_no/3978"
+      ]
+    },
+    "230": {
+      "entry": "Karger et al., ForecastBench. Peer-reviewed paper, ICLR 2025.",
+      "urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2025/hash/ea74e45a229dac70b5b63b28d8934db6-Abstract-Conference.html"
+      ]
+    },
+    "231": {
+      "entry": "Mellers et al., 2015. Identifying superforecasters. Peer-reviewed study.",
+      "urls": [
+        "https://doi.org/10.1177/1745691615577794"
+      ]
+    },
+    "232": {
+      "entry": "Ben Wilson, Metaculus, December 1. Summer 2026 FutureEval results for 97 shared questions.",
+      "urls": [
+        "https://www.metaculus.com/notebooks/46787/futureeval-summer-2026-results/"
+      ]
+    },
+    "233": {
+      "entry": "OpenAI. EIM1 incident, December 17–19. Posted December 20. Associated Press, December 20 in New York, reports the company account.",
+      "urls": [
+        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "https://apnews.com/article/872f0e7ed6e61a5b9e47910426a00bf8"
+      ]
+    },
+    "234": {
+      "entry": "Evaluating Goal Drift in Language Model Agents. Research preprint, May 5, 2025. Controlled tests of other models.",
+      "urls": [
+        "https://arxiv.org/abs/2505.02709"
+      ]
+    },
+    "235": {
+      "entry": "METR. Five Basic Questions About Reward Hacking on METR Tasks. Research note, December 19, 2026. Task selection and figure 25.",
+      "urls": [
+        "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/"
+      ]
+    },
+    "236": {
+      "entry": "Anthropic, December 18. Proposed scope and fallback for Claude. Axios, December 20, on the competitive objection.",
+      "urls": [
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai"
+      ]
+    },
+    "237": {
+      "entry": "World Bank, From Chalkboards to Chatbots. June–July 2024 Nigerian trial, 2025 paper and data.",
+      "urls": [
+        "https://reproducibility.worldbank.org/index.php/catalog/419",
+        "https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria"
+      ]
+    },
+    "238": {
+      "entry": "Education Sciences, October 23, 2026. Peer-reviewed reanalysis of [237]. Main analysis includes 654 pupils with complete records.",
+      "urls": [
+        "https://doi.org/10.3390/educsci16111780"
+      ]
+    },
+    "239": {
+      "entry": "Economics of Education Review, December 2026 issue. Peer-reviewed randomized study of math practice in rural China.",
+      "urls": [
+        "https://doi.org/10.1016/j.econedurev.2026.102850"
+      ]
+    },
+    "240": {
+      "entry": "The Effects of Teacher-Facing Generative AI. National Bureau of Economic Research working paper 36146, December 2026.",
+      "urls": [
+        "https://www.nber.org/papers/w36146"
+      ]
+    },
+    "241": {
+      "entry": "Stanford, December 17. November 26–28 AI Benefits Survey. The article covers 1,853 current users after screening. The explorer includes all 2,166 responses.",
+      "urls": [
+        "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
+        "https://aibenefits.github.io/explorer.html"
+      ]
+    },
+    "242": {
+      "entry": "Zhao and colleagues. Randomized AI break experiment with 625 users. Preprint posted November 18, 2026.",
+      "urls": [
+        "https://arxiv.org/abs/2611.25263"
+      ]
+    },
+    "243": {
+      "entry": "Okechukwu and colleagues. 2025 OxWell pupil survey, England. Peer-reviewed article in npj Mental Health Research, October 27, 2026.",
+      "urls": [
+        "https://doi.org/10.1038/s44184-026-00254-x"
+      ]
+    },
+    "244": {
+      "entry": "Han and colleagues. Every Liter Has a ZIP Code. December 7 preprint. Modeled 2024 consumption at the site and at electricity generators.",
+      "urls": [
+        "https://arxiv.org/abs/2612.11647"
+      ]
+    },
+    "245": {
+      "entry": "Nature correspondence, December 15. Seasonal water stress and reporting boundaries. Commentary.",
+      "urls": [
+        "https://www.nature.com/articles/d41586-026-04087-8"
+      ]
+    },
+    "246": {
+      "entry": "Texas Tribune, December 17. Caldwell County reporting. The four sites provided plans for daily operations.",
+      "urls": [
+        "https://www.texastribune.org/2026/12/17/texas-data-center-water-use-power-closed-loop-cooling-caldwell/"
+      ]
+    },
+    "247": {
+      "entry": "Pew Research Center. Two August surveys of U.S. adults, published October 1, 2025 and December 7, 2026.",
+      "urls": [
+        "https://www.pewresearch.org/short-reads/2025/10/01/relatively-few-americans-are-getting-news-from-ai-chatbots-like-chatgpt/",
+        "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/"
+      ]
+    },
+    "248": {
+      "entry": "U.S. Department of Labor, December 16. Launch of the workforce data hub and the department’s assessment of the evidence.",
+      "urls": [
+        "https://www.dol.gov/newsroom/releases/osec/osec20261216"
+      ]
+    },
+    "249": {
+      "entry": "Reuters Institute, University of Oxford, October 29. Generative AI and News Report 2026. August 14–September 28 fieldwork. Six-country trend within nine markets.",
+      "urls": [
+        "https://reutersinstitute.politics.ox.ac.uk/generative-ai-and-news-report-2026-standalone-tools-information-infrastructure"
+      ]
+    },
+    "250": {
+      "entry": "Gallup, November 16. Workplace frequency and use of time. August 5–19, 2026 survey of 21,648 U.S. employees. See [99] and [100] for earlier waves.",
+      "urls": [
+        "https://www.gallup.com/workplace/716585/ai-changing-employees-spend-time-work.aspx"
+      ]
+    },
+    "251": {
+      "entry": "Real-Time Population Survey. Working-age adults, quarterly shares. Federal Reserve Bank of St. Louis series updated October 20, 2026. Same survey as [101].",
+      "urls": [
+        "https://fred.stlouisfed.org/series/RPSGENAIUSAGESHAREALL",
+        "https://fred.stlouisfed.org/series/RPSGENAIUSAGESHARELWALL"
+      ]
+    },
+    "252": {
+      "entry": "Epoch AI, December 16. Testing the limits of inference scaling for research mathematics. Technical report, 68 problems. Rounded shares and budgets per problem at stated prices.",
+      "urls": [
+        "https://epoch.ai/publications/inference-scaling-research-mathematics"
+      ]
+    },
+    "253": {
+      "entry": "Paraná Court of Accounts. October 13–November 13 survey, released December 7. Cetic.br, separate national survey on training, July 23. Different questions and populations.",
+      "urls": [
+        "https://www.tce.pr.gov.br/noticias/uso-de-ia-nas-prefeituras-paranaenses-ainda-e-pouco-institucionalizado-conclui-pesquisa.htm",
+        "https://www.cetic.br/pt/noticia/ia-esta-presente-em-seis-de-cada-dez-orgaos-publicos-federais-e-estaduais-e-chega-a-94-no-judiciario-aponta-tic-governo/"
+      ]
+    },
+    "254": {
+      "entry": "Senate Banking Committee minority statement and Associated Press, December 20, 2026. Export measures passed by the Senate.",
+      "urls": [
+        "https://www.banking.senate.gov/newsroom/minority/warren-statement-on-passage-of-export-control-bills/",
+        "https://apnews.com/article/154d0d0aa1d72b540fdd49ca5e1e7cac"
+      ]
+    },
+    "255": {
+      "entry": "M. E. Gray and K. J. Holyoak, Teaching by Analogy, 2021. Peer-reviewed review of how familiar relationships help explain unfamiliar ideas.",
+      "urls": [
+        "https://doi.org/10.1111/mbe.12288"
+      ]
+    },
+    "256": {
+      "entry": "D. Gentner, J. Loewenstein and L. Thompson, Learning and Transfer, 2003. Peer-reviewed experiments on comparing negotiation cases.",
+      "urls": [
+        "https://doi.org/10.1037/0022-0663.95.2.393"
+      ]
+    },
+    "257": {
+      "entry": "Mistral, December 17, 2026. Mistral 5 Nano preview, access to learned settings and license terms.",
+      "urls": [
+        "https://mistral.ai/news/mistral-5/",
+        "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview/"
+      ]
+    },
+    "258": {
+      "entry": "Anthropic, December 21. Opus 5.6 and Sonnet 5.6. The availability section distinguishes Claude app plans.",
+      "urls": [
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      ]
+    },
+    "259": {
+      "entry": "Anthropic, November 9. Claude Mythos 5.2 announcement and verification terms checked December 22, 29 and 31.",
+      "urls": [
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "https://www.anthropic.com/claude/mythos"
+      ]
+    },
+    "260": {
+      "entry": "OpenAI, December 21. Voyager, GPT-Ada and the process for organizations to express interest, checked December 22, 29 and 31.",
+      "urls": [
+        "https://openai.com/index/voyager/",
+        "https://help.openai.com/en/articles/20001760-requesting-access-to-voyager-for-your-organization"
+      ]
+    },
+    "261": {
+      "entry": "OpenAI, December 21. GPT-Ada safety report. Invitation, geography and conditions of the enterprise preview.",
+      "urls": [
+        "https://deploymentsafety.openai.com/gpt-ada"
+      ]
+    },
+    "262": {
+      "entry": "The Washington Post, June 26. Reporting on the Commerce Department letter specifying approved partners for Mythos 5.",
+      "urls": [
+        "https://www.washingtonpost.com/technology/2026/06/26/openai-says-us-government-will-vet-users-its-latest-ai-model/"
+      ]
+    },
+    "263": {
+      "entry": "Anthropic, June 30, updated July 1. Government approval on June 26 and lifting of controls on June 30.",
+      "urls": [
+        "https://www.anthropic.com/news/redeploying-fable-5"
+      ]
+    },
+    "264": {
+      "entry": "OpenAI, June 26 and July 9. GPT-5.6 Sol partner preview and start of rollout to eligible paid ChatGPT plans. Thirteen elapsed days.",
+      "urls": [
+        "https://openai.com/index/previewing-gpt-5-6-sol/",
+        "https://help.openai.com/en/articles/9624314-model-release-notes"
+      ]
+    },
+    "265": {
+      "entry": "Axios, December 21. Reporting on early access discussions and prospective customers’ concerns about competition.",
+      "urls": [
+        "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models"
+      ]
+    },
+    "266": {
+      "entry": "B. Bucknall and R. Trager, Oxford policy paper, October 27, 2023, on outside evaluation. O. Lavinda, September 28, 2026, preprint on institutional approval in ten academic programs.",
+      "urls": [
+        "https://www.oxfordmartin.ox.ac.uk/publications/structured-access-for-third-party-research-on-frontier-ai-models-investigating-researchers-model-access-requirements",
+        "https://arxiv.org/abs/2609.36304"
+      ]
+    },
+    "267": {
+      "entry": "House Foreign Affairs Committee, December 21. Associated Press, December 22. Congressional passage of the chip export bill.",
+      "urls": [
+        "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+        "https://apnews.com/article/29ab5417399aa13a38c2d23db64baa0e"
+      ]
+    },
+    "268": {
+      "entry": "T. Fukami, 2015. Peer-reviewed review of priority effects, including how early arrivals change the conditions that later arrivals encounter.",
+      "urls": [
+        "https://doi.org/10.1146/annurev-ecolsys-110411-160340"
+      ]
+    },
+    "269": {
+      "entry": "Forecasting Research Institute, December 26 and 28–31. ForecastBench scores, counts and intervals. CC BY-SA 4.0.",
+      "urls": [
+        "https://github.com/forecastingresearch/forecastbench-datasets/blob/2d0276eae618d0cbe480b21c4750cf8762e9e928/leaderboards/csv/leaderboard_tournament.csv",
+        "https://github.com/forecastingresearch/forecastbench-datasets/blob/ba1bc2aab98a4302477c5106ac29c0bf93ca95ef/leaderboards/csv/leaderboard_tournament.csv",
+        "https://github.com/forecastingresearch/forecastbench-datasets/blob/2d5101b6e057b6ed9184043074c49484071db9ef/leaderboards/csv/leaderboard_tournament.csv"
+      ]
+    },
+    "270": {
+      "entry": "Science, December 24. Peer-reviewed study of repeated objections in simulated medical conversations and the authors’ account of the test.",
+      "urls": [
+        "https://doi.org/10.1126/science.ael6556",
+        "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+      ]
+    },
+    "271": {
+      "entry": "Related research on pressure to agree with users. Findings of EMNLP, 2026, peer reviewed, and MedPRESS, preprint. Different tests.",
+      "urls": [
+        "https://aclanthology.org/2026.findings-emnlp.1558/",
+        "https://arxiv.org/abs/2608.02520"
+      ]
+    },
+    "272": {
+      "entry": "National Nurses United, Associated Press and The Almanac. California nurses’ strike, Kaiser’s response and the return to work in Redwood City, December 21–23.",
+      "urls": [
+        "https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-to-strike-dec-21-and-dec-22-over-unsafe-ai",
+        "https://apnews.com/article/803d996affaf3bcfedfd927ed1dbe6dc",
+        "https://www.almanacnews.com/health/2026/12/23/redwood-city-kaiser-nurses-end-two-day-strike-over-ai-without-a-deal/"
+      ]
+    },
+    "273": {
+      "entry": "Nursing Reports, 2026. Peer-reviewed study with 146 nurses and 12 fictional cases at one Romanian hospital.",
+      "urls": [
+        "https://www.mdpi.com/2039-4403/16/12/471"
+      ]
+    },
+    "274": {
+      "entry": "OpenAI announcement, December 19 in New York, and Quanta reporting on the rank part of the Birch and Swinnerton-Dyer conjecture. A separate study explores how mathematicians understand proofs.",
+      "urls": [
+        "https://github.com/openai/math/commit/25d68c071b4859f800ddbe07a3d51f37830104d2",
+        "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+        "https://doi.org/10.1007/s10516-021-09545-8"
+      ]
+    },
+    "275": {
+      "entry": "Associated Press and Axios, December 24. The president’s stated intention on chip export legislation.",
+      "urls": [
+        "https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061",
+        "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+      ]
+    },
+    "276": {
+      "entry": "Siege Media, updated December 3. Google Search Console records for 143 selected sites, September 1 to November 29. Search Engine Land reports a separate sample with different coverage.",
+      "urls": [
+        "https://www.siegemedia.com/research/google-ai-ctr",
+        "https://searchengineland.com/what-new-google-ai-search-click-data-reveals-503744"
+      ]
+    },
+    "277": {
+      "entry": "Salesforce quarterly earnings releases filed with the U.S. Securities and Exchange Commission. The October comparison revises the July count of tasks.",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000187/crm-q2fy27xexhibit991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
+      ]
+    },
+    "278": {
+      "entry": "ServiceNow quarterly filings. June and September renewal rates reflect the value of contracts up for renewal.",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000076/now-20260630.htm",
+        "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm"
+      ]
+    },
+    "279": {
+      "entry": "Salesforce quarterly filings. Trailing twelve months of attrition to July and October, with the company’s exclusions.",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000190/crm-20260731.htm",
+        "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm"
+      ]
+    },
+    "280": {
+      "entry": "METR, December 22. Two assessments at Anthropic, one on agent behavior and one on oversight. TechCrunch reported on the investigation on December 23.",
+      "urls": [
+        "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+        "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      ]
+    },
+    "281": {
+      "entry": "OpenAI, December 27. Eight related papers dated December 25 claim the full Birch and Swinnerton-Dyer formula. The release history distinguishes the earlier result.",
+      "urls": [
+        "https://github.com/openai/math/pull/11",
+        "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/history.md"
+      ]
+    },
+    "282": {
+      "entry": "MIT and Waterloo, results through December 29 in New York. The Waterloo record is dated December 30 UTC. Separate EMNLP 2025 study on translating statements into code.",
+      "urls": [
+        "https://math.mit.edu/~drew/full-bsd/",
+        "https://mrubinst.github.io/openai-bsd-lean-check/",
+        "https://github.com/mrubinst/openai-bsd-lean-check/commit/3579150037e5fcb49591c5d6e546996373cd321f",
+        "https://aclanthology.org/2025.emnlp-main.907/"
+      ]
+    },
+    "283": {
+      "entry": "President Trump’s December 27 statement, archived by Trump’s Truth. Reuters, December 27, updated December 28.",
+      "urls": [
+        "https://www.trumpstruth.org/statuses/44092",
+        "https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212"
+      ]
+    },
+    "284": {
+      "entry": "Rest of World, December 28. Securities Times, September 29. Economic Daily, November 9. Interviews and analysis of the mismatch between available machines and customer needs in China.",
+      "urls": [
+        "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/",
+        "https://www.stcn.com/article/detail/4201678.html",
+        "https://gxt.fujian.gov.cn/zwgk/xw/hydt/xydt/202611/t20261109_7246573.htm"
+      ]
+    },
+    "285": {
+      "entry": "21st Century Business Herald, December 4. The December 1 cancellation notice and the two parties’ accounts of missed deliveries. The chip type was undisclosed.",
+      "urls": [
+        "https://m.21jingji.com/article/20261204/herald/f25456f29ba5ac1f7a7581830a57c1a7_zaker.html"
+      ]
+    },
+    "286": {
+      "entry": "Xinhua and NPC Observer. China’s AI bill received its first reading on December 28. Public comment opened December 31 in Beijing.",
+      "urls": [
+        "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+        "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/"
+      ]
+    },
+    "287": {
+      "entry": "The Paper, December 29 in Beijing, December 28 in New York. Interviews on responsibility in driverless transport. Cobbe, Veale and Singh, peer-reviewed FAccT 2023 study of AI supply chains.",
+      "urls": [
+        "https://www.thepaper.cn/newsDetail_forward_34803907",
+        "https://discovery.ucl.ac.uk/id/eprint/10169099/"
+      ]
+    },
+    "288": {
+      "entry": "Narayanan and colleagues, OSDI 2020, and Weng and colleagues, USENIX ATC 2023. Peer-reviewed studies of matching chips to jobs. The gain of 290 processors comes from a simulation using Alibaba workloads.",
+      "urls": [
+        "https://www.usenix.org/conference/osdi20/presentation/narayanan-deepak",
+        "https://www.usenix.org/conference/atc23/presentation/weng"
+      ]
+    },
+    "289": {
+      "entry": "The Approaching Knowledge Cascade, December 2026 research draft 1.1, pp. 2, 6, 10–14 and 18–22. The December recount and the proposal to track how a discovery travels. Awaiting external review.",
+      "urls": [
+        "https://xoxoff.com/journal/01-01/Knowledge-Cascade-01-01.pdf",
+        "https://xoxoff.com/journal/01-01/Research-files.zip"
+      ]
+    },
+    "290": {
+      "entry": "Chan and colleagues, MLE-bench, ICLR 2025, p. 8. The September 2024 archive covers 71 of 75 competitions. All 101 reports were checked for the chart. The thresholds come from historical standings.",
+      "urls": [
+        "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7e3767db483c942b883eb4f8cfb74e31-Abstract-Conference.html",
+        "https://github.com/openai/mle-bench/tree/636c7d218492973710dd7069ab176800fe87fb10/runs/2024-09-23T14-55-33-GMT_run-group_aide"
+      ]
+    },
+    "291": {
+      "entry": "Plant Pathology 2020. Thapa and colleagues describe the apple photographs. In the MLE-bench archive, entry 58 counting from zero scored 0.99126 at hour 39 and 0.96946 at hour 40. The gold and bronze cutoffs were 0.97836 and 0.97361.",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7526434/",
+        "https://github.com/openai/mle-bench/blob/636c7d218492973710dd7069ab176800fe87fb10/mlebench/competitions/plant-pathology-2020-fgvc7/description.md"
+      ]
+    },
+    "292": {
+      "entry": "Toledo and colleagues, NeurIPS 2025. Separate experiments on a smaller set of contests show how practice scores can mislead selection. The cause of the apple entry’s change is unknown.",
+      "urls": [
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/328b81881da145412f2bc56c998dfb6a-Abstract-Conference.html"
+      ]
+    },
+    "293": {
+      "entry": "Shallue and Vanderburg, The Astronomical Journal, January 30, 2018. First posted December 2017. Section 6 and Table 4 give the counts, rank and score of 0.916. The measured period was 14.64558 days.",
+      "urls": [
+        "https://doi.org/10.3847/1538-3881/aa9e09",
+        "https://arxiv.org/abs/1712.05044"
+      ]
+    },
+    "294": {
+      "entry": "MacDonald, Shakespeare and Ragozzine, The Astronomical Journal, August 20, 2021. Table 1 reports a period of 14.651 days from the same Kepler data. Both teams’ values round to 14.65 days. Their finer estimates differ.",
+      "urls": [
+        "https://doi.org/10.3847/1538-3881/ac12d5",
+        "https://arxiv.org/abs/2107.05597"
+      ]
+    },
+    "295": {
+      "entry": "Weisserman, Becker and Vanderburg, The Astronomical Journal, February 7, 2023. Sections 2.1–2.3 compare mass estimates with and without Kepler-80 g and with different orbital assumptions. Vanderburg also coauthored the discovery.",
+      "urls": [
+        "https://doi.org/10.3847/1538-3881/acac80",
+        "https://arxiv.org/abs/2212.08695"
+      ]
+    },
+    "296": {
+      "entry": "Dan Elton, Metascience Observatory, December 10, 2026. The author describes a November exchange with the journal and an earlier public concern. Pattern matching finds sequences. AI checks whether the authors disclosed a legitimate use such as a simulation. Investigator’s report and methods.",
+      "urls": [
+        "https://moreisdifferent.blog/p/detecting-random-number-generator",
+        "https://metascienceobservatory.org/docs/rng-false-positive-control"
+      ]
+    },
+    "297": {
+      "entry": "Lin and Tan, March 19, 2026, Table 1, now retracted. Checking the archived table on December 29 against the Observatory’s expanded reconstruction matched five of twelve columns. It uses two runs from seed 42, an inferred country list and a gap in one sequence.",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13044050/",
+        "https://github.com/Metascience-Observatory-Reproductions/Front-Nucl-Med-2026-PMC13044050-10.3389--fnume.2026.1784215-tare-study-characteristics"
+      ]
+    },
+    "298": {
+      "entry": "Frontiers in Nuclear Medicine, December 11, 2026. The notice explains the editors’ loss of confidence in the data. It reaches no conclusion about intent.",
+      "urls": [
+        "https://doi.org/10.3389/fnume.2026.2083326"
+      ]
+    },
+    "299": {
+      "entry": "Bao and colleagues, Cancer Discovery, February 2025, Figure 2F. The investigator’s December 29 correction withdraws the December 27 claim about that image. The paper remains in print.",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11803397/",
+        "https://x.com/intrinsicvalyou/status/2137965956508815764"
+      ]
+    },
+    "300": {
+      "entry": "Science Audit, December 31, 2026. Replies through 7:09 a.m. Pacific, one count per paper. The separate 48-journal sample covers open-access papers with data files, 2018–2026. Project counts.",
+      "urls": [
+        "https://scienceaudit.ai/"
+      ]
+    },
+    "301": {
+      "entry": "Bik and colleagues, Molecular and Cellular Biology, 2018. Peer-reviewed study of image duplication in papers published from 2009 to 2016. The US Office of Research Integrity distinguishes misconduct from honest mistakes.",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/30037982/",
+        "https://ori.hhs.gov/definition-research-misconduct"
+      ]
+    },
+    "302": {
+      "entry": "Blacklight Science’s analysis of Wang and colleagues. David Baker, University of Washington, December 12, 14 and 17, 2026. The internal review identified four papers including the original.",
+      "urls": [
+        "https://blacklight.science/posts/papers-report-rng-data/recipes/PMC13412984/",
+        "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/"
+      ]
+    },
+    "303": {
+      "entry": "Blacklight Science, list released December 10, 2026. December 29 copy, 500 distinct papers. The note for the 2018 study on regret and risk explains the slider. Count later journal notices and investigator withdrawals separately.",
+      "urls": [
+        "https://blacklight.science/posts/papers-report-rng-data/",
+        "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+        "https://doi.org/10.1038/s41598-018-30680-7"
+      ]
+    },
+    "304": {
+      "entry": "Fang Wu, December 24, 2026 at 11:01 p.m. in New York, December 25 in UTC. His report concerns the team’s Proteo-R2 training examples. The date of the underlying incident is unknown.",
+      "urls": [
+        "https://x.com/WUFang40615703/status/2136311263143874671",
+        "https://teapawt.org/WUFang40615703"
+      ]
+    },
+    "305": {
+      "entry": "Sholto Douglas, personal response on December 25. The Next Web, December 26, could not verify the incident independently. No public transcript establishing the cause was located by December 31.",
+      "urls": [
+        "https://x.com/_sholtodouglas/status/2136543791209455758",
+        "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu"
+      ]
+    },
+    "306": {
+      "entry": "METR, December 22. External technical assessment with access to internal records. The summary describes the risk flag. Page 54 recounts the separate incident earlier in 2026. Parts of the timeline were withheld.",
+      "urls": [
+        "https://metr.org/anthropic-control-assessment-dec-2026.pdf#page=54"
+      ]
+    },
+    "307": {
+      "entry": "Willmer and Stone, Nature, 1997, on ant guards and seed production. Nicklen and Wagner, Oecologia, 2006, on ant visits at different stages of flowering. Both are peer-reviewed field studies.",
+      "urls": [
+        "https://doi.org/10.1038/40610",
+        "https://pubmed.ncbi.nlm.nih.gov/16450177/"
+      ]
+    },
+    "308": {
+      "entry": "Anthropic, December 18. Sam McCandlish on June’s undisclosed intervention, later notification and the separate policy for language model research. The December 21 report on Opus 5.6 and Sonnet 5.6 distinguishes announced blocks (p. 14) from unintended caution (p. 102). The September 17 program notice sets out the retention terms.",
+      "urls": [
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+        "https://www.anthropic.com/news/life-sciences-verification-program"
+      ]
+    },
+    "309": {
+      "entry": "Zheng and colleagues, peer-reviewed Findings of EMNLP, November 2025. Participants rated prepared responses to eight scenarios each. Table 7 gives the seven-point questions. Table 13 estimates the change in willingness to return and frustration relative to a full answer. The study measured intentions.",
+      "urls": [
+        "https://aclanthology.org/2025.findings-emnlp.630.pdf#page=27"
+      ]
+    },
+    "310": {
+      "entry": "Pew Research Center, December 9. U.S. survey, October 12–18. Two questions on personal control and government regulation. The totals do not tell us how many people chose both answers.",
+      "urls": [
+        "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/"
+      ]
+    },
+    "311": {
+      "entry": "Tim Sweeney on Anthropic’s pretraining policy, reported by TechCrunch on December 19. His objection concerns competition. It predates Wu’s post.",
+      "urls": [
+        "https://x.com/TimSweeneyEpic/status/2134307728604484042",
+        "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+      ]
+    },
+    "312": {
+      "entry": "EY and Oxford Economics, December 3. July 17–August 19 survey across 25 countries, 1,606 executives and 148 government officials. Only 6% reported all three controls for most or all agents. The groups may differ in other ways, including experience with AI. These are self-reported results.",
+      "urls": [
+        "https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth"
+      ]
+    },
+    "313": {
+      "entry": "IBM and Oxford Economics, June 17. February–April survey of senior executives in 16 countries. They rated the difficulty of switching, without attributing it to any particular policy.",
+      "urls": [
+        "https://newsroom.ibm.com/2026-06-17-ibm-study-limited-control-and-rising-dependencies-leave-enterprises-exposed-in-the-age-of-ai"
+      ]
+    },
+    "314": {
+      "entry": "inclusionAI, RefineICL-2 license and revision history. December 22 in Beijing, December 21 in New York. The restriction names Anthropic and its affiliates. See the exceptions for independent users.",
+      "urls": [
+        "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE",
+        "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/commits/main/LICENSE"
+      ]
+    },
+    "315": {
+      "entry": "TechNode, December 28, on Ant Group’s restriction. The separate peer-reviewed ICML 2025 paper examines how licenses affect the reuse of AI models.",
+      "urls": [
+        "https://technode.com/2026/12/28/ant-group-bars-anthropic-from-using-its-ai-model-as-chinese-platforms-restrict-claude/",
+        "https://proceedings.mlr.press/v267/duan25d.html"
+      ]
+    },
+    "316": {
+      "entry": "Peer-reviewed listening experiment, 2025. The percentage describes judgments on cloned clips. It measures recognition under test conditions.",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11958761/"
+      ]
+    },
+    "317": {
+      "entry": "Speechify developer record, September 23. U.S. Joint Economic Committee minority staff report and Axios coverage, December 17. The change preceded the congressional account of it.",
+      "urls": [
+        "https://docs.speechify.ai/build/changelog/2026/9/23",
+        "https://www.jec.senate.gov/posts_dem/sounding-the-alarm-speechifys-new-safeguards-against-ai-voice-cloning-scams-following-congressional-inquiry/",
+        "https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe"
+      ]
+    },
+    "318": {
+      "entry": "Independent preprint on repeated computer tasks. The researchers studied why results can vary between runs. Their experiments address reliability, independently of the October Haiku comparison.",
+      "urls": [
+        "https://arxiv.org/abs/2604.17849"
+      ]
+    },
+    "319": {
+      "entry": "Management Science study of demand for freelance assignments. The working paper reports the same investigation. The comparison covers the year after image generators arrived.",
+      "urls": [
+        "https://doi.org/10.1287/mnsc.2024.05420",
+        "https://www.econstor.eu/bitstream/10419/305518/1/cesifo1_wp11276.pdf"
+      ]
+    },
+    "320": {
+      "entry": "U.S. Census Bureau, Business Trends and Outlook Survey. The national workbook lists observation windows separately from scheduled publication dates. See [172] for the wording in use since October 19.",
+      "urls": [
+        "https://www.census.gov/hfp/btos/downloads/National.xlsx"
+      ]
+    },
+    "133": {
+      "entry": "Statcounter Global Stats, CC BY-SA 3.0. Worldwide, all platforms. Nov 30–Dec 2, retrieved Dec 31. Estimated referrals per 10,000 from search, social media and chatbots combined. Rounded shares, subject to revision for 45 days.",
+      "urls": [
+        "https://gs.statcounter.com/search-vs-social-vs-ai-chatbot-market-share",
+        "https://gs.statcounter.com/ai-chatbot-market-share"
+      ]
+    }
+  },
+  "coverage": [
+    {
+      "article": "Welcome to the AI jungle",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "October in brief",
+      "panel": "math-catalogue",
+      "panels": [
+        "math-catalogue"
+      ]
+    },
+    {
+      "article": "November in brief",
+      "panel": "taxi-fleet",
+      "panels": [
+        "taxi-fleet"
+      ]
+    },
+    {
+      "article": "December in brief",
+      "panel": "forecast-race",
+      "panels": [
+        "forecast-race"
+      ]
+    },
+    {
+      "article": "The quarterly census",
+      "panel": "census",
+      "panels": [
+        "census"
+      ]
+    },
+    {
+      "article": "The December readings",
+      "panel": "winter-use",
+      "panels": [
+        "winter-use",
+        "river"
+      ]
+    },
+    {
+      "article": "A reader without a click",
+      "panel": "readers",
+      "panels": [
+        "readers"
+      ]
+    },
+    {
+      "article": "China’s open models travel",
+      "panel": "open-models",
+      "panels": [
+        "open-models"
+      ]
+    },
+    {
+      "article": "Adoption spreads",
+      "panel": "adoption",
+      "panels": [
+        "adoption"
+      ]
+    },
+    {
+      "article": "Work under pressure",
+      "panel": "employment",
+      "panels": [
+        "employment"
+      ]
+    },
+    {
+      "article": "A demanding proving ground",
+      "panel": "capability",
+      "panels": [
+        "capability"
+      ]
+    },
+    {
+      "article": "The feeding bill",
+      "panel": "prices",
+      "panels": [
+        "prices"
+      ]
+    },
+    {
+      "article": "Neighboring habitats",
+      "panel": "adjacent-search",
+      "panels": [
+        "adjacent-search",
+        "clicks",
+        "adjacent-software"
+      ]
+    },
+    {
+      "article": "The metabolic bill",
+      "panel": "energy",
+      "panels": [
+        "energy"
+      ]
+    },
+    {
+      "article": "The Ledgerfinch",
+      "panel": "haiku",
+      "panels": [
+        "haiku"
+      ]
+    },
+    {
+      "article": "The Relay Octopus",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "The Proofweaver",
+      "panel": "math-catalogue",
+      "panels": [
+        "math-catalogue"
+      ]
+    },
+    {
+      "article": "Why this is an evolutionary story",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "Common dynamics / 1",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "Common dynamics / 2",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "Where the analogy earns its keep",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "October 6",
+      "panel": "math-catalogue",
+      "panels": [
+        "math-catalogue"
+      ]
+    },
+    {
+      "article": "October 7",
+      "panel": "haiku",
+      "panels": [
+        "haiku"
+      ]
+    },
+    {
+      "article": "October 8-13",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "Beyond the Glasshouse",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "October 14-16",
+      "panel": "funding",
+      "panels": [
+        "funding"
+      ]
+    },
+    {
+      "article": "October 22 / design",
+      "panel": "agent-design",
+      "panels": [
+        "agent-design"
+      ]
+    },
+    {
+      "article": "October 25-26",
+      "panel": "prices",
+      "panels": [
+        "prices"
+      ]
+    },
+    {
+      "article": "Mathematics after the rain",
+      "panel": "math-catalogue",
+      "panels": [
+        "math-catalogue"
+      ]
+    },
+    {
+      "article": "A proof takes flight in Shanghai",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "Riemann and the rush of proofs",
+      "panel": "proof-checks",
+      "panels": [
+        "proof-checks"
+      ]
+    },
+    {
+      "article": "After mathematics",
+      "panel": "genetic-atlas",
+      "panels": [
+        "genetic-atlas"
+      ]
+    },
+    {
+      "article": "A local ear",
+      "panel": "local-voice",
+      "panels": [
+        "local-voice"
+      ]
+    },
+    {
+      "article": "Who holds the key?",
+      "panel": "music-flow",
+      "panels": [
+        "music-flow"
+      ]
+    },
+    {
+      "article": "A flock on the payroll",
+      "panel": "flock",
+      "panels": [
+        "flock"
+      ]
+    },
+    {
+      "article": "The errand that grew a detour",
+      "panel": "detour",
+      "panels": [
+        "detour"
+      ]
+    },
+    {
+      "article": "October 21",
+      "panel": "learning",
+      "panels": [
+        "learning"
+      ]
+    },
+    {
+      "article": "The borrowed metabolism",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "Keeping claws in reserve",
+      "panel": "learning",
+      "panels": [
+        "learning"
+      ]
+    },
+    {
+      "article": "What did the pupil keep?",
+      "panel": "school",
+      "panels": [
+        "school"
+      ]
+    },
+    {
+      "article": "The shrinking habitat",
+      "panel": "employment",
+      "panels": [
+        "employment"
+      ]
+    },
+    {
+      "article": "China’s taxis take root",
+      "panel": "taxi-fleet",
+      "panels": [
+        "taxi-fleet"
+      ]
+    },
+    {
+      "article": "A partnership worth keeping",
+      "panel": "workplace-gains",
+      "panels": [
+        "workplace-gains"
+      ]
+    },
+    {
+      "article": "The employment field notebook",
+      "panel": "employment",
+      "panels": [
+        "employment"
+      ]
+    },
+    {
+      "article": "October 21 / employment",
+      "panel": "employment",
+      "panels": [
+        "employment"
+      ]
+    },
+    {
+      "article": "October 22 / employment",
+      "panel": "barclays",
+      "panels": [
+        "barclays"
+      ]
+    },
+    {
+      "article": "October 26 / research",
+      "panel": "task-expansion",
+      "panels": [
+        "task-expansion"
+      ]
+    },
+    {
+      "article": "The adoption gradient",
+      "panel": "human-frequency",
+      "panels": [
+        "human-frequency",
+        "human-barriers",
+        "human-benefits",
+        "adoption-responses"
+      ]
+    },
+    {
+      "article": "The conversation next door",
+      "panel": "conversation",
+      "panels": [
+        "conversation"
+      ]
+    },
+    {
+      "article": "Fork it: the right for purists to branch",
+      "panel": "linux-assistance",
+      "panels": [
+        "linux-assistance"
+      ]
+    },
+    {
+      "article": "October 22",
+      "panel": "adoption",
+      "panels": [
+        "adoption"
+      ]
+    },
+    {
+      "article": "What keeps the creatures coming?",
+      "panel": "workplace-gains",
+      "panels": [
+        "workplace-gains"
+      ]
+    },
+    {
+      "article": "When the feeding grounds fill",
+      "panel": "energy",
+      "panels": [
+        "energy"
+      ]
+    },
+    {
+      "article": "Three seasons ahead",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "The Habitat Engineers",
+      "panel": "funding",
+      "panels": [
+        "funding"
+      ]
+    },
+    {
+      "article": "Who gets the current?",
+      "panel": "power-supply",
+      "panels": [
+        "power-supply"
+      ]
+    },
+    {
+      "article": "Who gets through the gate?",
+      "panel": "access",
+      "panels": [
+        "access"
+      ]
+    },
+    {
+      "article": "The second water bill",
+      "panel": "water",
+      "panels": [
+        "water"
+      ]
+    },
+    {
+      "article": "The human cast",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "From puzzles to worlds",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "What keeps the jungle growing",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "Paths into the wider world",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "The Naturalist Was Wrong",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "Expectations under pressure",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "The wall grew doors",
+      "panel": "agent-teams",
+      "panels": [
+        "agent-teams"
+      ]
+    },
+    {
+      "article": "When the measuring stick moves",
+      "panel": "research-automation",
+      "panels": [
+        "research-automation"
+      ]
+    },
+    {
+      "article": "New tricks and unexpected turns",
+      "panel": "haiku",
+      "panels": [
+        "haiku"
+      ]
+    },
+    {
+      "article": "The Price of Feathers",
+      "panel": "prices",
+      "panels": [
+        "prices"
+      ]
+    },
+    {
+      "article": "The speciation hearing",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "Could it survive a change of weather?",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "The mimicry watch",
+      "panel": "pushback",
+      "panels": [
+        "pushback"
+      ]
+    },
+    {
+      "article": "Letters from the Undergrowth",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "Who saw the storm coming?",
+      "panel": "forecast-race",
+      "panels": [
+        "forecast-race"
+      ]
+    },
+    {
+      "article": "Predictions in sealed envelopes",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "The three sealed envelopes",
+      "panel": null,
+      "panels": []
+    },
+    {
+      "article": "The next season",
+      "panel": "forecast-register",
+      "panels": [
+        "forecast-register"
+      ]
+    },
+    {
+      "article": "The naturalist's scorecard",
+      "panel": "forecast-scorecard",
+      "panels": [
+        "forecast-scorecard"
+      ]
+    }
+  ],
+  "website": {
+    "home": {
+      "Mathematics after the rain": "math-catalogue",
+      "Who raises the next generation?": "learning",
+      "A crowded watering hole": "adoption",
+      "New tricks & unexpected turns": "haiku",
+      "The price of feathers": "prices",
+      "The habitat engineers": "funding"
+    },
+    "statistics": {
+      "Take the census.": "census",
+      "Adoption spreads": "adoption",
+      "Work under pressure": "employment",
+      "A demanding test": "capability",
+      "What the text costs": "prices",
+      "An appetite for electricity": "energy"
+    }
+  },
+  "adoption_snapshot": "human-adoption-2026-12-21.json",
+  "adjacent_snapshot": "adjacent-ecosystems-2026-10-30-r2.json",
+  "additional_snapshots": [
+    "snapshot-2026-12-19.json",
+    "adjacent-ecosystems-2026-12-19.json",
+    "field-readings-2026-12-21.json",
+    "model-access-2026-12-22.json",
+    "model-access-2026-12-29.json",
+    "model-access-2026-12-31.json"
+  ]
+}

@@ -9,7 +9,7 @@ DATA=json.loads((ROOT/DATA_URL.lstrip('/')).read_text())
 
 def render_chart(kind):
     latest=kind in ('human_frequency','human_reach')
-    date='2026-12-21' if latest else '2026-10-30'
+    date='2026-12-30' if kind=='human_reach' else '2026-12-21' if latest else '2026-10-30'
     url=DATA_URL.replace('2026-10-30',date)
     data=json.loads((ROOT/url.lstrip('/')).read_text()) if latest else DATA
     d=data['charts'][kind];paired=len(d['periods'])==2
@@ -26,7 +26,7 @@ def render_chart(kind):
         out.append('</div>')
     out.append('</div>')
     out.append(f'<p class="human-comparison"><strong>Comparison:</strong> {escape(d["comparison"])}</p><p class="human-note">{escape(d["limits"])}</p>')
-    out.append('<p class="human-note"><strong>'+('Source dates' if kind=='human_reach' else 'Published')+':</strong> '+escape('; '.join(d['publication_dates']))+'. <strong>Reviewed:</strong> '+('December 21' if latest else 'October 30')+', 2026.</p>')
+    out.append('<p class="human-note"><strong>'+('Source dates' if kind=='human_reach' else 'Published')+':</strong> '+escape('; '.join(d['publication_dates']))+'. <strong>Reviewed:</strong> '+('December 30' if kind=='human_reach' else 'December 21' if latest else 'October 30')+', 2026.</p>')
     out.append('<p class="human-sources">'+ ' · '.join(f'<a href="{escape(data["sources"][str(n)]["url"],quote=True)}">{escape(data["sources"][str(n)]["title"])}</a>' for n in d['refs'])+'</p>')
     out.append('<details class="human-data"><summary>Data, definitions and downloads</summary><div class="human-table-scroll" tabindex="0" role="region" aria-label="Chart data table"><table><caption>'+escape(d['population'])+'</caption><thead><tr><th scope="col">Measure</th>'+''.join('<th scope="col">'+escape(v)+'</th>' for v in d['periods'])+('<th scope="col">Change (percentage points)</th>' if paired else '')+'</tr></thead><tbody>')
     for row in d['rows']:

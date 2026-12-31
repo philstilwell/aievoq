@@ -1,0 +1,4 @@
+stage,preprint_submitted,journal_publication,authors,finding,evidence,journal,preprint,stars_searched,new_signals,score_above_0_5,score_above_0_8,kepler_80g_rank,kepler_80g_score
+Discovery,2017-12-13,2018-01-30,Shallue and Vanderburg,An AI ranks a faint dip fourth.,14.64558 days per orbit,https://doi.org/10.3847/1538-3881/aa9e09,https://arxiv.org/abs/1712.05044,670,513,30,9,4,0.916
+Verification,2021-07-12,2021-08-20,"MacDonald, Shakespeare and Ragozzine",Another team checks the orbit.,14.651 days per orbit from a six-planet fit to the same observations,https://doi.org/10.3847/1538-3881/ac12d5,https://arxiv.org/abs/2107.05597,,,,,,
+Propagation,2022-12-16,2023-02-07,"Weisserman, Becker and Vanderburg",Astronomers weigh the neighbors.,Comparison with and without g uses its original transit epoch and period. One author also coauthored the discovery.,https://doi.org/10.3847/1538-3881/acac80,https://arxiv.org/abs/2212.08695,,,,,,

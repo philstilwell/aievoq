@@ -7,7 +7,7 @@ if (horizon) {
       card.hidden = Boolean(horizon.value && card.dataset.horizon !== horizon.value);
       if (!card.hidden) shown += 1;
     }
-    document.querySelector('#forecast-filter-status').textContent = `${shown} draft forecasts`;
+    document.querySelector('#forecast-filter-status').textContent = `${shown} forecasts`;
   };
   document.querySelector('.forecast-filter').hidden = false;
   horizon.addEventListener('change', update);

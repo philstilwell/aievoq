@@ -1,0 +1,11 @@
+model,apex_partial_credit,apex_changed_partial_credit,toolathlon_original_pct,toolathlon_changed_pct,report,table,published,retrieved
+GPT-5.6-Sol,85.5,80.6,34.0,29.7,https://arxiv.org/abs/2610.21624v2,1,2026-10-23,2026-12-30
+Claude Opus 5,81.0,68.2,32.0,28.3,https://arxiv.org/abs/2610.21624v2,1,2026-10-23,2026-12-30
+DeepSeek-V4-Pro,84.0,80.3,32.0,24.1,https://arxiv.org/abs/2610.21624v2,1,2026-10-23,2026-12-30
+DeepSeek-V4-Flash,88.0,47.0,28.0,21.4,https://arxiv.org/abs/2610.21624v2,1,2026-10-23,2026-12-30
+Kimi-K3,40.0,39.0,32.0,23.0,https://arxiv.org/abs/2610.21624v2,1,2026-10-23,2026-12-30
+Kimi-K2.6,68.0,58.4,24.0,16.4,https://arxiv.org/abs/2610.21624v2,1,2026-10-23,2026-12-30
+Hunyuan-3-High,64.0,54.1,16.0,8.3,https://arxiv.org/abs/2610.21624v2,1,2026-10-23,2026-12-30
+Qwen3.8-Max,64.0,36.4,12.0,7.1,https://arxiv.org/abs/2610.21624v2,1,2026-10-23,2026-12-30
+GLM-5.2,72.0,52.3,16.0,7.1,https://arxiv.org/abs/2610.21624v2,1,2026-10-23,2026-12-30
+GLM-5.1,56.0,33.3,24.0,18.7,https://arxiv.org/abs/2610.21624v2,1,2026-10-23,2026-12-30

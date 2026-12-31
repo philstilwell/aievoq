@@ -1,18 +1,18 @@
 {
-  "version": "0.41",
-  "reviewed_on": "2026-12-22",
+  "version": "0.72",
+  "reviewed_on": "2026-12-31",
   "release_target": "2026-12-31",
-  "design_updated_on": "2026-12-22",
-  "source_sha256": "aae8b9ea3e3ef28bfd1fe6d9c497d991669ca2fae4a1ddc7ab6096f4f8b85ca7",
-  "source_sections": 130,
-  "editorial_articles": 77,
-  "article_pages": 79,
-  "concept_panels": 77,
-  "statistic_panels": 59,
-  "source_count": 268,
-  "source_sections_count": 51,
-  "plate_placements": 54,
-  "figure_placements": 25,
+  "design_updated_on": "2026-12-31",
+  "source_sha256": "68f64dc31cb64f28bfb8d88bf34d9ecf49379c78e4b641191e21bdc08fee5beb",
+  "source_sections": 139,
+  "editorial_articles": 79,
+  "article_pages": 81,
+  "concept_panels": 79,
+  "statistic_panels": 58,
+  "source_count": 334,
+  "source_sections_count": 58,
+  "plate_placements": 63,
+  "figure_placements": 31,
   "pages": [
     {
       "source_index": 1,
@@ -48,61 +48,7 @@
       "source_index": 10,
       "title": "The quarterly census",
       "path": "/issues/2026-q4/the-quarterly-census/",
-      "category": "By the numbers"
-    },
-    {
-      "source_index": 66,
-      "title": "The December readings",
-      "path": "/issues/2026-q4/the-december-readings/",
-      "category": "By the numbers"
-    },
-    {
-      "source_index": 78,
-      "title": "A reader without a click",
-      "path": "/issues/2026-q4/a-reader-without-a-click/",
-      "category": "By the numbers"
-    },
-    {
-      "source_index": 68,
-      "title": "China’s open models travel",
-      "path": "/issues/2026-q4/chinas-open-models-travel/",
-      "category": "By the numbers"
-    },
-    {
-      "source_index": 11,
-      "title": "Adoption spreads",
-      "path": "/issues/2026-q4/adoption-spreads/",
-      "category": "By the numbers"
-    },
-    {
-      "source_index": 12,
-      "title": "Work under pressure",
-      "path": "/issues/2026-q4/work-under-pressure/",
-      "category": "By the numbers"
-    },
-    {
-      "source_index": 13,
-      "title": "A demanding proving ground",
-      "path": "/issues/2026-q4/a-demanding-proving-ground/",
-      "category": "By the numbers"
-    },
-    {
-      "source_index": 14,
-      "title": "The feeding bill",
-      "path": "/issues/2026-q4/the-feeding-bill/",
-      "category": "By the numbers"
-    },
-    {
-      "source_index": 15,
-      "title": "Neighboring habitats",
-      "path": "/issues/2026-q4/neighboring-habitats/",
-      "category": "By the numbers"
-    },
-    {
-      "source_index": 16,
-      "title": "The metabolic bill",
-      "path": "/issues/2026-q4/the-metabolic-bill/",
-      "category": "By the numbers"
+      "category": "Quarter in brief"
     },
     {
       "source_index": 7,
@@ -123,63 +69,15 @@
       "category": "Field guide"
     },
     {
-      "source_index": 3,
-      "title": "Why this is an evolutionary story",
-      "path": "/issues/2026-q4/why-this-is-an-evolutionary-story/",
-      "category": "Field guide"
-    },
-    {
-      "source_index": 4,
-      "title": "Common dynamics / 1",
-      "path": "/issues/2026-q4/common-dynamics-1/",
-      "category": "Field guide"
-    },
-    {
-      "source_index": 5,
-      "title": "Common dynamics / 2",
-      "path": "/issues/2026-q4/common-dynamics-2/",
-      "category": "Field guide"
-    },
-    {
-      "source_index": 6,
-      "title": "Where the analogy earns its keep",
-      "path": "/issues/2026-q4/where-the-analogy-earns-its-keep/",
-      "category": "Field guide"
-    },
-    {
       "source_index": 18,
       "title": "October 6",
       "path": "/issues/2026-q4/october-6/",
       "category": "Discovery & tools"
     },
     {
-      "source_index": 19,
-      "title": "October 7",
-      "path": "/issues/2026-q4/october-7/",
-      "category": "Discovery & tools"
-    },
-    {
-      "source_index": 20,
-      "title": "October 8-13",
-      "path": "/issues/2026-q4/october-8-13/",
-      "category": "Discovery & tools"
-    },
-    {
-      "source_index": 21,
-      "title": "Beyond the Glasshouse",
-      "path": "/issues/2026-q4/beyond-the-glasshouse/",
-      "category": "Discovery & tools"
-    },
-    {
       "source_index": 22,
       "title": "October 14-16",
       "path": "/issues/2026-q4/october-14-16/",
-      "category": "Discovery & tools"
-    },
-    {
-      "source_index": 31,
-      "title": "October 22 / design",
-      "path": "/issues/2026-q4/october-22-design/",
       "category": "Discovery & tools"
     },
     {
@@ -213,6 +111,36 @@
       "category": "Discovery & tools"
     },
     {
+      "source_index": 80,
+      "title": "The immune system of science",
+      "path": "/issues/2026-q4/the-immune-system-of-science/",
+      "category": "Discovery & tools"
+    },
+    {
+      "source_index": 19,
+      "title": "October 7",
+      "path": "/issues/2026-q4/october-7/",
+      "category": "Discovery & tools"
+    },
+    {
+      "source_index": 20,
+      "title": "October 8-13",
+      "path": "/issues/2026-q4/october-8-13/",
+      "category": "Discovery & tools"
+    },
+    {
+      "source_index": 21,
+      "title": "Beyond the glasshouse",
+      "path": "/issues/2026-q4/beyond-the-glasshouse/",
+      "category": "Discovery & tools"
+    },
+    {
+      "source_index": 31,
+      "title": "October 22 / design",
+      "path": "/issues/2026-q4/october-22-design/",
+      "category": "Discovery & tools"
+    },
+    {
       "source_index": 72,
       "title": "A local ear",
       "path": "/issues/2026-q4/a-local-ear/",
@@ -235,6 +163,60 @@
       "title": "The errand that grew a detour",
       "path": "/issues/2026-q4/the-errand-that-grew-a-detour/",
       "category": "Discovery & tools"
+    },
+    {
+      "source_index": 66,
+      "title": "The December readings",
+      "path": "/issues/2026-q4/the-december-readings/",
+      "category": "By the numbers"
+    },
+    {
+      "source_index": 78,
+      "title": "A reader without a click",
+      "path": "/issues/2026-q4/a-reader-without-a-click/",
+      "category": "By the numbers"
+    },
+    {
+      "source_index": 15,
+      "title": "Neighboring habitats",
+      "path": "/issues/2026-q4/neighboring-habitats/",
+      "category": "By the numbers"
+    },
+    {
+      "source_index": 68,
+      "title": "China’s open models travel",
+      "path": "/issues/2026-q4/chinas-open-models-travel/",
+      "category": "By the numbers"
+    },
+    {
+      "source_index": 11,
+      "title": "Adoption spreads",
+      "path": "/issues/2026-q4/adoption-spreads/",
+      "category": "By the numbers"
+    },
+    {
+      "source_index": 12,
+      "title": "Work under pressure",
+      "path": "/issues/2026-q4/work-under-pressure/",
+      "category": "By the numbers"
+    },
+    {
+      "source_index": 13,
+      "title": "Can one AI beat a flock?",
+      "path": "/issues/2026-q4/a-demanding-proving-ground/",
+      "category": "By the numbers"
+    },
+    {
+      "source_index": 14,
+      "title": "The feeding bill",
+      "path": "/issues/2026-q4/the-feeding-bill/",
+      "category": "By the numbers"
+    },
+    {
+      "source_index": 16,
+      "title": "The metabolic bill",
+      "path": "/issues/2026-q4/the-metabolic-bill/",
+      "category": "By the numbers"
     },
     {
       "source_index": 23,
@@ -261,6 +243,12 @@
       "category": "People & work"
     },
     {
+      "source_index": 39,
+      "title": "October 26 / research",
+      "path": "/issues/2026-q4/october-26-research/",
+      "category": "People & work"
+    },
+    {
       "source_index": 26,
       "title": "The shrinking habitat",
       "path": "/issues/2026-q4/the-shrinking-habitat/",
@@ -270,12 +258,6 @@
       "source_index": 71,
       "title": "China’s taxis take root",
       "path": "/issues/2026-q4/chinas-taxis-take-root/",
-      "category": "People & work"
-    },
-    {
-      "source_index": 27,
-      "title": "A partnership worth keeping",
-      "path": "/issues/2026-q4/a-partnership-worth-keeping/",
       "category": "People & work"
     },
     {
@@ -297,9 +279,9 @@
       "category": "People & work"
     },
     {
-      "source_index": 39,
-      "title": "October 26 / research",
-      "path": "/issues/2026-q4/october-26-research/",
+      "source_index": 27,
+      "title": "A partnership worth keeping",
+      "path": "/issues/2026-q4/a-partnership-worth-keeping/",
       "category": "People & work"
     },
     {
@@ -328,7 +310,7 @@
     },
     {
       "source_index": 33,
-      "title": "What keeps the creatures coming?",
+      "title": "What brings the flock back?",
       "path": "/issues/2026-q4/what-keeps-the-creatures-coming/",
       "category": "Demand & power"
     },
@@ -340,13 +322,13 @@
     },
     {
       "source_index": 37,
-      "title": "Three seasons ahead",
+      "title": "Three futures for AI demand",
       "path": "/issues/2026-q4/three-seasons-ahead/",
       "category": "Demand & power"
     },
     {
       "source_index": 41,
-      "title": "The Habitat Engineers",
+      "title": "The habitat engineers",
       "path": "/issues/2026-q4/the-habitat-engineers/",
       "category": "Demand & power"
     },
@@ -357,20 +339,26 @@
       "category": "Demand & power"
     },
     {
-      "source_index": 79,
-      "title": "Who gets through the gate?",
-      "path": "/issues/2026-q4/who-gets-through-the-gate/",
-      "category": "Demand & power"
-    },
-    {
       "source_index": 77,
       "title": "The second water bill",
       "path": "/issues/2026-q4/the-second-water-bill/",
       "category": "Demand & power"
     },
     {
+      "source_index": 79,
+      "title": "Who gets through the gate?",
+      "path": "/issues/2026-q4/who-gets-through-the-gate/",
+      "category": "Demand & power"
+    },
+    {
+      "source_index": 81,
+      "title": "When guards chase off the bees",
+      "path": "/issues/2026-q4/when-guards-chase-off-the-bees/",
+      "category": "Demand & power"
+    },
+    {
       "source_index": 55,
-      "title": "The human cast",
+      "title": "At the greenhouse gate",
       "path": "/issues/2026-q4/the-human-cast/",
       "category": "Demand & power"
     },
@@ -382,25 +370,49 @@
     },
     {
       "source_index": 57,
-      "title": "What keeps the jungle growing",
+      "title": "Sunlight and shelter",
       "path": "/issues/2026-q4/what-keeps-the-jungle-growing/",
       "category": "Demand & power"
     },
     {
       "source_index": 58,
-      "title": "Paths into the wider world",
+      "title": "Bridges and lifelines",
       "path": "/issues/2026-q4/paths-into-the-wider-world/",
       "category": "Demand & power"
     },
     {
+      "source_index": 3,
+      "title": "Why this is an evolutionary story",
+      "path": "/issues/2026-q4/why-this-is-an-evolutionary-story/",
+      "category": "Evolution & surprises"
+    },
+    {
+      "source_index": 4,
+      "title": "How AI traits spread",
+      "path": "/issues/2026-q4/common-dynamics-1/",
+      "category": "Evolution & surprises"
+    },
+    {
+      "source_index": 5,
+      "title": "How AI reshapes its habitat",
+      "path": "/issues/2026-q4/common-dynamics-2/",
+      "category": "Evolution & surprises"
+    },
+    {
+      "source_index": 6,
+      "title": "Where the analogy earns its keep",
+      "path": "/issues/2026-q4/where-the-analogy-earns-its-keep/",
+      "category": "Evolution & surprises"
+    },
+    {
       "source_index": 42,
-      "title": "The Naturalist Was Wrong",
+      "title": "The naturalist was wrong",
       "path": "/issues/2026-q4/the-naturalist-was-wrong/",
       "category": "Evolution & surprises"
     },
     {
       "source_index": 43,
-      "title": "Expectations under pressure",
+      "title": "October’s surprises",
       "path": "/issues/2026-q4/expectations-under-pressure/",
       "category": "Evolution & surprises"
     },
@@ -424,7 +436,7 @@
     },
     {
       "source_index": 49,
-      "title": "The Price of Feathers",
+      "title": "The price of feathers",
       "path": "/issues/2026-q4/the-price-of-feathers/",
       "category": "Evolution & surprises"
     },
@@ -448,7 +460,7 @@
     },
     {
       "source_index": 53,
-      "title": "Letters from the Undergrowth",
+      "title": "Letters from the undergrowth",
       "path": "/issues/2026-q4/letters-from-the-undergrowth/",
       "category": "Evolution & surprises"
     },
@@ -460,13 +472,13 @@
     },
     {
       "source_index": 46,
-      "title": "Predictions in sealed envelopes",
+      "title": "How to seal a prediction",
       "path": "/issues/2026-q4/predictions-in-sealed-envelopes/",
       "category": "Forecasts & evidence"
     },
     {
       "source_index": 47,
-      "title": "The three sealed envelopes",
+      "title": "Three forecasts from October",
       "path": "/issues/2026-q4/the-three-sealed-envelopes/",
       "category": "Forecasts & evidence"
     },

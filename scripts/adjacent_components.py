@@ -30,7 +30,7 @@ def render_adjacent_chart(kind):
     for r in d['rows']:
         for j,v in enumerate(r['values']):out.append(f'<tr><th scope="row">{e(r["label"])}</th><td>{e(r.get("periods",d["periods"])[j])}</td><td>{v:g}%</td></tr>')
     out.append('</tbody></table></div><p><strong>Update rule:</strong> '+e(d['cadence'])+'</p>')
-    out.append(f'<p><a download href="/statistics/data/2026-10-30/{kind}-2026-10-30-r2.csv">Download chart data (CSV)</a> · <a download href="{DATA_URL}">Snapshot with clarified definitions (r2)</a> · <a href="/assets/issue-01/{kind}.svg">Print chart</a></p><p>Revision r2 clarifies wording only; observations and values are unchanged.</p></details></figure>')
+    out.append(f'<p><a download href="/statistics/data/2026-10-30/{kind}-2026-10-30-r2.csv">Download chart data (CSV)</a> · <a download href="{DATA_URL}">October 30 definitions (r2)</a> · <a href="/assets/issue-01/{kind}.svg">Print chart</a></p><p>Revision r2 clarifies wording only; observations and values are unchanged.</p></details></figure>')
     return '\n'.join(out)
 
 def referral_definitions():
@@ -53,4 +53,4 @@ def financial_table():
             for label,value in zip(columns[1:],values):
                 out.append(f'<td role="cell"><span class="revenue-label" aria-hidden="true">{e(label)}</span><span>{value}</span></td>')
             out.append('</tr>')
-    return ''.join(out)+'</tbody></table></div><p><a download href="/statistics/data/2026-10-30/adjacent_revenue-2026-10-30.csv">Download revenue, dates and source links (CSV)</a></p>'
+    return ''.join(out)+'</tbody></table></div><p><a download href="/statistics/data/2026-10-30/adjacent_revenue-2026-10-30.csv">October 30 revenue, dates and sources (CSV)</a></p>'

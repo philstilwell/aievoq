@@ -9,7 +9,7 @@ out = root / "tmp" / "pages"
 if out.exists():
     raise SystemExit("Use a clean build directory. tmp/pages already exists.")
 
-subprocess.run([sys.executable, "scripts/check_webzine.py"], cwd=root, check=True)
+subprocess.run([sys.executable, "-B", "scripts/check_webzine.py"], cwd=root, check=True)
 paths = subprocess.check_output(
     ["git", "ls-files", "-z", "--", "assets", "issues", "statistics", "forecasts",
      "*.css", "*.js", "index.html", "404.html", "google*.html", "sitemap.xml", "robots.txt"],

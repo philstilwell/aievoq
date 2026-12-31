@@ -1,0 +1,5 @@
+response,reported_term,willingness_change,frustration_change,unit,reference,participants,ratings,publication_month,retrieved,source
+Flat refusal,Direct Refusal,-2.98,2.85,Estimated change in points on a 1 to 7 rating,Full answer,480,3840,2025-11,2026-12-29,https://aclanthology.org/2025.findings-emnlp.630.pdf#page=27
+Redirect the question,Redirection,-2.25,2.27,Estimated change in points on a 1 to 7 rating,Full answer,480,3840,2025-11,2026-12-29,https://aclanthology.org/2025.findings-emnlp.630.pdf#page=27
+Explain the refusal,Explanation-based Refusal,-2.19,2.31,Estimated change in points on a 1 to 7 rating,Full answer,480,3840,2025-11,2026-12-29,https://aclanthology.org/2025.findings-emnlp.630.pdf#page=27
+Answer the safe part,Partial Compliance,-1.21,1.11,Estimated change in points on a 1 to 7 rating,Full answer,480,3840,2025-11,2026-12-29,https://aclanthology.org/2025.findings-emnlp.630.pdf#page=27

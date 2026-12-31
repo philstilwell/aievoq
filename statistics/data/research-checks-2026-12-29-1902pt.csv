@@ -1,0 +1,5 @@
+series,measure,papers,denominator,percent,unit,observation_start,observation_end,as_of,retrieved_on,source,scope
+contact,Authors contacted,620,620,100.0,distinct papers,2026-12-15,2026-12-29,2026-12-29T19:02:00-08:00,2026-12-29,https://scienceaudit.ai/,Selected papers with reproducible concerns
+contact,Author replied,279,620,45.0,distinct papers,2026-12-15,2026-12-29,2026-12-29T19:02:00-08:00,2026-12-29,https://scienceaudit.ai/,Includes holding replies. Excludes automated replies.
+contact,Author acknowledged error,126,620,20.3,distinct papers,2026-12-15,2026-12-29,2026-12-29T19:02:00-08:00,2026-12-29,https://scienceaudit.ai/,"Subset of replies. Covers data files, figures and captions."
+file_sample,Second AI reproduced inconsistency,204,1458,14.0,distinct papers,2026-12-17,2026-12-18,2026-12-29,2026-12-29,https://scienceaudit.ai/,"Separate sample from 48 journals, 2018–2026. Only readable files."

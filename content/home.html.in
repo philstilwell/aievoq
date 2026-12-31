@@ -1,0 +1,28 @@
+<section class="feature" id="inside">
+<div class="opener"><div class="cap" id="issue-title">Q4 2026 &nbsp; / &nbsp; The struggle for a niche</div>
+<h1 id="page-title"><a href="/issues/2026-q4/october-6/">When mathematical papers <em>fall like rain</em></a></h1></div>
+<a class="plate" id="key-math-catalogue" aria-label="Read When mathematical papers fall like rain" href="/issues/2026-q4/october-6/"><img width="1500" height="500" fetchpriority="high" src="/assets/issue-01/mathematical-rain.webp" alt="A Proofweaver catches a shower of mathematical manuscripts."><span>PW-01 &nbsp; / &nbsp; The Proofweaver</span></a>
+<div class="pitch"><p>By October 27, OpenAI had listed {catalogue} AI-generated manuscripts. You have one morning. Which proof would you check first?</p>
+<div class="action"><a class="cta" href="/issues/2026-q4/october-6/">Read the story &nbsp; →</a><a class="link" href="/issues/2026-q4/#contents">Contents →</a></div></div>
+</section>
+<section class="census" id="front-reading" aria-label="Quarterly measures"><div class="top"><span class="mono" id="stats-title">The quarterly census</span><a class="link" href="/statistics/">All statistics →</a></div>
+<div class="cards">
+<a href="/issues/2026-q4/the-december-readings/#key-winter-use" id="key-adoption"><span class="num">{adoption}</span><p>of U.S. employer businesses reported using AI in the previous two weeks.</p><small>Nov 16–29 &nbsp;·&nbsp; U.S. Census Bureau ↗</small></a>
+<a href="/issues/2026-q4/work-under-pressure/#key-employment"><span class="num">{payroll}</span><p>Annual change in U.S. payrolls for ages 22–25 in jobs most exposed to AI.</p><small>November &nbsp;·&nbsp; ADP Research ↗</small></a>
+<a href="/issues/2026-q4/a-demanding-proving-ground/#key-capability"><span class="num">{solutions}</span><p>of 68 math problems solved by GPT-6.2 Astra with one $300 attempt each.</p><small>Dec 16 report &nbsp;·&nbsp; Epoch AI ↗</small></a>
+</div></section>
+<section class="block" id="approach"><div class="titleline"><h2 id="cast-title">Meet the <em>species</em></h2><a class="link" href="/issues/2026-q4/welcome-to-the-ai-jungle/" id="approach-title">How the analogy works →</a></div>
+<div class="cast">
+<a href="/issues/2026-q4/the-ledgerfinch/"><img width="1122" height="1402" src="/assets/ledgerfinch.webp" loading="lazy" alt="The Ledgerfinch sorting ivory tiles"><div><b>The Ledgerfinch ↗</b><p>A small model sorts the morning mail. What does a correct answer cost?</p></div></a>
+<a href="/issues/2026-q4/the-relay-octopus/"><img width="1122" height="1402" src="/assets/relay-octopus.webp" loading="lazy" alt="The Relay Octopus holding borrowed tools"><div><b>The Relay Octopus ↗</b><p>An assistant borrows tools. How much can it do when one goes missing?</p></div></a>
+<a href="/issues/2026-q4/the-proofweaver/"><img width="1122" height="1402" src="/assets/proofweaver.webp" loading="lazy" alt="The Proofweaver and its web"><div><b>The Proofweaver ↗</b><p>An AI proposes a proof. Can another mathematician build on it?</p></div></a>
+</div></section>
+<section class="block" id="field-notes"><div class="titleline"><h2 id="notes-title">Three months <em>in the field</em></h2><a class="link" href="/issues/2026-q4/#contents">Browse all {features} features and field notes →</a></div>
+<div class="months">
+<div><a href="/issues/2026-q4/october-22-design/"><img width="1500" height="500" loading="lazy" src="/assets/issue-01/elephant-goldfish.webp" alt="An elephant and a goldfish"><span class="by">October story &nbsp; / &nbsp; {oct} min</span><h3>The Elephant and the Goldfish</h3></a><a class="link" href="/issues/2026-q4/october-in-brief/">October in brief →</a></div>
+<div><a href="/issues/2026-q4/chinas-taxis-take-root/"><img width="1500" height="500" loading="lazy" src="/assets/issue-01/taxi-beetles.webp" alt="Two taxi beetles on a street map"><span class="by">November story &nbsp; / &nbsp; {nov} min</span><h3>Robotaxis in Guangzhou</h3></a><a class="link" href="/issues/2026-q4/november-in-brief/">November in brief →</a></div>
+<div><a href="/issues/2026-q4/who-saw-the-storm-coming/"><img width="1500" height="500" loading="lazy" src="/assets/issue-01/storm-watch.webp" alt="Humans and AI species looking for signs of a storm"><span class="by">December story &nbsp; / &nbsp; {dec} min</span><h3>Who saw the storm coming?</h3></a><a class="link" href="/issues/2026-q4/december-in-brief/">December in brief →</a></div>
+</div></section>
+<section class="block line"><a href="/issues/2026-q4/the-shrinking-habitat/"><span class="by">The shrinking habitat</span>One illustrator retires. Who notices the job that never opens? →</a><a href="/forecasts/#reader-ballot"><span class="by">The next season</span>Make eight predictions before you see the odds →</a></section>
+
+<nav class="afterword" aria-label="More from this issue"><a href="/issues/2026-q4/">Issue cover &amp; contents →</a><a href="/issues/2026-q4/neighboring-habitats/">Search &amp; software →</a><a href="/issues/2026-q4/the-immune-system-of-science/">The immune system of science →</a><a id="demand-title" href="/issues/2026-q4/october-22/">The growing appetite for AI →</a></nav>

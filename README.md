@@ -2,24 +2,35 @@
 
 The public website for **https://aievoq.com**: an illustrated quarterly exploring AI through an evolutionary-biology analogy, by Phil Stilwell.
 
+## December 29 comparisons
+
+The article pages and the PDF draw the adoption, payroll, mathematics and forecasting charts from the same records in `scripts/reading_charts.py`. The permanent statistics page includes the updated referral and revenue tables. The age selector switches between the two payroll series. In a new quarter, preserve each dated download, add the new observations and check for changes in the definitions before updating the series.
+
+The issue check calls `scripts/check_comparisons.py` to compare the published values, counts, dates and access labels with the article tables and source files. If the forecasting leader or score range changes, review the chart labels and axis together with the text before closing the issue.
+
 ## Website
 
 This is a static webzine with local artwork, full reading pages and a statistical census. Cloudflare Pages adds Web Analytics when serving the publication. The contents search runs in the browser. All articles and sources remain readable without JavaScript.
 
-The complete developing first issue is at `/issues/2026-q4/`. Draft 0.41 contains 77 articles and field notes, plus front matter and a guide to the evidence, 59 Key statistics panels, 268 numbered sources, all 31 illustrated scenes, the species and human casts, and 25 figure placements. The contents page supports full manuscript search and department filtering. Each reading page has a permanent URL and previous/next links; citations open the matching source entry. The homepage links to the full articles.
+The first issue is at `/issues/2026-q4/`. The issue contains 79 articles and field notes, plus front matter and a guide to the evidence, 58 Key statistics panels, 332 numbered sources, all 46 illustrated scenes, the species and human casts, and 32 figure placements. The forecasting download includes September 30 and both December 26 and 28 standings. The contents page supports full manuscript search and department filtering. Each reading page has a permanent URL and previous/next links; citations open the matching source entry. The homepage links to the full articles.
 
-The publication is web first. Q4 remains in progress, with selected evidence reviewed through December 22, 2026. Release is planned for December 31. The preserved manuscript and artwork support a possible later print edition. The working PDF remains in the editorial workspace.
+Q4 has one December 31 release in two formats. The reading pages and PDF use the same manuscript. The home and contents buttons point to the R2 archive. The issue record stores the exact file size and SHA-256 checksum. Verify the public PDF before deploying those links.
 
-The web edition reuses the three fictional species, all thirty-one illustrated scenes, eight public-figure caricatures and the approved cover. The website uses lightweight WebP copies; charts retain their original vector shapes and labels. The original report and full-resolution artwork are maintained separately. No new images were generated for the migration.
+The web edition reuses the three fictional species, all forty-six illustrated scenes, eight public-figure caricatures and the approved cover. The website uses lightweight WebP copies; charts retain their original vector shapes and labels. The original report and full-resolution artwork are maintained separately. No new images were generated for the migration.
 
 The design echoes the report with charcoal, cobalt, ivory, copper and amber; small capsule illustrations with 3px borders; softly rounded information panels; subtle shadows; and large unframed artwork with fading edges. Native HTML disclosure controls provide optional extra detail without JavaScript. The statistics page progressively adds SVG charts and two display controls; its tables and downloads remain available without JavaScript. System fonts avoid external font requests.
+
+The opening census has two routes. One leads to the mathematics story after the three portraits. The other leads to the detailed numbers. The department order in the edition file also controls the article navigation. Keep existing article addresses when changing the order.
+
+The eight questions in the edition file appear before the forecasts, both in the issue and on the register page. The comparison uses the probabilities in the dated register. Reader picks stay in the page and clear on reset. Check the questions against the full tests before closing. Q04 gives 55% to both weekly use at work and estimated savings rising above November 2026. Keep one verdict for the pair and the unrounded thresholds in the [dated method](forecasts/data/methodology-2026-12-30.md). Keep the three October trials separate.
 
 ## Content and artwork
 
 - `index.html`: webzine home, featured articles and publication status.
-- `issues/2026-q4/`: complete contents, 79 reading sections and the combined source ledger.
+- `issues/2026-q4/`: complete contents, 81 reading sections and the combined source ledger.
 - `field.css` and `field.js` add the amber and charcoal design, mobile navigation, table labels, source finder and return links.
-- `content/edition-v0.41.json` holds the short repeat comparisons, source contexts, species codes and reading routes shared by the web and print editions. `scripts/edition.py` renders these for the web.
+- `content/edition-v0.61.json` holds the short repeat comparisons, source contexts, species codes and reading routes shared by the web and print editions. `scripts/edition.py` renders these for the web.
+- Both editions use the 101 MLE-bench checkpoints and three Kepler-80 g papers in the December 28 files under `statistics/data/`. The shared reader in `scripts/field_evidence.py` checks the counts before drawing the charts. The web reader can move through the checkpoints by hour.
 - `webzine.css`, `webzine.js`: reading layouts, print stylesheet and optional contents search.
 - `content/`: exact versioned manuscript, statistics panels, figure captions and migration inventory.
 - `scripts/build_webzine.py`: dependency-free generator for the reading pages, source ledger, search index and sitemap.
@@ -34,6 +45,10 @@ The design echoes the report with charcoal, cobalt, ivory, copper and amber; sma
 
 The site introduces questions and features without assigning unsupported survival scores, confirming a speciation event, or presenting unfinished quarter-end reporting as final. Keep the imagined cast and conceptual comparisons distinct from documented claims.
 
+The immune system of science links the December field notes to the research integrity section of Statistics. Figure 41 pairs a repaired butterfly with a disguised specimen. It links to the selected full-size second version. Both charts use the December 29 tables in `statistics/data/`. The reply chart counts distinct papers. Its denominator switch selects either all contacted papers or only papers with replies. The separate file sample is independent of these figures.
+
+When guards chase off the bees follows the model access story. The ant and bee illustration opens the full-size original. Its chart compares willingness to return and frustration after four kinds of replies. The signed estimates in `statistics/data/chatbot-limits-2026-12-29.csv` use a full answer as the reference. The accompanying Pew survey measures attitudes toward regulation and personal control.
+
 ## Hosting
 
 Namecheap handles registration and renewal. Cloudflare manages DNS and serves [aievoq.com](https://aievoq.com/) through the Pages project [aievoq.pages.dev](https://aievoq.pages.dev/). Pages automatically builds the `main` branch of this repository. Both the main domain and `www` point to `aievoq.pages.dev` through Cloudflare. A permanent redirect sends www readers to the same path and query on the main HTTPS site. It leaves `/.well-known/` available for certificate checks.
@@ -46,7 +61,7 @@ Cloudflare Web Analytics is enabled under Pages → Metrics. The dashboard group
 
 Files in the R2 bucket `aievoq-archive` are publicly readable by their exact names at `archive.aievoq.com`. The archive has no public file listing. Keep workshop drafts in the editorial workspace.
 
-1. After approval, upload the final issue to `aievoq-archive`. For the December 31 release, use `2026-Q4.pdf` with `Content-Type: application/pdf` and `Content-Disposition: attachment; filename="AI-Evolution-Quarterly-2026-Q4.pdf"`. Check for an existing file first and preserve the original when issuing corrections.
+1. After the December 31 evidence review, upload the final issue to `aievoq-archive`. For the December 31 release, use `2026-Q4.pdf` with `Content-Type: application/pdf` and `Content-Disposition: attachment; filename="AI-Evolution-Quarterly-2026-Q4.pdf"`. Check for an existing file first and preserve the original when issuing corrections.
 2. Download `https://archive.aievoq.com/2026-Q4.pdf` without signing in. Match its SHA-256 checksum to the approved PDF and open the last page.
 3. Link directly to the verified file with a prominent **Download the issue (PDF)** button and the final size in MB. Place it beside **Read the issue** on the homepage (`index.html`) and **Start reading** on the issue contents page (`issue-actions` in `scripts/build_webzine.py`). Keep the PDF outside the Pages build.
 4. Regenerate the issue and check the web edition before pushing to `main`. After Cloudflare Pages deploys, test both downloads and both reading links on desktop and mobile.
@@ -169,3 +184,8 @@ The [opening essay](https://aievoq.com/issues/2026-q4/welcome-to-the-ai-jungle/)
 ## Draft 0.41 / December 22, 2026
 
 [Forecast Y04](https://aievoq.com/forecasts/#y04) asks whether a second generation will reach approved organizations while the first remains unavailable to the public. The [December register](forecasts/data/forecast-register-2026-12-22.json) adds one annual prediction to the six original October drafts. See the [test and examples](forecasts/data/methodology-2026-12-22.md) for the 30-day rule. Preserve both dated registers. The current edition file chooses the register for the site and the PDF.
+
+
+## Issue 01 production
+
+The December 26 preparation added evidence on changing advice in prolonged conversations, nurses’ authority to decline a tool, clicks from search answers, customer retention and changing task definitions. December 26 tournament data are a new dated file. The published forecasts require a separate dated record before the prediction windows begin. Preserve previous versions when recording the final observations.
