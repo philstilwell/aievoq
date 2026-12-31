@@ -41,13 +41,18 @@ function adoption(data,mode) {
 function employment(data,group) {
   const rows=data.employment,age=group==='young'?'Ages 22–25':'All ages';
   const s=chart('employment',300,`${age}: annual employment growth`,`${age}, June to September 2026. High exposure and least exposure groups. Values are in the table below; exposure is not proof of an AI-caused job loss.`);
-  const x=i=>75+i*208,y=v=>242-(v+5)*31;
+  const x=i=>93+i*202,y=v=>242-(v+5)*31;
   for(const v of [-4,-2,0,2]){line(s,60,y(v),722,y(v),{stroke:v===0?C.ink:C.grid});text(s,46,y(v)+4,`${v>0?'+':''}${v}%`,{'text-anchor':'end'});}
   for(const [key,color] of [[`${group}_high_yoy_pct`,C.copper],[`${group}_least_yoy_pct`,C.blue]]) {
     s.append(el('polyline',{points:rows.map((r,i)=>`${x(i)},${y(r[key])}`).join(' '),fill:'none',stroke:color,'stroke-width':2.5}));
-    rows.forEach((r,i)=>{dot(s,x(i),y(r[key]),color,`${r.month}: ${signed(r[key])}`);text(s,x(i),y(r[key])-12,signed(r[key]),{'text-anchor':'middle',fill:color,'font-weight':700,'font-size':16});});
+    rows.forEach((r,i)=>{
+      const other = key === `${group}_high_yoy_pct` ? `${group}_least_yoy_pct` : `${group}_high_yoy_pct`;
+      const labelY = y(r[key]) + (r[key] < r[other] ? 24 : -12);
+      dot(s,x(i),y(r[key]),color,`${r.month}: ${signed(r[key])}`);
+      text(s,x(i),labelY,signed(r[key]),{'text-anchor':'middle',fill:color,'font-weight':700,'font-size':16});
+    });
   }
-  ['June','July','August','September'].forEach((m,i)=>text(s,x(i),273,m,{'text-anchor':'middle'}));
+  ['June','July','August','September'].forEach((m,i)=>text(s,x(i),280,m,{'text-anchor':'middle'}));
 }
 function capability(data) {
   const rows=data.capability.filter(r=>r.score_pct>0);
