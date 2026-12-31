@@ -81,3 +81,24 @@ async function init(){
   } catch(err){const n=document.getElementById('chart-status');n.hidden=false;n.textContent='The charts could not load. The verified tables, source notes and data downloads below are still available.';}
 }
 init();
+
+// On the preview page, keep every department one tap away without hiding its heading.
+const departments = document.querySelector('#main > .section-jumps');
+if (departments) {
+  const picker = document.createElement('select');
+  picker.id = 'department';
+  picker.add(new Option('Choose a section', ''));
+  for (const link of departments.querySelectorAll('a[href^="#"]')) {
+    picker.add(new Option(link.textContent, link.hash));
+  }
+  const label = document.createElement('label');
+  label.htmlFor = picker.id;
+  label.textContent = 'Jump to';
+  picker.addEventListener('change', () => {
+    const hash = picker.value;
+    picker.selectedIndex = 0;
+    if (hash) location.hash = hash;
+  });
+  departments.className = 'department-picker';
+  departments.replaceChildren(label, picker);
+}

@@ -41,7 +41,7 @@ else:
     match=re.search(r'<section\b[^>]*id="employment"[^>]*>',html);assert match
     html=html[:match.start()]+section+'\n\n'+html[match.start():]
 if 'human-adoption.css' not in html:
-    html=html.replace('</head>','<link rel="stylesheet" href="human-adoption.css?v=0.28"><script src="human-adoption.js?v=0.22" defer></script>\n</head>')
+    html=html.replace('</head>','<link rel="stylesheet" href="human-adoption.css?v=0.29"><script src="human-adoption.js?v=0.22" defer></script>\n</head>')
     html=html.replace('>01 Adoption</a>','>01 Adoption</a><a href="#human-adoption">People and AI</a>',1)
     html=html.replace('<section class="archive-section"', '<section class="archive-section"',1)
 if '<!-- human-adoption-archive -->' not in html:

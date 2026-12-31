@@ -165,7 +165,7 @@ def render(section,source_mode=False,idx=None):
 
 def shell(title,description,path,body,extra_head='',body_class=''):
     if 'class="human-chart"' in body:
-        extra_head += '<link rel="stylesheet" href="/statistics/human-adoption.css?v=0.28"><script src="/statistics/human-adoption.js?v=0.22" defer></script>'
+        extra_head += '<link rel="stylesheet" href="/statistics/human-adoption.css?v=0.29"><script src="/statistics/human-adoption.js?v=0.22" defer></script>'
     canonical=ORIGIN+path
     share_image='/assets/watering-hole.webp'
     if path==BASE+'who-saw-the-storm-coming/':share_image=assets['plates']['storm-watch']['src']
