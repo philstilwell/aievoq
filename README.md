@@ -189,3 +189,13 @@ The [opening essay](https://aievoq.com/issues/2026-q4/welcome-to-the-ai-jungle/)
 ## Issue 01 production
 
 The December 26 preparation added evidence on changing advice in prolonged conversations, nurses’ authority to decline a tool, clicks from search answers, customer retention and changing task definitions. December 26 tournament data are a new dated file. The published forecasts require a separate dated record before the prediction windows begin. Preserve previous versions when recording the final observations.
+
+## Search and sharing
+
+Cloudflare runs `scripts/search_metadata.py` through the Pages build. Inspect
+`tmp/pages` for the final titles, descriptions, article illustrations and
+structured data. The build checks each sitemap URL against its canonical link
+and rejects duplicate titles or descriptions and missing preview files.
+Keep the Google Search Console verification file and its exact URL intact.
+For a new issue, scope topic labels, cover fallback and publication date to
+the new issue directory and retain the previous issue's metadata.

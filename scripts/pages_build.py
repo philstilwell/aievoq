@@ -3,6 +3,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import sys
+from search_metadata import polish
 
 root = Path(__file__).resolve().parents[1]
 out = root / "tmp" / "pages"
@@ -26,13 +27,19 @@ for path in paths:
     target.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(src, target)
 
+polish(out)
+
 # Pages normally redirects .html URLs. Give Google's verifier a direct response
 # at the exact filename it issued, using the same file as the extensionless URL.
 verification = sorted(out.glob("google*.html"))
-if verification:
-    (out / "_redirects").write_text(
-        "".join(f"/{file.name} /{file.stem} 200\n" for file in verification),
-        encoding="utf-8",
-    )
+rules = [f"/{file.name} /{file.stem} 200" for file in verification]
+# Replace the two draft JavaScript redirects with permanent HTTP redirects.
+for old, new in [('october-the-trail-so-far', 'october-in-brief'),
+                 ('november-december', 'november-in-brief')]:
+    base = 'issues/2026-q4/'
+    if not (out/base/new/'index.html').is_file():
+        raise ValueError(new)
+    rules.append(f"/{base}{old}/ /{base}{new}/ 301")
+(out / "_redirects").write_text("\n".join(rules)+"\n", encoding="utf-8")
 
 print(f"Staged {len(list(out.rglob('*.html')))} HTML files in tmp/pages.")
