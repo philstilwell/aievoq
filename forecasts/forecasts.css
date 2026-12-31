@@ -33,3 +33,18 @@
   .forecast-grid:not(:has(.forecast-card[hidden])) .forecast-card:last-child:nth-child(odd){grid-column:1/-1}
 }
 .forecast-card:target{scroll-margin-top:5rem;outline:3px solid #e3a03b;outline-offset:3px}
+
+/* Keep each October forecast together in portrait and split-screen layouts. */
+.pilot-status{display:none}
+@media screen and (max-width:760px){
+  .forecast-scorecard .forecast-table-scroll{border:0;box-shadow:none;border-radius:0}
+  .forecast-table-scroll :is(table,tbody,tr,td){display:block;min-width:0;width:100%}
+  .forecast-table-scroll thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .forecast-table-scroll tbody tr{border:1px solid var(--rule);border-radius:8px;background:var(--card);margin-bottom:14px;overflow:hidden}
+  .forecast-table-scroll tbody tr th:first-child{position:static;display:block;max-width:none;min-width:0;box-shadow:none;background:var(--ink);color:var(--paper);padding:10px 16px;font-size:16px}
+  .forecast-table-scroll tbody td{padding:12px 16px;font-size:16px;line-height:1.5;border:0;overflow-wrap:anywhere}
+  .forecast-table-scroll tbody td:last-child{background:var(--wash);padding:9px 16px;font-size:14px}
+  .forecast-table-scroll tbody td:last-child br{display:none}
+  .pilot-note::before{content:" · "}
+  .pilot-status{display:inline;margin-right:10px;color:var(--cobalt);font-weight:700}
+}
