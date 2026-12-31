@@ -33,6 +33,11 @@ polish(out)
 # at the exact filename it issued, using the same file as the extensionless URL.
 verification = sorted(out.glob("google*.html"))
 rules = [f"/{file.name} /{file.stem} 200" for file in verification]
+# Serve the existing icon to crawlers and browsers probing the default URL.
+if not (out / "assets/favicon.svg").is_file():
+    raise FileNotFoundError("Missing site icon")
+rules.append("/favicon.ico /assets/favicon.svg 200")
+
 # Replace the two draft JavaScript redirects with permanent HTTP redirects.
 for old, new in [('october-the-trail-so-far', 'october-in-brief'),
                  ('november-december', 'november-in-brief')]:
