@@ -85,21 +85,26 @@
     }
   });
 })();
-// A long page can lose several screens of text above the reader when a tablet turns.
+// A long page can lose several screens of text above the reader when a phone or tablet turns.
 (() => {
-  if (!navigator.maxTouchPoints || !document.querySelector('main')) return;
+  if (!document.querySelector('main')) return;
+  if (!navigator.maxTouchPoints && !matchMedia('(pointer: coarse)').matches) return;
   let width = innerWidth, anchor, frame;
+  // On a short landscape screen the first quarter can still be toolbar or card padding.
+  const readingLine = () => Math.min(150, Math.round(innerHeight * .45));
   function remember() {
     if (width !== innerWidth) return;
     anchor = null;
     if (scrollY < 80 || document.querySelector('dialog[open]')) return;
-    const y = Math.min(150, Math.round(innerHeight / 4));
-    const point = document.elementFromPoint(innerWidth * .56, y);
-    if (!point?.closest('main') || point.closest('nav,.source-finder')) return;
-    const el = point.closest('tr,.contents-entry,.source-entry,h1,h2,h3,h4,p,li,figcaption,figure,summary,section');
-    if (!el) return;
-    const rect = el.getBoundingClientRect();
-    anchor = {el, hash:location.hash, top:rect.top, fraction:(y - rect.top) / rect.height};
+    for (const y of [readingLine(), readingLine() + 26, readingLine() - 26]) {
+      const point = document.elementFromPoint(innerWidth * .56, y);
+      if (!point?.closest('main') || point.closest('nav,.source-finder')) continue;
+      const el = point.closest('tr,.contents-entry,.source-entry,.forecast-card,h1,h2,h3,h4,p,li,figcaption,figure,summary,section');
+      if (!el) continue;
+      const rect = el.getBoundingClientRect();
+      anchor = {el, hash:location.hash, top:rect.top, fraction:(y - rect.top) / rect.height};
+      if (!el.matches('section')) break;
+    }
   }
   function schedule() {
     cancelAnimationFrame(frame);
@@ -114,7 +119,7 @@
       const {el,top,fraction} = anchor;
       const rect = el.getBoundingClientRect();
       if (rect.height) {
-        const desired = top < 0 ? Math.min(150, innerHeight / 4) - fraction * rect.height : top;
+        const desired = top < 0 ? readingLine() - fraction * rect.height : top;
         window.scrollBy({top:rect.top - desired,behavior:'instant'});
       }
     }
