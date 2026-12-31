@@ -37,7 +37,20 @@ def referral_definitions():
     return '<aside class="referral-definitions" aria-label="Reading the river gauges"><p class="eyebrow">Reading the river gauges</p><h3>What is a referral?</h3><p>'+e(DATA['definitions']['referral'])+'</p><dl><dt>Search referral</dt><dd>'+e(DATA['definitions']['search_referral'])+'</dd><dt>AI-chatbot referral</dt><dd>'+e(DATA['definitions']['ai_chatbot_referral'])+'</dd></dl><p>'+e(DATA['definitions']['no_click'])+'</p><p>'+e(DATA['definitions']['separate_pools'])+'</p><p class="human-note">'+e(DATA['definitions']['classification'])+' <a href="/issues/2026-q4/sources/#source-117">Measurement notes</a></p></aside>'
 
 def financial_table():
-    out=['<p class="human-note">On narrow screens, scroll the table horizontally to see amounts and source dates.</p><div class="human-table-scroll adjacent-revenue" tabindex="0" role="region" aria-label="Company revenue data"><table><caption>Company periods, revenue and release dates. US dollars; Salesforce amounts are rounded to $0.1 billion.</caption><thead><tr><th scope="col">Company / measure</th><th scope="col">Period / end</th><th scope="col">Revenue (billions)</th><th scope="col">Annual growth</th><th scope="col">Published</th></tr></thead><tbody>']
+    columns=('Company / measure','Period / end','Revenue (billions)','Annual growth','Published')
+    out=['<div class="human-table-scroll adjacent-revenue" role="region" aria-label="Company revenue data"><table role="table"><caption>Company periods, revenue and release dates. US dollars; Salesforce amounts are rounded to $0.1 billion.</caption><thead role="rowgroup"><tr role="row">']
+    out.extend(f'<th role="columnheader" scope="col">{e(label)}</th>' for label in columns)
+    out.append('</tr></thead><tbody role="rowgroup">')
     for r in DATA['financial_observations']:
-        for j in range(2):out.append(f'<tr><th scope="row">{e(r["company"])} / {e(r["metric"])}</th><td>{e(r["periods"][j])}<br>{r["period_ends"][j]}</td><td>${r["revenue_usd_billion"][j]:.{1 if r["amount_precision_usd_billion"]==.1 else 3}f}</td><td>{r["reported_yoy_growth_pct"][j]:g}%</td><td><a href="{e(DATA["sources"][str(r["refs"][j])]["url"],quote=True)}">{r["published_on"][j]}</a></td></tr>')
+        for j in range(2):
+            source=e(DATA['sources'][str(r['refs'][j])]['url'],quote=True)
+            precision=1 if r['amount_precision_usd_billion']==.1 else 3
+            values=(f'{e(r["periods"][j])}<br>{r["period_ends"][j]}',
+                    f'${r["revenue_usd_billion"][j]:.{precision}f}',
+                    f'{r["reported_yoy_growth_pct"][j]:g}%',
+                    f'<a href="{source}">{r["published_on"][j]}</a>')
+            out.append(f'<tr role="row"><th scope="row" role="rowheader">{e(r["company"])} / {e(r["metric"])}</th>')
+            for label,value in zip(columns[1:],values):
+                out.append(f'<td role="cell"><span class="revenue-label" aria-hidden="true">{e(label)}</span><span>{value}</span></td>')
+            out.append('</tr>')
     return ''.join(out)+'</tbody></table></div><p><a download href="/statistics/data/2026-10-30/adjacent_revenue-2026-10-30.csv">Download revenue, dates and source links (CSV)</a></p>'

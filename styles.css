@@ -57,7 +57,7 @@ h3{font:700 21px/1.25 var(--sans);letter-spacing:-.02em;color:var(--ink);margin:
 details{border-top:1px solid var(--rule)}
 summary{display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none;cursor:pointer;min-height:46px;padding:12px 0;font:700 12px/1.5 var(--sans);color:var(--ink)}
 summary::-webkit-details-marker{display:none}
-summary span{font:20px/1 var(--sans);color:var(--cobalt);transition:transform .15s}
+summary span{flex:none;margin-inline:8px;text-align:center;font:20px/1 var(--sans);color:var(--cobalt);transition:transform .15s}
 details[open] summary span{transform:rotate(45deg)}
 summary:hover{color:var(--cobalt)}
 details>p{margin:0;padding:0 0 14px;font-size:15px;line-height:1.7}

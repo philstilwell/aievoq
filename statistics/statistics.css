@@ -6,3 +6,31 @@ nav [aria-current=page]{color:var(--cobalt);border-color:var(--cobalt)}
 @media(max-width:700px){.census-hero{grid-template-columns:1fr 120px;gap:12px;padding-top:30px}.census-art img{width:115px}.census-art figcaption{font-size:10px}.census-hero .standfirst{font-size:17px}.census-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.census-summary a:last-child{grid-column:1/-1}.census-summary a{padding:14px}.stat-heading{align-items:flex-start;flex-direction:column;gap:12px}.stat-section{padding-top:35px}.stat-section .section-intro{font-size:17px}.chart-card{padding:20px 14px 15px}.interpretation{grid-template-columns:1fr;gap:12px}.archive-entry{align-items:flex-start;flex-direction:column;padding:20px}.chart-caption:after{content:" On narrow screens, swipe the chart to see its full width."}.chart-controls{display:flex;align-items:center;flex-wrap:wrap;gap:5px}.section-jumps{gap:8px}.section-jumps a{font-size:11px}}
 @media(max-width:430px){.census-hero{grid-template-columns:1fr}.census-art{display:none}.census-summary strong{font-size:32px}.legend{gap:9px 18px}.archive-entry .button{font-size:12px;gap:12px}.chart-top h3{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+
+/* The first column stays pinned while readers scroll through the figures. */
+@media (max-width:760px){
+  .stats-page :is(.table-scroll,.human-table-scroll) tr > :first-child{
+    white-space:normal;
+    overflow-wrap:anywhere;
+    text-align:left;
+  }
+}
+
+.adjacent-revenue .revenue-label{display:none}
+.stats-page .adjacent-revenue th{white-space:normal}
+@media (min-width:761px) and (max-width:1000px){
+  .stats-page .adjacent-revenue :is(th,td){padding:10px 8px;min-width:100px}
+  .stats-page .adjacent-revenue tbody th{min-width:155px}
+}
+/* Keep the same table and linked source dates. On phones repeat each heading beside its value. */
+@media (max-width:760px){
+  .stats-page .adjacent-revenue{overflow:visible;box-shadow:none}
+  .stats-page .adjacent-revenue :is(table,caption,tbody,tr){display:block;width:100%;white-space:normal}
+  .stats-page .adjacent-revenue caption{padding:0 0 10px;line-height:1.5}
+  .stats-page .adjacent-revenue thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+  .stats-page .adjacent-revenue tbody tr{margin-bottom:14px;border:1px solid var(--rule);border-radius:8px;overflow:hidden;background:var(--card);box-shadow:var(--shadow)}
+  .stats-page .adjacent-revenue tbody th:first-child{position:static;display:block;max-width:none;background:var(--ink);color:var(--paper);padding:10px 14px;font-size:15px;line-height:1.35}
+  .stats-page .adjacent-revenue tbody td{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 14px;font-size:15px;line-height:1.35;overflow-wrap:anywhere}
+  .stats-page .adjacent-revenue .revenue-label{display:block;color:var(--muted);text-align:left;font-size:14px}
+  .stats-page .adjacent-revenue td a{display:inline-block;padding:5px 0;color:var(--cobalt);text-decoration:underline;text-underline-offset:3px}
+}
