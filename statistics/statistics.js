@@ -24,10 +24,15 @@ function adoption(data,mode) {
   const s=chart('adoption',300,'Business adoption',`${rows.length} reference windows. Recent use ends at 24.6%; expected use at 28.6%. Whiskers are one standard error. Full values are in the data table and download.`);
   const x=i=>58+i*654/(rows.length-1), y=v=>249-v*5.8;
   for(const v of [0,10,20,30,35]){line(s,58,y(v),712,y(v));text(s,45,y(v)+4,`${v}%`,{'text-anchor':'end'});}
+  // Separate close labels without moving either observation or its error bar.
+  const recentY = y(rows.at(-1).recent_pct), expectedY = y(rows.at(-1).expected_pct);
+  const offset = Math.max(0, 34 - Math.abs(recentY - expectedY)) / 2;
+  const recentOffset = recentY >= expectedY ? offset : -offset;
   for(const [key,se,color,dash] of [['recent_pct','recent_se_pp',C.blue,''],['expected_pct','expected_se_pp',C.copper,'7 5']]) {
     s.append(el('polyline',{points:rows.map((r,i)=>`${x(i)},${y(r[key])}`).join(' '),fill:'none',stroke:color,'stroke-width':2.5,'stroke-dasharray':dash}));
     rows.forEach((r,i)=>{line(s,x(i),y(r[key]-r[se]),x(i),y(r[key]+r[se]),{stroke:color,'stroke-width':1.4});const point=el('circle',{cx:x(i),cy:y(r[key]),r:2.3,fill:color});point.append(el('title',{},`${r.reference_start}–${r.reference_end}: ${r[key].toFixed(1)}%, ±${r[se]} points (1 SE)`));s.append(point);for(const v of [r[key]-r[se],r[key]+r[se]])line(s,x(i)-3.5,y(v),x(i)+3.5,y(v),{stroke:color,'stroke-width':1});});
-    text(s,724,y(rows.at(-1)[key])+5,`${rows.at(-1)[key].toFixed(1)}%`,{fill:color,'font-weight':700,'font-size':16});
+    const labelY = key === 'recent_pct' ? recentY + recentOffset : expectedY - recentOffset;
+    text(s,724,labelY+5,`${rows.at(-1)[key].toFixed(1)}%`,{fill:color,'font-weight':700,'font-size':16});
   }
   const labels=mode==='quarters'?[[0,'Q4 2025'],[1,'Q1 2026'],[2,'Q2 2026'],[3,'Q3 2026'],[4,'Oct 4*']]:[[0,'Nov 2025'],[4,'Jan 2026'],[11,'Apr'],[17,'Jul'],[23,'Oct']];
   labels.forEach(([i,v])=>text(s,x(i),276,v,{'text-anchor':'middle'}));
